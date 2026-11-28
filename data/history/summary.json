@@ -1131,10 +1131,10 @@
     "price_high_cents": 2599
   },
   "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/24mm/24/60-reloads/aerotech-f62-10fj-2-pack-black-max-rocket-motor.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-15T06:01:11+00:00",
-    "last_change_at": "2026-08-15T06:01:11+00:00",
+    "last_change_at": "2026-11-28T23:01:08+00:00",
     "last_in_stock_at": "2026-08-15T06:01:11+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -17461,7 +17461,7 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-lms-k250w-p-load-hazmat-1290.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-01T22:05:30+00:00",
+    "first_seen_at": "2026-06-01T23:34:17+00:00",
     "last_change_at": "2026-06-04T18:01:31+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
@@ -17760,7 +17760,7 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-l1250dm-p-reload-kit-hazmat-1666.html": {
     "currently_in_stock": true,
     "status_current": "in_stock",
-    "first_seen_at": "2026-06-01T22:05:17+00:00",
+    "first_seen_at": "2026-06-02T01:51:12+00:00",
     "last_change_at": "2026-06-17T02:05:49+00:00",
     "last_in_stock_at": "2026-06-17T02:05:49+00:00",
     "last_restock_at": null,
@@ -17903,7 +17903,7 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-l875dm-ps-75mm-dms-hazmat-1585.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-01T22:05:27+00:00",
+    "first_seen_at": "2026-06-01T23:34:13+00:00",
     "last_change_at": "2026-08-13T17:05:46+00:00",
     "last_in_stock_at": "2026-07-03T19:31:00+00:00",
     "last_restock_at": null,
@@ -18371,7 +18371,7 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-o5280x-ps-98mm-dms-hazmat-special-order-2040.html": {
     "currently_in_stock": false,
     "status_current": "special_order",
-    "first_seen_at": "2026-06-01T22:06:04+00:00",
+    "first_seen_at": "2026-06-01T23:34:50+00:00",
     "last_change_at": "2026-07-03T19:31:36+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
