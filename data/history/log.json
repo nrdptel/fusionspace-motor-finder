@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-28T23:02:51+00:00",
+  "updated_at": "2026-11-29T00:03:01+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -19326,11 +19326,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-01T23:29:34+00:00",
-          "status": "out_of_stock",
-          "price_cents": 27719
-        },
-        {
           "t": "2026-06-02T00:27:51+00:00",
           "status": "out_of_stock",
           "price_cents": null
@@ -19475,11 +19470,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-d2-3t-p-rms-rc-reload-kit-12-pack-1850.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-01T23:29:40+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3827
-        },
         {
           "t": "2026-06-02T00:27:58+00:00",
           "status": "out_of_stock",
@@ -22881,11 +22871,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-01T23:34:17+00:00",
-          "status": "out_of_stock",
-          "price_cents": null
-        },
-        {
           "t": "2026-06-02T01:51:26+00:00",
           "status": "out_of_stock",
           "price_cents": 3827
@@ -23471,11 +23456,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-01T23:34:13+00:00",
-          "status": "in_stock",
-          "price_cents": 16999
-        },
-        {
           "t": "2026-06-02T00:32:31+00:00",
           "status": "in_stock",
           "price_cents": null
@@ -24005,11 +23985,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-o5280x-ps-98mm-dms-hazmat-special-order-2040.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-01T23:34:50+00:00",
-          "status": "special_order",
-          "price_cents": 240499
-        },
         {
           "t": "2026-06-02T00:33:08+00:00",
           "status": "special_order",
