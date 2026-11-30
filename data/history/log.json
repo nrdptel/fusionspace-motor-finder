@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T02:07:40+00:00",
+  "updated_at": "2026-11-30T03:02:52+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -3170,11 +3170,6 @@
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/38mm/38/1080-reloads/aerotech-j570w-14a-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:27:14+00:00",
-          "status": "out_of_stock",
-          "price_cents": 11399
-        },
         {
           "t": "2026-07-29T01:01:26+00:00",
           "status": "out_of_stock",
@@ -10446,11 +10441,6 @@
       "vendor_slug": "amw",
       "events": [
         {
-          "t": "2026-06-03T02:26:07+00:00",
-          "status": "special_order",
-          "price_cents": 3569
-        },
-        {
           "t": "2026-06-09T23:00:51+00:00",
           "status": "special_order",
           "price_cents": 4199
@@ -10565,11 +10555,6 @@
     "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1423&virtuemart_category_id=135&Itemid=533": {
       "vendor_slug": "amw",
       "events": [
-        {
-          "t": "2026-06-03T02:26:07+00:00",
-          "status": "special_order",
-          "price_cents": 3569
-        },
         {
           "t": "2026-06-09T23:00:51+00:00",
           "status": "special_order",
@@ -10735,11 +10720,6 @@
     "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1424&virtuemart_category_id=135&Itemid=533": {
       "vendor_slug": "amw",
       "events": [
-        {
-          "t": "2026-06-03T02:26:07+00:00",
-          "status": "special_order",
-          "price_cents": 3569
-        },
         {
           "t": "2026-06-09T23:00:51+00:00",
           "status": "special_order",
@@ -20156,16 +20136,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T02:26:32+00:00",
-          "status": "out_of_stock",
-          "price_cents": null
-        },
-        {
-          "t": "2026-06-03T02:51:11+00:00",
-          "status": "out_of_stock",
-          "price_cents": 16999
-        },
-        {
           "t": "2026-06-03T05:34:53+00:00",
           "status": "out_of_stock",
           "price_cents": 8595
@@ -20341,16 +20311,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T02:26:39+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4001
-        },
-        {
-          "t": "2026-06-03T02:51:19+00:00",
-          "status": "out_of_stock",
-          "price_cents": null
-        },
-        {
           "t": "2026-06-03T05:35:01+00:00",
           "status": "out_of_stock",
           "price_cents": 2974
@@ -20430,16 +20390,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-d2-3t-p-rms-rc-reload-kit-3-pack-1851.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T02:26:40+00:00",
-          "status": "out_of_stock",
-          "price_cents": 16999
-        },
-        {
-          "t": "2026-06-03T02:51:20+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4001
-        },
         {
           "t": "2026-06-03T05:35:02+00:00",
           "status": "out_of_stock",
@@ -20590,11 +20540,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-d7-rct-rms-rc-reload-kit-3-pack-1852.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T02:26:46+00:00",
-          "status": "in_stock",
-          "price_cents": null
-        },
         {
           "t": "2026-06-03T05:35:07+00:00",
           "status": "in_stock",
@@ -22080,11 +22025,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-g138t-14a-hpr-reload-kit-hazmat-744.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T02:28:09+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2783
-        },
         {
           "t": "2026-06-03T17:38:14+00:00",
           "status": "in_stock",
@@ -23656,16 +23596,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T02:31:15+00:00",
-          "status": "out_of_stock",
-          "price_cents": 16999
-        },
-        {
-          "t": "2026-06-03T02:55:55+00:00",
-          "status": "out_of_stock",
-          "price_cents": null
-        },
-        {
           "t": "2026-06-03T05:39:36+00:00",
           "status": "out_of_stock",
           "price_cents": 4001
@@ -24180,11 +24110,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-l875dm-ps-75mm-dms-hazmat-1585.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T02:31:12+00:00",
-          "status": "in_stock",
-          "price_cents": null
-        },
         {
           "t": "2026-06-03T05:39:34+00:00",
           "status": "in_stock",
@@ -25201,11 +25126,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:34:11+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 2448
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 2448
@@ -25221,11 +25141,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:58+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 2512
-        },
-        {
           "t": "2026-10-04T02:02:52+00:00",
           "status": "out_of_stock",
           "price_cents": 2512
@@ -25235,11 +25150,6 @@
     "https://wildmanrocketry.com/products/pr24-1g-wt": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:34:12+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 2448
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -25286,11 +25196,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:34:13+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 2720
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 2720
@@ -25305,11 +25210,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/1g-reloads/cesaroni-f36-14a-blue-streak-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:03+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3350
-        },
         {
           "t": "2026-10-04T02:02:57+00:00",
           "status": "out_of_stock",
@@ -25331,11 +25231,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:02+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 2637
-        },
-        {
           "t": "2026-10-17T01:02:14+00:00",
           "status": "out_of_stock",
           "price_cents": 2637
@@ -25356,11 +25251,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:57+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 2791
-        },
-        {
           "t": "2026-09-05T01:02:09+00:00",
           "status": "out_of_stock",
           "price_cents": 2791
@@ -25380,11 +25270,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/1g-reloads/cesaroni-f29-12a-imax-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:02+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3489
-        },
         {
           "t": "2026-07-25T22:02:01+00:00",
           "status": "out_of_stock",
@@ -25426,11 +25311,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:03+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3350
-        },
-        {
           "t": "2026-09-10T02:02:16+00:00",
           "status": "out_of_stock",
           "price_cents": 3350
@@ -25440,11 +25320,6 @@
     "https://wildmanrocketry.com/products/pr29-1g-wt": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:34:30+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3265
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -25571,11 +25446,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:34:31+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3673
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 3673
@@ -25590,11 +25460,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/2g-reloads/cesaroni-g57-12a-classic-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:04+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3769
-        },
         {
           "t": "2026-09-05T01:02:13+00:00",
           "status": "out_of_stock",
@@ -25615,11 +25480,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/2g-reloads/cesaroni-g68-13a-white-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:04+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3769
-        },
         {
           "t": "2026-07-17T04:02:12+00:00",
           "status": "out_of_stock",
@@ -25681,11 +25541,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:17+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4885
-        },
-        {
           "t": "2026-06-09T16:02:28+00:00",
           "status": "out_of_stock",
           "price_cents": 4885
@@ -25705,11 +25560,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/3g-reloads/cesaroni-g131-14a-smokey-sam-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:05+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4047
-        },
         {
           "t": "2026-09-07T16:02:12+00:00",
           "status": "out_of_stock",
@@ -25751,11 +25601,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:16+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4466
-        },
-        {
           "t": "2026-09-05T01:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 4466
@@ -25795,11 +25640,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g60-14a-red-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:16+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4607
-        },
         {
           "t": "2026-06-14T04:02:19+00:00",
           "status": "out_of_stock",
@@ -25860,11 +25700,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/3g-reloads/cesaroni-g106-14a-skidmark-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:05+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4466
-        },
         {
           "t": "2026-08-13T06:02:20+00:00",
           "status": "out_of_stock",
@@ -26036,11 +25871,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:05+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4047
-        },
-        {
           "t": "2026-10-17T01:02:16+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
@@ -26061,11 +25891,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:06+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4047
-        },
-        {
           "t": "2026-10-23T17:02:34+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
@@ -26085,11 +25910,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/3g-reloads/cesaroni-g54-12a-red-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:07+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4047
-        },
         {
           "t": "2026-09-05T01:02:15+00:00",
           "status": "out_of_stock",
@@ -26151,11 +25971,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:06+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4047
-        },
-        {
           "t": "2026-10-12T16:02:20+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
@@ -26176,11 +25991,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:07+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4047
-        },
-        {
           "t": "2026-10-17T13:02:11+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
@@ -26190,11 +26000,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/3g-reloads/cesaroni-h163-14a-white-thunder-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:07+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4047
-        },
         {
           "t": "2026-10-01T20:02:25+00:00",
           "status": "out_of_stock",
@@ -26236,11 +26041,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:06+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4047
-        },
-        {
           "t": "2026-07-24T16:02:29+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
@@ -26260,11 +26060,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/3g-reloads/cesaroni-h87-12a-imax-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:07+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4607
-        },
         {
           "t": "2026-07-24T16:02:29+00:00",
           "status": "out_of_stock",
@@ -26366,11 +26161,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:36:28+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4762
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 4762
@@ -26415,11 +26205,6 @@
     "https://wildmanrocketry.com/products/pr29-4g-b": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:36:27+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 4762
-        },
         {
           "t": "2026-06-17T13:32:27+00:00",
           "status": "out_of_stock",
@@ -26471,11 +26256,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:18+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 6422
-        },
-        {
           "t": "2026-10-26T18:02:30+00:00",
           "status": "out_of_stock",
           "price_cents": 6422
@@ -26485,11 +26265,6 @@
     "https://wildmanrocketry.com/products/pr38-2g-sk": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:37:05+00:00",
-          "status": "out_of_stock",
-          "price_cents": 6258
-        },
         {
           "t": "2026-08-19T17:00:29+00:00",
           "status": "in_stock",
@@ -26606,11 +26381,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:18+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 6142
-        },
-        {
           "t": "2026-08-31T20:02:44+00:00",
           "status": "out_of_stock",
           "price_cents": 6142
@@ -26641,11 +26411,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:36:35+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 5442
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 5442
@@ -26670,11 +26435,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/2g-reloads/cesaroni-h125-12a-classic-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:18+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 6003
-        },
         {
           "t": "2026-10-06T14:02:36+00:00",
           "status": "out_of_stock",
@@ -26706,11 +26466,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:36:36+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 5442
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 5442
@@ -26735,11 +26490,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/2g-reloads/cesaroni-h110-14a-white-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:17+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 6142
-        },
         {
           "t": "2026-10-26T18:02:29+00:00",
           "status": "out_of_stock",
@@ -26821,11 +26571,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:16+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 6422
-        },
-        {
           "t": "2026-09-05T21:02:21+00:00",
           "status": "out_of_stock",
           "price_cents": 6422
@@ -26855,11 +26600,6 @@
     "https://wildmanrocketry.com/products/pr29-6xl-ss": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:36:51+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 6939
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -26976,11 +26716,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:19+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 8097
-        },
-        {
           "t": "2026-09-08T01:02:25+00:00",
           "status": "out_of_stock",
           "price_cents": 8097
@@ -27020,11 +26755,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/3g-reloads/cesaroni-i212-14a-smokey-sam-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:21+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 7678
-        },
         {
           "t": "2026-08-13T06:02:34+00:00",
           "status": "out_of_stock",
@@ -27066,11 +26796,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:20+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 7539
-        },
-        {
           "t": "2026-11-14T22:03:43+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
@@ -27110,11 +26835,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/3g-reloads/cesaroni-i55-9a-mellow-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:21+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 7539
-        },
         {
           "t": "2026-11-11T17:03:53+00:00",
           "status": "out_of_stock",
@@ -27156,11 +26876,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:20+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 7539
-        },
-        {
           "t": "2026-08-13T06:02:33+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
@@ -27201,11 +26916,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:20+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 7539
-        },
-        {
           "t": "2026-10-26T18:02:31+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
@@ -27226,11 +26936,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:20+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 7539
-        },
-        {
           "t": "2026-08-18T01:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
@@ -27250,11 +26955,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/4g-reloads/cesaroni-i223-14a-skidmark-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:21+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 9634
-        },
         {
           "t": "2026-09-08T01:02:26+00:00",
           "status": "out_of_stock",
@@ -27295,11 +26995,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/4g-reloads/cesaroni-i287-15a-smokey-sam-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:23+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 9215
-        },
         {
           "t": "2026-11-16T20:02:23+00:00",
           "status": "out_of_stock",
@@ -27351,11 +27046,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:37:53+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 9524
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 9524
@@ -27370,11 +27060,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/4g-reloads/cesaroni-i285-15a-classic-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:22+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 9074
-        },
         {
           "t": "2026-10-15T21:02:36+00:00",
           "status": "out_of_stock",
@@ -27396,11 +27081,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:22+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 9074
-        },
-        {
           "t": "2026-08-23T00:02:14+00:00",
           "status": "out_of_stock",
           "price_cents": 9074
@@ -27410,11 +27090,6 @@
     "https://wildmanrocketry.com/products/pr38-4g-r": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:37:19+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 8844
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -27431,11 +27106,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:37:52+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 8708
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 8708
@@ -27450,11 +27120,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/4g-reloads/cesaroni-i303-16a-blue-streak-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:23+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 9074
-        },
         {
           "t": "2026-07-30T01:02:19+00:00",
           "status": "out_of_stock",
@@ -27496,11 +27161,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:21+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 9074
-        },
-        {
           "t": "2026-11-11T18:02:27+00:00",
           "status": "out_of_stock",
           "price_cents": 9074
@@ -27541,11 +27201,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:24+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 10611
-        },
-        {
           "t": "2026-08-21T23:02:14+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
@@ -27585,11 +27240,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-i540-16a-white-thunder-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:25+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 10611
-        },
         {
           "t": "2026-07-18T18:02:20+00:00",
           "status": "out_of_stock",
@@ -27651,11 +27301,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:29+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 13263
-        },
-        {
           "t": "2026-08-19T17:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 13263
@@ -27695,11 +27340,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/3g-reloads/cesaroni-j380-16a-smokey-sam-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:36+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 16336
-        },
         {
           "t": "2026-08-18T01:02:33+00:00",
           "status": "out_of_stock",
@@ -27741,11 +27381,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:36+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 16614
-        },
-        {
           "t": "2026-09-21T21:03:06+00:00",
           "status": "out_of_stock",
           "price_cents": 16614
@@ -27765,11 +27400,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/3g-reloads/cesaroni-j295-16a-classic-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:35+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 15358
-        },
         {
           "t": "2026-08-28T04:02:38+00:00",
           "status": "out_of_stock",
@@ -27800,11 +27430,6 @@
     "https://wildmanrocketry.com/products/pr54-3g-w-lb": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:38:11+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 15920
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -27840,11 +27465,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/3g-reloads/cesaroni-j760-19a-white-thunder-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:37+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 16614
-        },
         {
           "t": "2026-08-15T01:20:28+00:00",
           "status": "out_of_stock",
@@ -27886,11 +27506,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:25+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 10331
-        },
-        {
           "t": "2026-10-15T21:02:38+00:00",
           "status": "out_of_stock",
           "price_cents": 10331
@@ -27910,11 +27525,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-j335-15a-red-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:25+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 10611
-        },
         {
           "t": "2026-08-05T19:02:20+00:00",
           "status": "out_of_stock",
@@ -27936,11 +27546,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:25+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 10611
-        },
-        {
           "t": "2026-07-16T01:02:24+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
@@ -27961,11 +27566,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:25+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 10611
-        },
-        {
           "t": "2026-06-17T23:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
@@ -27985,11 +27585,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-j357-17a-blue-streak-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:26+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 10611
-        },
         {
           "t": "2026-08-03T01:02:22+00:00",
           "status": "out_of_stock",
@@ -28040,11 +27635,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-j290-15a-white-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:26+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 10611
-        },
         {
           "t": "2026-10-14T17:02:48+00:00",
           "status": "out_of_stock",
@@ -28125,11 +27715,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6g-reloads/cesaroni-j330-16a-classic-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:27+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 11309
-        },
         {
           "t": "2026-06-23T06:02:30+00:00",
           "status": "out_of_stock",
@@ -28230,11 +27815,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-j430-18a-white-thunder-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:34+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 12985
-        },
         {
           "t": "2026-08-09T22:02:25+00:00",
           "status": "out_of_stock",
@@ -28436,11 +28016,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:36+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 16614
-        },
-        {
           "t": "2026-09-04T14:02:30+00:00",
           "status": "out_of_stock",
           "price_cents": 16614
@@ -28501,11 +28076,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:37+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 20106
-        },
-        {
           "t": "2026-09-12T06:02:34+00:00",
           "status": "out_of_stock",
           "price_cents": 20106
@@ -28546,11 +28116,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:38+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 20106
-        },
-        {
           "t": "2026-07-27T14:02:34+00:00",
           "status": "out_of_stock",
           "price_cents": 20106
@@ -28590,11 +28155,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/4g-reloads/cesaroni-k445-17a-classic-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:37+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 19128
-        },
         {
           "t": "2026-09-28T18:02:59+00:00",
           "status": "out_of_stock",
@@ -28656,11 +28216,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:38+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 20106
-        },
-        {
           "t": "2026-09-28T18:02:59+00:00",
           "status": "out_of_stock",
           "price_cents": 20106
@@ -28701,11 +28256,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:39+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 20106
-        },
-        {
           "t": "2026-08-16T23:02:28+00:00",
           "status": "out_of_stock",
           "price_cents": 20106
@@ -28745,11 +28295,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k490-16a-green3-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:40+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 23736
-        },
         {
           "t": "2026-09-04T14:02:33+00:00",
           "status": "out_of_stock",
@@ -28810,11 +28355,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6g-reloads/cesaroni-k675-18a-skidmark-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:43+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 27785
-        },
         {
           "t": "2026-08-19T17:02:33+00:00",
           "status": "out_of_stock",
@@ -28915,11 +28455,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k600-17a-white-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:41+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 23736
-        },
         {
           "t": "2026-08-19T17:02:31+00:00",
           "status": "out_of_stock",
@@ -29041,11 +28576,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:45+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 27227
-        },
-        {
           "t": "2026-09-07T03:02:52+00:00",
           "status": "out_of_stock",
           "price_cents": 27227
@@ -29065,11 +28595,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/2g-reloads/cesaroni-k555-white-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:48+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 23736
-        },
         {
           "t": "2026-06-20T17:02:34+00:00",
           "status": "out_of_stock",
@@ -29161,11 +28686,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:38:48+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 23133
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 23133
@@ -29251,11 +28771,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:38:40+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 28848
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 28848
@@ -29270,11 +28785,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6gxl-reloads/cesaroni-l990-p-blue-streak-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:46+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 30718
-        },
         {
           "t": "2026-08-19T17:02:35+00:00",
           "status": "out_of_stock",
@@ -29295,11 +28805,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6gxl-reloads/cesaroni-l1030-p-red-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:45+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 30718
-        },
         {
           "t": "2026-09-07T03:02:52+00:00",
           "status": "out_of_stock",
@@ -29381,11 +28886,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:47+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 35605
-        },
-        {
           "t": "2026-08-24T18:43:54+00:00",
           "status": "out_of_stock",
           "price_cents": 35605
@@ -29406,11 +28906,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:50+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 33789
-        },
-        {
           "t": "2026-11-05T23:02:46+00:00",
           "status": "out_of_stock",
           "price_cents": 33789
@@ -29420,11 +28915,6 @@
     "https://wildmanrocketry.com/products/pr75-3g-g": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:38:57+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 32931
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -29440,11 +28930,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/3g-reloads/cesaroni-l995-red-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:52+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 33789
-        },
         {
           "t": "2026-09-04T22:02:58+00:00",
           "status": "out_of_stock",
@@ -29496,11 +28981,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:39:00+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 32931
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 32931
@@ -29510,11 +28990,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/3g-reloads/cesaroni-l1050-blue-streak-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:49+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 33789
-        },
         {
           "t": "2026-08-13T02:02:36+00:00",
           "status": "out_of_stock",
@@ -29545,11 +29020,6 @@
     "https://wildmanrocketry.com/products/pr75-3g-c": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:38:55+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 32931
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -29591,11 +29061,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:38:56+00:00",
-          "status": "out_of_stock",
-          "price_cents": 32931
-        },
-        {
           "t": "2026-09-02T22:00:38+00:00",
           "status": "in_stock",
           "price_cents": 32931
@@ -29620,11 +29085,6 @@
     "https://wildmanrocketry.com/products/pr75-5g-sk": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:39:16+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 51982
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -29716,11 +29176,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:51+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 43983
-        },
-        {
           "t": "2026-09-05T16:02:48+00:00",
           "status": "out_of_stock",
           "price_cents": 43983
@@ -29730,11 +29185,6 @@
     "https://wildmanrocketry.com/products/pr75-4g-c": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:39:03+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 42865
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -29811,11 +29261,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:00+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 49848
-        },
-        {
           "t": "2026-08-21T04:02:54+00:00",
           "status": "out_of_stock",
           "price_cents": 49848
@@ -29845,11 +29290,6 @@
     "https://wildmanrocketry.com/products/pr75-4g-i": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:39:05+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 57970
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -29895,11 +29335,6 @@
     "https://wildmanrocketry.com/products/pr75-5g-g": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:39:11+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 51982
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -29986,11 +29421,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:39:15+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 51982
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 51982
@@ -30036,11 +29466,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-03T02:39:10+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 51982
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 51982
@@ -30065,11 +29490,6 @@
     "https://wildmanrocketry.com/products/pr75-5g-w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:39:18+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 51982
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -30105,11 +29525,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/6g-reloads/cesaroni-m3700-white-thunder-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:58+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 62242
-        },
         {
           "t": "2026-08-05T21:02:54+00:00",
           "status": "out_of_stock",
@@ -30211,11 +29626,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:01+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 73725
-        },
-        {
           "t": "2026-11-05T23:02:54+00:00",
           "status": "out_of_stock",
           "price_cents": 73725
@@ -30276,11 +29686,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:59+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 51237
-        },
-        {
           "t": "2026-08-13T02:02:43+00:00",
           "status": "out_of_stock",
           "price_cents": 51237
@@ -30290,11 +29695,6 @@
     "https://wildmanrocketry.com/products/pr75-6g-w-lb": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-03T02:39:26+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 58923
-        },
         {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
@@ -30310,11 +29710,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/6g-reloads/cesaroni-m1590-classic-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:56+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 51237
-        },
         {
           "t": "2026-07-31T05:03:02+00:00",
           "status": "out_of_stock",
@@ -30335,11 +29730,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/3g-reloads/cesaroni-m1520-blue-streak-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:29:01+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 73725
-        },
         {
           "t": "2026-11-05T23:02:54+00:00",
           "status": "out_of_stock",
@@ -30381,11 +29771,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:03+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 97742
-        },
-        {
           "t": "2026-11-24T18:02:54+00:00",
           "status": "out_of_stock",
           "price_cents": 97742
@@ -30406,11 +29791,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:59+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 67581
-        },
-        {
           "t": "2026-06-13T17:02:39+00:00",
           "status": "out_of_stock",
           "price_cents": 67581
@@ -30430,11 +29810,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/6g-reloads/cesaroni-m2020-imax-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:58+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 84617
-        },
         {
           "t": "2026-08-10T17:02:37+00:00",
           "status": "out_of_stock",
@@ -30465,11 +29840,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/4g-reloads/cesaroni-m1800-blue-streak-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:29:03+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 97742
-        },
         {
           "t": "2026-10-24T00:03:08+00:00",
           "status": "out_of_stock",
@@ -30511,11 +29881,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:02+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 97742
-        },
-        {
           "t": "2026-08-28T02:02:52+00:00",
           "status": "out_of_stock",
           "price_cents": 97742
@@ -30535,11 +29900,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/6gxl-reloads/cesaroni-m2245-imax-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:28:59+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 108494
-        },
         {
           "t": "2026-10-06T04:04:27+00:00",
           "status": "in_stock_with_count",
@@ -30576,11 +29936,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:03+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 101232
-        },
-        {
           "t": "2026-08-21T03:02:41+00:00",
           "status": "out_of_stock",
           "price_cents": 101232
@@ -30600,11 +29955,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/4g-reloads/cesaroni-n1800-white-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:29:04+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 97742
-        },
         {
           "t": "2026-07-26T22:02:43+00:00",
           "status": "out_of_stock",
@@ -30645,11 +29995,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/5g-reloads/cesaroni-n2200-pink-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:29:04+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 120083
-        },
         {
           "t": "2026-07-31T02:02:56+00:00",
           "status": "out_of_stock",
@@ -30781,11 +30126,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:05+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 159459
-        },
-        {
           "t": "2026-07-09T13:06:33+00:00",
           "status": "out_of_stock",
           "price_cents": 159459
@@ -30846,11 +30186,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:08+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 162951
-        },
-        {
           "t": "2026-10-07T18:03:29+00:00",
           "status": "out_of_stock",
           "price_cents": 162951
@@ -30871,11 +30206,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:09+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 162951
-        },
-        {
           "t": "2026-10-19T08:03:21+00:00",
           "status": "out_of_stock",
           "price_cents": 162951
@@ -30895,11 +30225,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6gxl-reloads/cesaroni-n4100-red-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:29:09+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 162951
-        },
         {
           "t": "2026-10-09T16:03:36+00:00",
           "status": "out_of_stock",
@@ -30941,11 +30266,6 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:08+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 162951
-        },
-        {
           "t": "2026-10-14T17:03:18+00:00",
           "status": "out_of_stock",
           "price_cents": 162951
@@ -30985,11 +30305,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6gxl-reloads/cesaroni-o3400-imax-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T02:29:10+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 245893
-        },
         {
           "t": "2026-08-24T04:02:55+00:00",
           "status": "out_of_stock",
@@ -32614,6 +31929,11 @@
           "t": "2026-11-29T20:00:43+00:00",
           "status": "out_of_stock",
           "price_cents": 1900
+        },
+        {
+          "t": "2026-11-30T03:00:38+00:00",
+          "status": "unknown",
+          "price_cents": 1900
         }
       ]
     },
@@ -33383,6 +32703,11 @@
         {
           "t": "2026-11-29T20:00:43+00:00",
           "status": "out_of_stock",
+          "price_cents": 2300
+        },
+        {
+          "t": "2026-11-30T03:00:38+00:00",
+          "status": "unknown",
           "price_cents": 2300
         }
       ]
@@ -34229,6 +33554,11 @@
           "t": "2026-11-29T20:00:44+00:00",
           "status": "out_of_stock",
           "price_cents": 1900
+        },
+        {
+          "t": "2026-11-30T03:00:39+00:00",
+          "status": "unknown",
+          "price_cents": 1900
         }
       ]
     },
@@ -35008,6 +34338,11 @@
         {
           "t": "2026-11-29T20:00:44+00:00",
           "status": "out_of_stock",
+          "price_cents": 1800
+        },
+        {
+          "t": "2026-11-30T03:00:39+00:00",
+          "status": "unknown",
           "price_cents": 1800
         }
       ]
@@ -35799,6 +35134,11 @@
           "t": "2026-11-29T20:00:45+00:00",
           "status": "out_of_stock",
           "price_cents": 1899
+        },
+        {
+          "t": "2026-11-30T03:00:40+00:00",
+          "status": "unknown",
+          "price_cents": 1899
         }
       ]
     },
@@ -36569,6 +35909,11 @@
           "t": "2026-11-29T20:00:45+00:00",
           "status": "in_stock_with_count",
           "price_cents": 2300
+        },
+        {
+          "t": "2026-11-30T03:00:40+00:00",
+          "status": "unknown",
+          "price_cents": 2300
         }
       ]
     },
@@ -37279,6 +36624,11 @@
           "t": "2026-11-29T20:03:08+00:00",
           "status": "out_of_stock",
           "price_cents": 2400
+        },
+        {
+          "t": "2026-11-30T03:01:27+00:00",
+          "status": "unknown",
+          "price_cents": 2400
         }
       ]
     },
@@ -37983,6 +37333,11 @@
         {
           "t": "2026-11-29T20:03:08+00:00",
           "status": "out_of_stock",
+          "price_cents": 2400
+        },
+        {
+          "t": "2026-11-30T03:01:28+00:00",
+          "status": "unknown",
           "price_cents": 2400
         }
       ]
@@ -38764,6 +38119,11 @@
           "t": "2026-11-29T20:00:46+00:00",
           "status": "out_of_stock",
           "price_cents": 2900
+        },
+        {
+          "t": "2026-11-30T03:00:41+00:00",
+          "status": "unknown",
+          "price_cents": 2900
         }
       ]
     },
@@ -39543,6 +38903,11 @@
         {
           "t": "2026-11-29T20:00:46+00:00",
           "status": "out_of_stock",
+          "price_cents": 2300
+        },
+        {
+          "t": "2026-11-30T03:00:41+00:00",
+          "status": "unknown",
           "price_cents": 2300
         }
       ]
@@ -40328,6 +39693,11 @@
         {
           "t": "2026-11-29T20:00:47+00:00",
           "status": "out_of_stock",
+          "price_cents": 3500
+        },
+        {
+          "t": "2026-11-30T03:00:42+00:00",
+          "status": "unknown",
           "price_cents": 3500
         }
       ]
@@ -41159,6 +40529,11 @@
           "t": "2026-11-29T20:00:47+00:00",
           "status": "out_of_stock",
           "price_cents": 1199
+        },
+        {
+          "t": "2026-11-30T03:00:42+00:00",
+          "status": "unknown",
+          "price_cents": 1199
         }
       ]
     },
@@ -41928,6 +41303,11 @@
         {
           "t": "2026-11-29T20:00:48+00:00",
           "status": "out_of_stock",
+          "price_cents": 1500
+        },
+        {
+          "t": "2026-11-30T03:00:43+00:00",
+          "status": "unknown",
           "price_cents": 1500
         }
       ]
@@ -42754,6 +42134,11 @@
           "t": "2026-11-29T20:00:48+00:00",
           "status": "out_of_stock",
           "price_cents": 2599
+        },
+        {
+          "t": "2026-11-30T03:00:43+00:00",
+          "status": "unknown",
+          "price_cents": 2599
         }
       ]
     },
@@ -43523,6 +42908,11 @@
         {
           "t": "2026-11-29T20:00:49+00:00",
           "status": "out_of_stock",
+          "price_cents": 2900
+        },
+        {
+          "t": "2026-11-30T03:00:44+00:00",
+          "status": "unknown",
           "price_cents": 2900
         }
       ]
@@ -44354,6 +43744,11 @@
           "t": "2026-11-29T20:00:49+00:00",
           "status": "out_of_stock",
           "price_cents": 2500
+        },
+        {
+          "t": "2026-11-30T03:00:44+00:00",
+          "status": "unknown",
+          "price_cents": 2500
         }
       ]
     },
@@ -45123,6 +44518,11 @@
         {
           "t": "2026-11-29T20:00:50+00:00",
           "status": "out_of_stock",
+          "price_cents": 2500
+        },
+        {
+          "t": "2026-11-30T03:00:45+00:00",
+          "status": "unknown",
           "price_cents": 2500
         }
       ]
@@ -45953,6 +45353,11 @@
         {
           "t": "2026-11-29T20:00:50+00:00",
           "status": "out_of_stock",
+          "price_cents": 1500
+        },
+        {
+          "t": "2026-11-30T03:00:45+00:00",
+          "status": "unknown",
           "price_cents": 1500
         }
       ]
@@ -46889,6 +46294,11 @@
           "t": "2026-11-29T20:00:51+00:00",
           "status": "out_of_stock",
           "price_cents": 2499
+        },
+        {
+          "t": "2026-11-30T03:00:46+00:00",
+          "status": "unknown",
+          "price_cents": 2499
         }
       ]
     },
@@ -47658,6 +47068,11 @@
         {
           "t": "2026-11-29T20:00:51+00:00",
           "status": "out_of_stock",
+          "price_cents": 2499
+        },
+        {
+          "t": "2026-11-30T03:00:46+00:00",
+          "status": "unknown",
           "price_cents": 2499
         }
       ]
@@ -48489,6 +47904,11 @@
           "t": "2026-11-29T20:00:52+00:00",
           "status": "out_of_stock",
           "price_cents": 3500
+        },
+        {
+          "t": "2026-11-30T03:00:47+00:00",
+          "status": "unknown",
+          "price_cents": 3500
         }
       ]
     },
@@ -49273,6 +48693,11 @@
         {
           "t": "2026-11-29T20:00:52+00:00",
           "status": "out_of_stock",
+          "price_cents": 2300
+        },
+        {
+          "t": "2026-11-30T03:00:47+00:00",
+          "status": "unknown",
           "price_cents": 2300
         }
       ]
@@ -50064,6 +49489,11 @@
           "t": "2026-11-29T20:00:53+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:00:48+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -50763,6 +50193,11 @@
         {
           "t": "2026-11-29T20:03:11+00:00",
           "status": "out_of_stock",
+          "price_cents": 3300
+        },
+        {
+          "t": "2026-11-30T03:01:30+00:00",
+          "status": "unknown",
           "price_cents": 3300
         }
       ]
@@ -51469,6 +50904,11 @@
           "t": "2026-11-29T20:03:13+00:00",
           "status": "out_of_stock",
           "price_cents": 2700
+        },
+        {
+          "t": "2026-11-30T03:01:32+00:00",
+          "status": "unknown",
+          "price_cents": 2700
         }
       ]
     },
@@ -52169,6 +51609,11 @@
           "t": "2026-11-29T20:03:11+00:00",
           "status": "out_of_stock",
           "price_cents": 3300
+        },
+        {
+          "t": "2026-11-30T03:01:31+00:00",
+          "status": "unknown",
+          "price_cents": 3300
         }
       ]
     },
@@ -52868,6 +52313,11 @@
         {
           "t": "2026-11-29T20:03:10+00:00",
           "status": "out_of_stock",
+          "price_cents": 3300
+        },
+        {
+          "t": "2026-11-30T03:01:30+00:00",
+          "status": "unknown",
           "price_cents": 3300
         }
       ]
@@ -53574,6 +53024,11 @@
           "t": "2026-11-29T20:03:14+00:00",
           "status": "out_of_stock",
           "price_cents": 2700
+        },
+        {
+          "t": "2026-11-30T03:01:33+00:00",
+          "status": "unknown",
+          "price_cents": 2700
         }
       ]
     },
@@ -54273,6 +53728,11 @@
         {
           "t": "2026-11-29T20:03:09+00:00",
           "status": "out_of_stock",
+          "price_cents": 3400
+        },
+        {
+          "t": "2026-11-30T03:01:28+00:00",
+          "status": "unknown",
           "price_cents": 3400
         }
       ]
@@ -54984,6 +54444,11 @@
           "t": "2026-11-29T20:03:10+00:00",
           "status": "out_of_stock",
           "price_cents": 3300
+        },
+        {
+          "t": "2026-11-30T03:01:29+00:00",
+          "status": "unknown",
+          "price_cents": 3300
         }
       ]
     },
@@ -55683,6 +55148,11 @@
         {
           "t": "2026-11-29T20:03:13+00:00",
           "status": "out_of_stock",
+          "price_cents": 3300
+        },
+        {
+          "t": "2026-11-30T03:01:33+00:00",
+          "status": "unknown",
           "price_cents": 3300
         }
       ]
@@ -56388,6 +55858,11 @@
         {
           "t": "2026-11-29T20:03:12+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:31+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -57104,6 +56579,11 @@
           "t": "2026-11-29T20:03:14+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:34+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -57808,6 +57288,11 @@
         {
           "t": "2026-11-29T20:03:09+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:29+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -58514,6 +57999,11 @@
           "t": "2026-11-29T20:03:15+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:34+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -59218,6 +58708,11 @@
         {
           "t": "2026-11-29T20:03:13+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:32+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -60069,6 +59564,11 @@
           "t": "2026-11-29T20:00:53+00:00",
           "status": "out_of_stock",
           "price_cents": 2999
+        },
+        {
+          "t": "2026-11-30T03:00:48+00:00",
+          "status": "unknown",
+          "price_cents": 2999
         }
       ]
     },
@@ -60838,6 +60338,11 @@
         {
           "t": "2026-11-29T20:00:54+00:00",
           "status": "out_of_stock",
+          "price_cents": 3300
+        },
+        {
+          "t": "2026-11-30T03:00:49+00:00",
+          "status": "unknown",
           "price_cents": 3300
         }
       ]
@@ -61624,6 +61129,11 @@
           "t": "2026-11-29T20:00:54+00:00",
           "status": "out_of_stock",
           "price_cents": 2500
+        },
+        {
+          "t": "2026-11-30T03:00:49+00:00",
+          "status": "unknown",
+          "price_cents": 2500
         }
       ]
     },
@@ -62408,6 +61918,11 @@
         {
           "t": "2026-11-29T20:00:55+00:00",
           "status": "out_of_stock",
+          "price_cents": 2500
+        },
+        {
+          "t": "2026-11-30T03:00:50+00:00",
+          "status": "unknown",
           "price_cents": 2500
         }
       ]
@@ -63254,6 +62769,11 @@
           "t": "2026-11-29T20:00:55+00:00",
           "status": "out_of_stock",
           "price_cents": 3600
+        },
+        {
+          "t": "2026-11-30T03:00:50+00:00",
+          "status": "unknown",
+          "price_cents": 3600
         }
       ]
     },
@@ -64023,6 +63543,11 @@
         {
           "t": "2026-11-29T20:00:56+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:00:51+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -64854,6 +64379,11 @@
           "t": "2026-11-29T20:00:56+00:00",
           "status": "out_of_stock",
           "price_cents": 1599
+        },
+        {
+          "t": "2026-11-30T03:00:51+00:00",
+          "status": "unknown",
+          "price_cents": 1599
         }
       ]
     },
@@ -65623,6 +65153,11 @@
         {
           "t": "2026-11-29T20:00:57+00:00",
           "status": "out_of_stock",
+          "price_cents": 1800
+        },
+        {
+          "t": "2026-11-30T03:00:52+00:00",
+          "status": "unknown",
           "price_cents": 1800
         }
       ]
@@ -66408,6 +65943,11 @@
         {
           "t": "2026-11-29T20:00:58+00:00",
           "status": "out_of_stock",
+          "price_cents": 2600
+        },
+        {
+          "t": "2026-11-30T03:00:53+00:00",
+          "status": "unknown",
           "price_cents": 2600
         }
       ]
@@ -67219,6 +66759,11 @@
           "t": "2026-11-29T20:00:57+00:00",
           "status": "out_of_stock",
           "price_cents": 3600
+        },
+        {
+          "t": "2026-11-30T03:00:52+00:00",
+          "status": "unknown",
+          "price_cents": 3600
         }
       ]
     },
@@ -67988,6 +67533,11 @@
         {
           "t": "2026-11-29T20:00:58+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:00:53+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -68809,6 +68359,11 @@
           "t": "2026-11-29T20:00:59+00:00",
           "status": "out_of_stock",
           "price_cents": 4300
+        },
+        {
+          "t": "2026-11-30T03:00:54+00:00",
+          "status": "unknown",
+          "price_cents": 4300
         }
       ]
     },
@@ -69578,6 +69133,11 @@
         {
           "t": "2026-11-29T20:00:59+00:00",
           "status": "out_of_stock",
+          "price_cents": 4300
+        },
+        {
+          "t": "2026-11-30T03:00:54+00:00",
+          "status": "unknown",
           "price_cents": 4300
         }
       ]
@@ -70434,6 +69994,11 @@
           "t": "2026-11-29T20:01:00+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:00:55+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -71204,6 +70769,11 @@
           "t": "2026-11-29T20:01:00+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:00:55+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -71973,6 +71543,11 @@
         {
           "t": "2026-11-29T20:01:01+00:00",
           "status": "out_of_stock",
+          "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:00:56+00:00",
+          "status": "unknown",
           "price_cents": 2800
         }
       ]
@@ -72804,6 +72379,11 @@
           "t": "2026-11-29T20:01:01+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:00:56+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -73573,6 +73153,11 @@
         {
           "t": "2026-11-29T20:01:02+00:00",
           "status": "out_of_stock",
+          "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:00:57+00:00",
+          "status": "unknown",
           "price_cents": 2800
         }
       ]
@@ -74404,6 +73989,11 @@
           "t": "2026-11-29T20:01:02+00:00",
           "status": "out_of_stock",
           "price_cents": 3600
+        },
+        {
+          "t": "2026-11-30T03:00:57+00:00",
+          "status": "unknown",
+          "price_cents": 3600
         }
       ]
     },
@@ -75173,6 +74763,11 @@
         {
           "t": "2026-11-29T20:01:03+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:00:58+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -76034,6 +75629,11 @@
           "t": "2026-11-29T20:01:03+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:00:58+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -76804,6 +76404,11 @@
           "t": "2026-11-29T20:01:04+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:00:59+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -77573,6 +77178,11 @@
         {
           "t": "2026-11-29T20:01:04+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:00:59+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -78444,6 +78054,11 @@
           "t": "2026-11-29T20:01:05+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:00+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -79214,6 +78829,11 @@
           "t": "2026-11-29T20:01:05+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:00+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -79983,6 +79603,11 @@
         {
           "t": "2026-11-29T20:01:06+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:01+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -80849,6 +80474,11 @@
           "t": "2026-11-29T20:01:06+00:00",
           "status": "in_stock_with_count",
           "price_cents": 3800
+        },
+        {
+          "t": "2026-11-30T03:01:01+00:00",
+          "status": "unknown",
+          "price_cents": 3800
         }
       ]
     },
@@ -81619,6 +81249,11 @@
           "t": "2026-11-29T20:01:07+00:00",
           "status": "out_of_stock",
           "price_cents": 3800
+        },
+        {
+          "t": "2026-11-30T03:01:02+00:00",
+          "status": "unknown",
+          "price_cents": 3800
         }
       ]
     },
@@ -82388,6 +82023,11 @@
         {
           "t": "2026-11-29T20:01:07+00:00",
           "status": "out_of_stock",
+          "price_cents": 3800
+        },
+        {
+          "t": "2026-11-30T03:01:02+00:00",
+          "status": "unknown",
           "price_cents": 3800
         }
       ]
@@ -83183,6 +82823,11 @@
         {
           "t": "2026-11-29T20:01:08+00:00",
           "status": "out_of_stock",
+          "price_cents": 1900
+        },
+        {
+          "t": "2026-11-30T03:01:03+00:00",
+          "status": "unknown",
           "price_cents": 1900
         }
       ]
@@ -84009,6 +83654,11 @@
           "t": "2026-11-29T20:01:08+00:00",
           "status": "out_of_stock",
           "price_cents": 4300
+        },
+        {
+          "t": "2026-11-30T03:01:03+00:00",
+          "status": "unknown",
+          "price_cents": 4300
         }
       ]
     },
@@ -84778,6 +84428,11 @@
         {
           "t": "2026-11-29T20:01:09+00:00",
           "status": "out_of_stock",
+          "price_cents": 4300
+        },
+        {
+          "t": "2026-11-30T03:01:04+00:00",
+          "status": "unknown",
           "price_cents": 4300
         }
       ]
@@ -85654,6 +85309,11 @@
           "t": "2026-11-29T20:01:09+00:00",
           "status": "out_of_stock",
           "price_cents": 1800
+        },
+        {
+          "t": "2026-11-30T03:01:04+00:00",
+          "status": "unknown",
+          "price_cents": 1800
         }
       ]
     },
@@ -86424,6 +86084,11 @@
           "t": "2026-11-29T20:01:10+00:00",
           "status": "out_of_stock",
           "price_cents": 1599
+        },
+        {
+          "t": "2026-11-30T03:01:05+00:00",
+          "status": "unknown",
+          "price_cents": 1599
         }
       ]
     },
@@ -87193,6 +86858,11 @@
         {
           "t": "2026-11-29T20:01:10+00:00",
           "status": "out_of_stock",
+          "price_cents": 1800
+        },
+        {
+          "t": "2026-11-30T03:01:05+00:00",
+          "status": "unknown",
           "price_cents": 1800
         }
       ]
@@ -88024,6 +87694,11 @@
           "t": "2026-11-29T20:01:11+00:00",
           "status": "out_of_stock",
           "price_cents": 3600
+        },
+        {
+          "t": "2026-11-30T03:01:06+00:00",
+          "status": "unknown",
+          "price_cents": 3600
         }
       ]
     },
@@ -88793,6 +88468,11 @@
         {
           "t": "2026-11-29T20:01:11+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:01:06+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -89624,6 +89304,11 @@
           "t": "2026-11-29T20:01:12+00:00",
           "status": "out_of_stock",
           "price_cents": 2900
+        },
+        {
+          "t": "2026-11-30T03:01:07+00:00",
+          "status": "unknown",
+          "price_cents": 2900
         }
       ]
     },
@@ -90393,6 +90078,11 @@
         {
           "t": "2026-11-29T20:01:12+00:00",
           "status": "out_of_stock",
+          "price_cents": 2900
+        },
+        {
+          "t": "2026-11-30T03:01:07+00:00",
+          "status": "unknown",
           "price_cents": 2900
         }
       ]
@@ -91259,6 +90949,11 @@
           "t": "2026-11-29T20:01:13+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:01:08+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -92029,6 +91724,11 @@
           "t": "2026-11-29T20:01:13+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:01:08+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -92798,6 +92498,11 @@
         {
           "t": "2026-11-29T20:01:14+00:00",
           "status": "out_of_stock",
+          "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:01:09+00:00",
+          "status": "unknown",
           "price_cents": 2800
         }
       ]
@@ -93794,6 +93499,11 @@
           "t": "2026-11-29T20:01:14+00:00",
           "status": "out_of_stock",
           "price_cents": 1800
+        },
+        {
+          "t": "2026-11-30T03:01:09+00:00",
+          "status": "unknown",
+          "price_cents": 1800
         }
       ]
     },
@@ -94564,6 +94274,11 @@
           "t": "2026-11-29T20:01:15+00:00",
           "status": "out_of_stock",
           "price_cents": 1599
+        },
+        {
+          "t": "2026-11-30T03:01:10+00:00",
+          "status": "unknown",
+          "price_cents": 1599
         }
       ]
     },
@@ -95333,6 +95048,11 @@
         {
           "t": "2026-11-29T20:01:15+00:00",
           "status": "out_of_stock",
+          "price_cents": 1800
+        },
+        {
+          "t": "2026-11-30T03:01:10+00:00",
+          "status": "unknown",
           "price_cents": 1800
         }
       ]
@@ -96168,6 +95888,11 @@
         {
           "t": "2026-11-29T20:01:16+00:00",
           "status": "out_of_stock",
+          "price_cents": 1900
+        },
+        {
+          "t": "2026-11-30T03:01:11+00:00",
+          "status": "unknown",
           "price_cents": 1900
         }
       ]
@@ -97094,6 +96819,11 @@
           "t": "2026-11-29T20:03:28+00:00",
           "status": "out_of_stock",
           "price_cents": 3700
+        },
+        {
+          "t": "2026-11-30T03:01:47+00:00",
+          "status": "unknown",
+          "price_cents": 3700
         }
       ]
     },
@@ -97794,6 +97524,11 @@
           "t": "2026-11-29T20:03:23+00:00",
           "status": "out_of_stock",
           "price_cents": 3700
+        },
+        {
+          "t": "2026-11-30T03:01:43+00:00",
+          "status": "unknown",
+          "price_cents": 3700
         }
       ]
     },
@@ -98493,6 +98228,11 @@
         {
           "t": "2026-11-29T20:03:25+00:00",
           "status": "out_of_stock",
+          "price_cents": 3700
+        },
+        {
+          "t": "2026-11-30T03:01:45+00:00",
+          "status": "unknown",
           "price_cents": 3700
         }
       ]
@@ -99224,6 +98964,11 @@
           "t": "2026-11-29T20:03:15+00:00",
           "status": "out_of_stock",
           "price_cents": 4100
+        },
+        {
+          "t": "2026-11-30T03:01:35+00:00",
+          "status": "unknown",
+          "price_cents": 4100
         }
       ]
     },
@@ -99924,6 +99669,11 @@
           "t": "2026-11-29T20:03:19+00:00",
           "status": "out_of_stock",
           "price_cents": 3700
+        },
+        {
+          "t": "2026-11-30T03:01:38+00:00",
+          "status": "unknown",
+          "price_cents": 3700
         }
       ]
     },
@@ -100623,6 +100373,11 @@
         {
           "t": "2026-11-29T20:03:26+00:00",
           "status": "out_of_stock",
+          "price_cents": 4800
+        },
+        {
+          "t": "2026-11-30T03:01:45+00:00",
+          "status": "unknown",
           "price_cents": 4800
         }
       ]
@@ -101339,6 +101094,11 @@
           "t": "2026-11-29T20:03:20+00:00",
           "status": "out_of_stock",
           "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:01:39+00:00",
+          "status": "unknown",
+          "price_cents": 3900
         }
       ]
     },
@@ -102043,6 +101803,11 @@
         {
           "t": "2026-11-29T20:03:22+00:00",
           "status": "out_of_stock",
+          "price_cents": 4200
+        },
+        {
+          "t": "2026-11-30T03:01:41+00:00",
+          "status": "unknown",
           "price_cents": 4200
         }
       ]
@@ -102789,6 +102554,11 @@
           "t": "2026-11-29T20:03:28+00:00",
           "status": "out_of_stock",
           "price_cents": 4100
+        },
+        {
+          "t": "2026-11-30T03:01:48+00:00",
+          "status": "unknown",
+          "price_cents": 4100
         }
       ]
     },
@@ -103494,6 +103264,11 @@
           "t": "2026-11-29T20:03:24+00:00",
           "status": "out_of_stock",
           "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:01:44+00:00",
+          "status": "unknown",
+          "price_cents": 4500
         }
       ]
     },
@@ -104198,6 +103973,11 @@
         {
           "t": "2026-11-29T20:03:19+00:00",
           "status": "out_of_stock",
+          "price_cents": 4100
+        },
+        {
+          "t": "2026-11-30T03:01:39+00:00",
+          "status": "unknown",
           "price_cents": 4100
         }
       ]
@@ -104908,6 +104688,11 @@
         {
           "t": "2026-11-29T20:03:24+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:01:43+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -105624,6 +105409,11 @@
           "t": "2026-11-29T20:03:16+00:00",
           "status": "out_of_stock",
           "price_cents": 4400
+        },
+        {
+          "t": "2026-11-30T03:01:35+00:00",
+          "status": "unknown",
+          "price_cents": 4400
         }
       ]
     },
@@ -106329,6 +106119,11 @@
           "t": "2026-11-29T20:03:16+00:00",
           "status": "out_of_stock",
           "price_cents": 4100
+        },
+        {
+          "t": "2026-11-30T03:01:36+00:00",
+          "status": "unknown",
+          "price_cents": 4100
         }
       ]
     },
@@ -107033,6 +106828,11 @@
         {
           "t": "2026-11-29T20:03:20+00:00",
           "status": "out_of_stock",
+          "price_cents": 4100
+        },
+        {
+          "t": "2026-11-30T03:01:40+00:00",
+          "status": "unknown",
           "price_cents": 4100
         }
       ]
@@ -107744,6 +107544,11 @@
           "t": "2026-11-29T20:03:17+00:00",
           "status": "out_of_stock",
           "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:01:36+00:00",
+          "status": "unknown",
+          "price_cents": 4500
         }
       ]
     },
@@ -108448,6 +108253,11 @@
         {
           "t": "2026-11-29T20:03:26+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:01:46+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -109154,6 +108964,11 @@
           "t": "2026-11-29T20:03:17+00:00",
           "status": "out_of_stock",
           "price_cents": 4100
+        },
+        {
+          "t": "2026-11-30T03:01:37+00:00",
+          "status": "unknown",
+          "price_cents": 4100
         }
       ]
     },
@@ -109859,6 +109674,11 @@
           "t": "2026-11-29T20:03:21+00:00",
           "status": "out_of_stock",
           "price_cents": 4100
+        },
+        {
+          "t": "2026-11-30T03:01:40+00:00",
+          "status": "unknown",
+          "price_cents": 4100
         }
       ]
     },
@@ -110548,6 +110368,11 @@
         {
           "t": "2026-11-29T20:03:21+00:00",
           "status": "out_of_stock",
+          "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:01:41+00:00",
+          "status": "unknown",
           "price_cents": 3900
         }
       ]
@@ -111254,6 +111079,11 @@
           "t": "2026-11-29T20:03:25+00:00",
           "status": "out_of_stock",
           "price_cents": 4100
+        },
+        {
+          "t": "2026-11-30T03:01:44+00:00",
+          "status": "unknown",
+          "price_cents": 4100
         }
       ]
     },
@@ -111959,6 +111789,11 @@
           "t": "2026-11-29T20:03:22+00:00",
           "status": "out_of_stock",
           "price_cents": 4600
+        },
+        {
+          "t": "2026-11-30T03:01:42+00:00",
+          "status": "unknown",
+          "price_cents": 4600
         }
       ]
     },
@@ -112658,6 +112493,11 @@
         {
           "t": "2026-11-29T20:03:18+00:00",
           "status": "out_of_stock",
+          "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:01:37+00:00",
+          "status": "unknown",
           "price_cents": 3900
         }
       ]
@@ -113359,6 +113199,11 @@
           "t": "2026-11-29T20:03:18+00:00",
           "status": "out_of_stock",
           "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:01:38+00:00",
+          "status": "unknown",
+          "price_cents": 3900
         }
       ]
     },
@@ -114059,6 +113904,11 @@
           "t": "2026-11-29T20:03:23+00:00",
           "status": "out_of_stock",
           "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:01:42+00:00",
+          "status": "unknown",
+          "price_cents": 3900
         }
       ]
     },
@@ -114758,6 +114608,11 @@
         {
           "t": "2026-11-29T20:03:29+00:00",
           "status": "out_of_stock",
+          "price_cents": 3700
+        },
+        {
+          "t": "2026-11-30T03:01:48+00:00",
+          "status": "unknown",
           "price_cents": 3700
         }
       ]
@@ -115473,6 +115328,11 @@
         {
           "t": "2026-11-29T20:03:27+00:00",
           "status": "out_of_stock",
+          "price_cents": 3800
+        },
+        {
+          "t": "2026-11-30T03:01:47+00:00",
+          "status": "unknown",
           "price_cents": 3800
         }
       ]
@@ -116289,6 +116149,11 @@
           "t": "2026-11-29T20:01:16+00:00",
           "status": "out_of_stock",
           "price_cents": 1799
+        },
+        {
+          "t": "2026-11-30T03:01:11+00:00",
+          "status": "unknown",
+          "price_cents": 1799
         }
       ]
     },
@@ -117073,6 +116938,11 @@
         {
           "t": "2026-11-29T20:01:17+00:00",
           "status": "out_of_stock",
+          "price_cents": 2900
+        },
+        {
+          "t": "2026-11-30T03:01:12+00:00",
+          "status": "unknown",
           "price_cents": 2900
         }
       ]
@@ -117893,6 +117763,11 @@
         {
           "t": "2026-11-29T20:01:17+00:00",
           "status": "out_of_stock",
+          "price_cents": 2499
+        },
+        {
+          "t": "2026-11-30T03:01:12+00:00",
+          "status": "unknown",
           "price_cents": 2499
         }
       ]
@@ -118749,6 +118624,11 @@
           "t": "2026-11-29T20:01:19+00:00",
           "status": "out_of_stock",
           "price_cents": 2300
+        },
+        {
+          "t": "2026-11-30T03:01:14+00:00",
+          "status": "unknown",
+          "price_cents": 2300
         }
       ]
     },
@@ -119538,6 +119418,11 @@
         {
           "t": "2026-11-29T20:01:19+00:00",
           "status": "out_of_stock",
+          "price_cents": 2399
+        },
+        {
+          "t": "2026-11-30T03:01:14+00:00",
+          "status": "unknown",
           "price_cents": 2399
         }
       ]
@@ -120339,6 +120224,11 @@
           "t": "2026-11-29T20:01:20+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:15+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -121108,6 +120998,11 @@
         {
           "t": "2026-11-29T20:01:20+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:15+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -121969,6 +121864,11 @@
           "t": "2026-11-29T20:01:21+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:16+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -122739,6 +122639,11 @@
           "t": "2026-11-29T20:01:21+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:16+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -123508,6 +123413,11 @@
         {
           "t": "2026-11-29T20:01:22+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:17+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -124389,6 +124299,11 @@
           "t": "2026-11-29T20:01:22+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:17+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -125159,6 +125074,11 @@
           "t": "2026-11-29T20:01:23+00:00",
           "status": "out_of_stock",
           "price_cents": 1699
+        },
+        {
+          "t": "2026-11-30T03:01:18+00:00",
+          "status": "unknown",
+          "price_cents": 1699
         }
       ]
     },
@@ -125928,6 +125848,11 @@
         {
           "t": "2026-11-29T20:01:23+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:18+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -126744,6 +126669,11 @@
           "t": "2026-11-29T20:01:24+00:00",
           "status": "in_stock_with_count",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:19+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -127558,6 +127488,11 @@
         {
           "t": "2026-11-29T20:01:24+00:00",
           "status": "out_of_stock",
+          "price_cents": 2600
+        },
+        {
+          "t": "2026-11-30T03:01:19+00:00",
+          "status": "unknown",
           "price_cents": 2600
         }
       ]
@@ -128419,6 +128354,11 @@
           "t": "2026-11-29T20:01:25+00:00",
           "status": "out_of_stock",
           "price_cents": 2600
+        },
+        {
+          "t": "2026-11-30T03:01:20+00:00",
+          "status": "unknown",
+          "price_cents": 2600
         }
       ]
     },
@@ -129189,6 +129129,11 @@
           "t": "2026-11-29T20:01:25+00:00",
           "status": "out_of_stock",
           "price_cents": 2600
+        },
+        {
+          "t": "2026-11-30T03:01:20+00:00",
+          "status": "unknown",
+          "price_cents": 2600
         }
       ]
     },
@@ -129958,6 +129903,11 @@
         {
           "t": "2026-11-29T20:01:26+00:00",
           "status": "out_of_stock",
+          "price_cents": 2600
+        },
+        {
+          "t": "2026-11-30T03:01:21+00:00",
+          "status": "unknown",
           "price_cents": 2600
         }
       ]
@@ -130779,6 +130729,11 @@
           "t": "2026-11-29T20:01:26+00:00",
           "status": "out_of_stock",
           "price_cents": 2600
+        },
+        {
+          "t": "2026-11-30T03:01:21+00:00",
+          "status": "unknown",
+          "price_cents": 2600
         }
       ]
     },
@@ -131568,6 +131523,11 @@
         {
           "t": "2026-11-29T20:01:27+00:00",
           "status": "out_of_stock",
+          "price_cents": 2800
+        },
+        {
+          "t": "2026-11-30T03:01:22+00:00",
+          "status": "unknown",
           "price_cents": 2800
         }
       ]
@@ -132514,6 +132474,11 @@
           "t": "2026-11-29T20:01:27+00:00",
           "status": "out_of_stock",
           "price_cents": 3200
+        },
+        {
+          "t": "2026-11-30T03:01:22+00:00",
+          "status": "unknown",
+          "price_cents": 3200
         }
       ]
     },
@@ -133283,6 +133248,11 @@
         {
           "t": "2026-11-29T20:01:28+00:00",
           "status": "out_of_stock",
+          "price_cents": 3200
+        },
+        {
+          "t": "2026-11-30T03:01:23+00:00",
+          "status": "unknown",
           "price_cents": 3200
         }
       ]
@@ -134084,6 +134054,11 @@
           "t": "2026-11-29T20:01:29+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:24+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -134884,6 +134859,11 @@
           "t": "2026-11-29T20:01:28+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:23+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -135653,6 +135633,11 @@
         {
           "t": "2026-11-29T20:01:29+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:24+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -136514,6 +136499,11 @@
           "t": "2026-11-29T20:01:30+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:25+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -137284,6 +137274,11 @@
           "t": "2026-11-29T20:01:30+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:25+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -137973,6 +137968,11 @@
         {
           "t": "2026-11-29T20:01:31+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-11-30T03:01:26+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -138804,6 +138804,11 @@
           "t": "2026-11-29T20:01:31+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:26+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -139493,6 +139498,11 @@
         {
           "t": "2026-11-29T20:01:32+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-11-30T03:01:27+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -140874,6 +140884,11 @@
           "t": "2026-11-29T20:01:18+00:00",
           "status": "out_of_stock",
           "price_cents": 1999
+        },
+        {
+          "t": "2026-11-30T03:01:13+00:00",
+          "status": "unknown",
+          "price_cents": 1999
         }
       ]
     },
@@ -141609,6 +141624,11 @@
           "t": "2026-11-29T20:03:33+00:00",
           "status": "out_of_stock",
           "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:01:52+00:00",
+          "status": "unknown",
+          "price_cents": 3900
         }
       ]
     },
@@ -142308,6 +142328,11 @@
         {
           "t": "2026-11-29T20:03:47+00:00",
           "status": "out_of_stock",
+          "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:02:06+00:00",
+          "status": "unknown",
           "price_cents": 3900
         }
       ]
@@ -143024,6 +143049,11 @@
           "t": "2026-11-29T20:03:37+00:00",
           "status": "out_of_stock",
           "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:01:57+00:00",
+          "status": "unknown",
+          "price_cents": 3900
         }
       ]
     },
@@ -143738,6 +143768,11 @@
         {
           "t": "2026-11-29T20:03:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 4800
+        },
+        {
+          "t": "2026-11-30T03:01:58+00:00",
+          "status": "unknown",
           "price_cents": 4800
         }
       ]
@@ -144469,6 +144504,11 @@
           "t": "2026-11-29T20:03:46+00:00",
           "status": "out_of_stock",
           "price_cents": 3900
+        },
+        {
+          "t": "2026-11-30T03:02:05+00:00",
+          "status": "unknown",
+          "price_cents": 3900
         }
       ]
     },
@@ -145168,6 +145208,11 @@
         {
           "t": "2026-11-29T20:03:46+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-11-30T03:02:06+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -145884,6 +145929,11 @@
           "t": "2026-11-29T20:03:31+00:00",
           "status": "out_of_stock",
           "price_cents": 5000
+        },
+        {
+          "t": "2026-11-30T03:01:51+00:00",
+          "status": "unknown",
+          "price_cents": 5000
         }
       ]
     },
@@ -146573,6 +146623,11 @@
         {
           "t": "2026-11-29T20:03:45+00:00",
           "status": "out_of_stock",
+          "price_cents": 4800
+        },
+        {
+          "t": "2026-11-30T03:02:04+00:00",
+          "status": "unknown",
           "price_cents": 4800
         }
       ]
@@ -147289,6 +147344,11 @@
           "t": "2026-11-29T20:03:42+00:00",
           "status": "out_of_stock",
           "price_cents": 5400
+        },
+        {
+          "t": "2026-11-30T03:02:01+00:00",
+          "status": "unknown",
+          "price_cents": 5400
         }
       ]
     },
@@ -147988,6 +148048,11 @@
         {
           "t": "2026-11-29T20:03:35+00:00",
           "status": "out_of_stock",
+          "price_cents": 4800
+        },
+        {
+          "t": "2026-11-30T03:01:54+00:00",
+          "status": "unknown",
           "price_cents": 4800
         }
       ]
@@ -148689,6 +148754,11 @@
           "t": "2026-11-29T20:03:30+00:00",
           "status": "out_of_stock",
           "price_cents": 4800
+        },
+        {
+          "t": "2026-11-30T03:01:50+00:00",
+          "status": "unknown",
+          "price_cents": 4800
         }
       ]
     },
@@ -149388,6 +149458,11 @@
         {
           "t": "2026-11-29T20:03:33+00:00",
           "status": "out_of_stock",
+          "price_cents": 4800
+        },
+        {
+          "t": "2026-11-30T03:01:53+00:00",
+          "status": "unknown",
           "price_cents": 4800
         }
       ]
@@ -150089,6 +150164,11 @@
           "t": "2026-11-29T20:03:38+00:00",
           "status": "out_of_stock",
           "price_cents": 4800
+        },
+        {
+          "t": "2026-11-30T03:01:57+00:00",
+          "status": "unknown",
+          "price_cents": 4800
         }
       ]
     },
@@ -150789,6 +150869,11 @@
           "t": "2026-11-29T20:03:37+00:00",
           "status": "out_of_stock",
           "price_cents": 5900
+        },
+        {
+          "t": "2026-11-30T03:01:56+00:00",
+          "status": "unknown",
+          "price_cents": 5900
         }
       ]
     },
@@ -151488,6 +151573,11 @@
         {
           "t": "2026-11-29T20:03:42+00:00",
           "status": "out_of_stock",
+          "price_cents": 4800
+        },
+        {
+          "t": "2026-11-30T03:02:02+00:00",
+          "status": "unknown",
           "price_cents": 4800
         }
       ]
@@ -152199,6 +152289,11 @@
           "t": "2026-11-29T20:03:32+00:00",
           "status": "out_of_stock",
           "price_cents": 6300
+        },
+        {
+          "t": "2026-11-30T03:01:51+00:00",
+          "status": "unknown",
+          "price_cents": 6300
         }
       ]
     },
@@ -152903,6 +152998,11 @@
         {
           "t": "2026-11-29T20:03:45+00:00",
           "status": "out_of_stock",
+          "price_cents": 5400
+        },
+        {
+          "t": "2026-11-30T03:02:05+00:00",
+          "status": "unknown",
           "price_cents": 5400
         }
       ]
@@ -153624,6 +153724,11 @@
           "t": "2026-11-29T20:03:43+00:00",
           "status": "out_of_stock",
           "price_cents": 6400
+        },
+        {
+          "t": "2026-11-30T03:02:03+00:00",
+          "status": "unknown",
+          "price_cents": 6400
         }
       ]
     },
@@ -154339,6 +154444,11 @@
           "t": "2026-11-29T20:03:39+00:00",
           "status": "out_of_stock",
           "price_cents": 6700
+        },
+        {
+          "t": "2026-11-30T03:01:58+00:00",
+          "status": "unknown",
+          "price_cents": 6700
         }
       ]
     },
@@ -155038,6 +155148,11 @@
         {
           "t": "2026-11-29T20:03:39+00:00",
           "status": "out_of_stock",
+          "price_cents": 5400
+        },
+        {
+          "t": "2026-11-30T03:01:59+00:00",
+          "status": "unknown",
           "price_cents": 5400
         }
       ]
@@ -155749,6 +155864,11 @@
           "t": "2026-11-29T20:03:31+00:00",
           "status": "out_of_stock",
           "price_cents": 6000
+        },
+        {
+          "t": "2026-11-30T03:01:50+00:00",
+          "status": "unknown",
+          "price_cents": 6000
         }
       ]
     },
@@ -156448,6 +156568,11 @@
         {
           "t": "2026-11-29T20:03:40+00:00",
           "status": "out_of_stock",
+          "price_cents": 5400
+        },
+        {
+          "t": "2026-11-30T03:01:59+00:00",
+          "status": "unknown",
           "price_cents": 5400
         }
       ]
@@ -157159,6 +157284,11 @@
           "t": "2026-11-29T20:03:32+00:00",
           "status": "out_of_stock",
           "price_cents": 5900
+        },
+        {
+          "t": "2026-11-30T03:01:52+00:00",
+          "status": "unknown",
+          "price_cents": 5900
         }
       ]
     },
@@ -157858,6 +157988,11 @@
         {
           "t": "2026-11-29T20:03:34+00:00",
           "status": "out_of_stock",
+          "price_cents": 5400
+        },
+        {
+          "t": "2026-11-30T03:01:53+00:00",
+          "status": "unknown",
           "price_cents": 5400
         }
       ]
@@ -158569,6 +158704,11 @@
           "t": "2026-11-29T20:03:30+00:00",
           "status": "out_of_stock",
           "price_cents": 6000
+        },
+        {
+          "t": "2026-11-30T03:01:49+00:00",
+          "status": "unknown",
+          "price_cents": 6000
         }
       ]
     },
@@ -159278,6 +159418,11 @@
         {
           "t": "2026-11-29T20:03:40+00:00",
           "status": "out_of_stock",
+          "price_cents": 6100
+        },
+        {
+          "t": "2026-11-30T03:02:00+00:00",
+          "status": "unknown",
           "price_cents": 6100
         }
       ]
@@ -159989,6 +160134,11 @@
           "t": "2026-11-29T20:03:35+00:00",
           "status": "out_of_stock",
           "price_cents": 6000
+        },
+        {
+          "t": "2026-11-30T03:01:55+00:00",
+          "status": "unknown",
+          "price_cents": 6000
         }
       ]
     },
@@ -160688,6 +160838,11 @@
         {
           "t": "2026-11-29T20:03:44+00:00",
           "status": "out_of_stock",
+          "price_cents": 6400
+        },
+        {
+          "t": "2026-11-30T03:02:04+00:00",
+          "status": "unknown",
           "price_cents": 6400
         }
       ]
@@ -161394,6 +161549,11 @@
           "t": "2026-11-29T20:03:29+00:00",
           "status": "out_of_stock",
           "price_cents": 6300
+        },
+        {
+          "t": "2026-11-30T03:01:49+00:00",
+          "status": "unknown",
+          "price_cents": 6300
         }
       ]
     },
@@ -162093,6 +162253,11 @@
         {
           "t": "2026-11-29T20:03:44+00:00",
           "status": "out_of_stock",
+          "price_cents": 6900
+        },
+        {
+          "t": "2026-11-30T03:02:03+00:00",
+          "status": "unknown",
           "price_cents": 6900
         }
       ]
@@ -162809,6 +162974,11 @@
           "t": "2026-11-29T20:03:36+00:00",
           "status": "out_of_stock",
           "price_cents": 6400
+        },
+        {
+          "t": "2026-11-30T03:01:55+00:00",
+          "status": "unknown",
+          "price_cents": 6400
         }
       ]
     },
@@ -163509,6 +163679,11 @@
           "t": "2026-11-29T20:03:41+00:00",
           "status": "out_of_stock",
           "price_cents": 7200
+        },
+        {
+          "t": "2026-11-30T03:02:00+00:00",
+          "status": "unknown",
+          "price_cents": 7200
         }
       ]
     },
@@ -164198,6 +164373,11 @@
         {
           "t": "2026-11-29T20:03:41+00:00",
           "status": "out_of_stock",
+          "price_cents": 6400
+        },
+        {
+          "t": "2026-11-30T03:02:01+00:00",
+          "status": "unknown",
           "price_cents": 6400
         }
       ]
@@ -164898,6 +165078,11 @@
         {
           "t": "2026-11-29T20:03:36+00:00",
           "status": "out_of_stock",
+          "price_cents": 6400
+        },
+        {
+          "t": "2026-11-30T03:01:56+00:00",
+          "status": "unknown",
           "price_cents": 6400
         }
       ]
@@ -167264,6 +167449,11 @@
           "t": "2026-11-29T20:03:51+00:00",
           "status": "out_of_stock",
           "price_cents": 7900
+        },
+        {
+          "t": "2026-11-30T03:02:11+00:00",
+          "status": "unknown",
+          "price_cents": 7900
         }
       ]
     },
@@ -167968,6 +168158,11 @@
         {
           "t": "2026-11-29T20:03:52+00:00",
           "status": "out_of_stock",
+          "price_cents": 7600
+        },
+        {
+          "t": "2026-11-30T03:02:12+00:00",
+          "status": "unknown",
           "price_cents": 7600
         }
       ]
@@ -168679,6 +168874,11 @@
           "t": "2026-11-29T20:03:55+00:00",
           "status": "out_of_stock",
           "price_cents": 6900
+        },
+        {
+          "t": "2026-11-30T03:02:14+00:00",
+          "status": "unknown",
+          "price_cents": 6900
         }
       ]
     },
@@ -169379,6 +169579,11 @@
           "t": "2026-11-29T20:03:50+00:00",
           "status": "out_of_stock",
           "price_cents": 7300
+        },
+        {
+          "t": "2026-11-30T03:02:10+00:00",
+          "status": "unknown",
+          "price_cents": 7300
         }
       ]
     },
@@ -170068,6 +170273,11 @@
         {
           "t": "2026-11-29T20:03:56+00:00",
           "status": "out_of_stock",
+          "price_cents": 6900
+        },
+        {
+          "t": "2026-11-30T03:02:16+00:00",
+          "status": "unknown",
           "price_cents": 6900
         }
       ]
@@ -170789,6 +170999,11 @@
           "t": "2026-11-29T20:03:49+00:00",
           "status": "out_of_stock",
           "price_cents": 8700
+        },
+        {
+          "t": "2026-11-30T03:02:08+00:00",
+          "status": "unknown",
+          "price_cents": 8700
         }
       ]
     },
@@ -171488,6 +171703,11 @@
         {
           "t": "2026-11-29T20:03:52+00:00",
           "status": "out_of_stock",
+          "price_cents": 7300
+        },
+        {
+          "t": "2026-11-30T03:02:11+00:00",
+          "status": "unknown",
           "price_cents": 7300
         }
       ]
@@ -172209,6 +172429,11 @@
           "t": "2026-11-29T20:03:51+00:00",
           "status": "out_of_stock",
           "price_cents": 7300
+        },
+        {
+          "t": "2026-11-30T03:02:10+00:00",
+          "status": "unknown",
+          "price_cents": 7300
         }
       ]
     },
@@ -172908,6 +173133,11 @@
         {
           "t": "2026-11-29T20:03:55+00:00",
           "status": "out_of_stock",
+          "price_cents": 7300
+        },
+        {
+          "t": "2026-11-30T03:02:15+00:00",
+          "status": "unknown",
           "price_cents": 7300
         }
       ]
@@ -173644,6 +173874,11 @@
           "t": "2026-11-29T20:03:54+00:00",
           "status": "out_of_stock",
           "price_cents": 9400
+        },
+        {
+          "t": "2026-11-30T03:02:14+00:00",
+          "status": "unknown",
+          "price_cents": 9400
         }
       ]
     },
@@ -174349,6 +174584,11 @@
           "t": "2026-11-29T20:03:49+00:00",
           "status": "out_of_stock",
           "price_cents": 8700
+        },
+        {
+          "t": "2026-11-30T03:02:09+00:00",
+          "status": "unknown",
+          "price_cents": 8700
         }
       ]
     },
@@ -175048,6 +175288,11 @@
         {
           "t": "2026-11-29T20:03:54+00:00",
           "status": "out_of_stock",
+          "price_cents": 9300
+        },
+        {
+          "t": "2026-11-30T03:02:13+00:00",
+          "status": "unknown",
           "price_cents": 9300
         }
       ]
@@ -175749,6 +175994,11 @@
           "t": "2026-11-29T20:03:48+00:00",
           "status": "out_of_stock",
           "price_cents": 9500
+        },
+        {
+          "t": "2026-11-30T03:02:07+00:00",
+          "status": "unknown",
+          "price_cents": 9500
         }
       ]
     },
@@ -176449,6 +176699,11 @@
           "t": "2026-11-29T20:03:57+00:00",
           "status": "out_of_stock",
           "price_cents": 8800
+        },
+        {
+          "t": "2026-11-30T03:02:17+00:00",
+          "status": "unknown",
+          "price_cents": 8800
         }
       ]
     },
@@ -177148,6 +177403,11 @@
         {
           "t": "2026-11-29T20:03:57+00:00",
           "status": "out_of_stock",
+          "price_cents": 8800
+        },
+        {
+          "t": "2026-11-30T03:02:16+00:00",
+          "status": "unknown",
           "price_cents": 8800
         }
       ]
@@ -177858,6 +178118,11 @@
         {
           "t": "2026-11-29T20:03:50+00:00",
           "status": "out_of_stock",
+          "price_cents": 8700
+        },
+        {
+          "t": "2026-11-30T03:02:09+00:00",
+          "status": "unknown",
           "price_cents": 8700
         }
       ]
@@ -178614,6 +178879,11 @@
           "t": "2026-11-29T20:03:56+00:00",
           "status": "out_of_stock",
           "price_cents": 8800
+        },
+        {
+          "t": "2026-11-30T03:02:15+00:00",
+          "status": "unknown",
+          "price_cents": 8800
         }
       ]
     },
@@ -179313,6 +179583,11 @@
         {
           "t": "2026-11-29T20:03:48+00:00",
           "status": "out_of_stock",
+          "price_cents": 10300
+        },
+        {
+          "t": "2026-11-30T03:02:08+00:00",
+          "status": "unknown",
           "price_cents": 10300
         }
       ]
@@ -180044,6 +180319,11 @@
           "t": "2026-11-29T20:03:47+00:00",
           "status": "out_of_stock",
           "price_cents": 12700
+        },
+        {
+          "t": "2026-11-30T03:02:07+00:00",
+          "status": "unknown",
+          "price_cents": 12700
         }
       ]
     },
@@ -180763,6 +181043,11 @@
         {
           "t": "2026-11-29T20:03:53+00:00",
           "status": "out_of_stock",
+          "price_cents": 10100
+        },
+        {
+          "t": "2026-11-30T03:02:13+00:00",
+          "status": "unknown",
           "price_cents": 10100
         }
       ]
@@ -191333,6 +191618,11 @@
         {
           "t": "2026-11-29T20:00:42+00:00",
           "status": "out_of_stock",
+          "price_cents": 69300
+        },
+        {
+          "t": "2026-11-30T03:00:37+00:00",
+          "status": "unknown",
           "price_cents": 69300
         }
       ]
