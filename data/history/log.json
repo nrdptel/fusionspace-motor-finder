@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T09:07:38+00:00",
+  "updated_at": "2026-11-30T10:07:33+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -20296,11 +20296,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T09:31:05+00:00",
-          "status": "out_of_stock",
-          "price_cents": 8595
-        },
-        {
           "t": "2026-06-03T11:34:07+00:00",
           "status": "out_of_stock",
           "price_cents": 6119
@@ -20370,11 +20365,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-d2-3t-p-rms-rc-reload-kit-3-pack-1851.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T09:31:06+00:00",
-          "status": "out_of_stock",
-          "price_cents": null
-        },
         {
           "t": "2026-06-03T11:34:08+00:00",
           "status": "out_of_stock",
@@ -23891,11 +23881,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T09:35:27+00:00",
-          "status": "in_stock",
-          "price_cents": 27719
-        },
-        {
           "t": "2026-06-03T11:38:29+00:00",
           "status": "in_stock",
           "price_cents": null
@@ -24075,11 +24060,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-l875dm-ps-75mm-dms-hazmat-1585.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T09:35:38+00:00",
-          "status": "in_stock",
-          "price_cents": 27719
-        },
         {
           "t": "2026-06-03T11:38:40+00:00",
           "status": "in_stock",
@@ -24570,11 +24550,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-o5280x-ps-98mm-dms-hazmat-special-order-2040.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T09:36:15+00:00",
-          "status": "special_order",
-          "price_cents": 27719
-        },
         {
           "t": "2026-06-03T11:39:18+00:00",
           "status": "special_order",
