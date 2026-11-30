@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T20:07:34+00:00",
+  "updated_at": "2026-11-30T21:07:27+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -4225,11 +4225,6 @@
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/98mm/dms-rocket-motors/aerotech-o5500-propellant-x-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-03T21:01:52+00:00",
-          "status": "out_of_stock",
-          "price_cents": 299999
-        },
         {
           "t": "2026-07-29T01:01:56+00:00",
           "status": "out_of_stock",
@@ -19669,6 +19664,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 335999
+        },
+        {
+          "t": "2026-11-30T21:00:38+00:00",
+          "status": "in_stock",
+          "price_cents": 335999
         }
       ]
     },
@@ -21338,6 +21338,11 @@
         {
           "t": "2026-07-03T19:26:57+00:00",
           "status": "in_stock",
+          "price_cents": 4306
+        },
+        {
+          "t": "2026-11-30T21:01:46+00:00",
+          "status": "out_of_stock",
           "price_cents": 4306
         }
       ]
