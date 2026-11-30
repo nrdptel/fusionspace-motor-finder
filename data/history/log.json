@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T00:08:14+00:00",
+  "updated_at": "2026-11-30T01:07:28+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -5019,6 +5019,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 2999
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 2999
         }
       ]
     },
@@ -8304,6 +8309,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 4399
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 4399
         }
       ]
     },
@@ -9279,6 +9289,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 4399
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 4399
         }
       ]
     },
@@ -9739,6 +9754,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 3949
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 3949
         }
       ]
     },
@@ -10059,6 +10079,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 3949
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 3949
         }
       ]
     },
@@ -10368,6 +10393,11 @@
         {
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 4749
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
           "price_cents": 4749
         }
       ]
@@ -10853,6 +10883,11 @@
         {
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 5049
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
           "price_cents": 5049
         }
       ]
@@ -11819,6 +11854,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 12999
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 12999
         }
       ]
     },
@@ -12123,6 +12163,11 @@
         {
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 6949
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
           "price_cents": 6949
         }
       ]
@@ -12534,6 +12579,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 6949
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 6949
         }
       ]
     },
@@ -12679,6 +12729,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 6949
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 6949
         }
       ]
     },
@@ -12759,6 +12814,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 9299
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 9299
         }
       ]
     },
@@ -12828,6 +12888,11 @@
         {
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 8199
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
           "price_cents": 8199
         }
       ]
@@ -13013,6 +13078,11 @@
         {
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 10099
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
           "price_cents": 10099
         }
       ]
@@ -16474,6 +16544,11 @@
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 22799
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
+          "price_cents": 22799
         }
       ]
     },
@@ -16638,6 +16713,11 @@
         {
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 19499
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
           "price_cents": 19499
         }
       ]
@@ -17838,6 +17918,11 @@
         {
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 32499
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
           "price_cents": 32499
         }
       ]
@@ -19188,6 +19273,11 @@
         {
           "t": "2026-11-29T05:00:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 64799
+        },
+        {
+          "t": "2026-11-30T01:01:09+00:00",
+          "status": "in_stock",
           "price_cents": 64799
         }
       ]
