@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-11-30T07:05:17+00:00",
+  "updated_at": "2026-11-30T08:07:37+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -20141,11 +20141,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T07:33:06+00:00",
-          "status": "out_of_stock",
-          "price_cents": null
-        },
-        {
           "t": "2026-06-03T23:31:11+00:00",
           "status": "out_of_stock",
           "price_cents": 27719
@@ -20195,11 +20190,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-c3-4t-p-rms-rc-reload-kit-3-pack-1848.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T07:33:07+00:00",
-          "status": "out_of_stock",
-          "price_cents": null
-        },
         {
           "t": "2026-06-03T11:34:00+00:00",
           "status": "out_of_stock",
@@ -20381,11 +20371,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T07:33:15+00:00",
-          "status": "out_of_stock",
-          "price_cents": 10529
-        },
-        {
           "t": "2026-06-03T09:31:06+00:00",
           "status": "out_of_stock",
           "price_cents": null
@@ -20525,11 +20510,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-d7-rct-rms-rc-reload-kit-3-pack-1852.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T07:33:21+00:00",
-          "status": "in_stock",
-          "price_cents": 27719
-        },
         {
           "t": "2026-06-03T11:34:14+00:00",
           "status": "in_stock",
@@ -23586,11 +23566,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T07:37:50+00:00",
-          "status": "out_of_stock",
-          "price_cents": null
-        },
-        {
           "t": "2026-06-03T15:35:10+00:00",
           "status": "out_of_stock",
           "price_cents": 5219
@@ -24101,11 +24076,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-03T07:37:47+00:00",
-          "status": "in_stock",
-          "price_cents": null
-        },
-        {
           "t": "2026-06-03T09:35:38+00:00",
           "status": "in_stock",
           "price_cents": 27719
@@ -24600,11 +24570,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-o5280x-ps-98mm-dms-hazmat-special-order-2040.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-03T07:38:24+00:00",
-          "status": "special_order",
-          "price_cents": 240499
-        },
         {
           "t": "2026-06-03T09:36:15+00:00",
           "status": "special_order",
