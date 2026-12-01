@@ -221,10 +221,10 @@
     "price_high_cents": 4749
   },
   "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/240-reloads/aerotech-h210r-14a-redline-rocket-motor.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-29T01:01:06+00:00",
-    "last_change_at": "2026-07-29T01:01:06+00:00",
+    "last_change_at": "2026-12-01T17:02:34+00:00",
     "last_in_stock_at": "2026-07-29T01:01:06+00:00",
     "last_restock_at": null,
     "restock_count": 0,
