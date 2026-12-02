@@ -48805,14 +48805,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-22T02:42:36+00:00",
-    "last_change_at": "2026-10-23T18:02:00+00:00",
+    "last_change_at": "2026-12-02T20:00:59+00:00",
     "last_in_stock_at": "2026-07-22T02:42:36+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3999,
-    "price_prev_cents": null,
-    "price_low_cents": 3999,
-    "price_high_cents": 3999
+    "price_current_cents": 4000,
+    "price_prev_cents": 3999,
+    "price_low_cents": 4000,
+    "price_high_cents": 4000
   },
   "https://www.erockets.biz/aerotech-24mm-composite-model-rocket-motor-rms-f24-7w-3pk-aer-62407-required-to-pay-for-ups-ground-shipping/": {
     "currently_in_stock": true,
@@ -49091,14 +49091,14 @@
     "currently_in_stock": true,
     "status_current": "in_stock",
     "first_seen_at": "2026-07-22T02:42:32+00:00",
-    "last_change_at": "2026-07-22T02:42:32+00:00",
-    "last_in_stock_at": "2026-07-22T02:42:32+00:00",
+    "last_change_at": "2026-12-02T20:00:56+00:00",
+    "last_in_stock_at": "2026-12-02T20:00:56+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3999,
-    "price_prev_cents": null,
-    "price_low_cents": 3999,
-    "price_high_cents": 3999
+    "price_current_cents": 3800,
+    "price_prev_cents": 3999,
+    "price_low_cents": 3800,
+    "price_high_cents": 3800
   },
   "https://www.erockets.biz/aerotech-29mm-composite-model-rocket-motor-single-use-f52-8c-2pk-aer-65214-required-to-pay-for-ups-ground-shipping/": {
     "currently_in_stock": true,
@@ -49624,13 +49624,13 @@
     "currently_in_stock": true,
     "status_current": "in_stock",
     "first_seen_at": "2026-10-22T22:00:32+00:00",
-    "last_change_at": "2026-11-18T02:00:34+00:00",
-    "last_in_stock_at": "2026-11-18T02:00:34+00:00",
+    "last_change_at": "2026-12-02T20:00:55+00:00",
+    "last_in_stock_at": "2026-12-02T20:00:55+00:00",
     "last_restock_at": "2026-11-18T02:00:34+00:00",
     "restock_count": 1,
-    "price_current_cents": 4399,
-    "price_prev_cents": null,
-    "price_low_cents": 4399,
+    "price_current_cents": 4000,
+    "price_prev_cents": 4399,
+    "price_low_cents": 4000,
     "price_high_cents": 4399
   }
 }
