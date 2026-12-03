@@ -18943,15 +18943,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/1g-reloads/cesaroni-e22-13a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:57+00:00",
-    "last_change_at": "2026-06-03T02:27:57+00:00",
+    "first_seen_at": "2026-12-03T18:02:12+00:00",
+    "last_change_at": "2026-12-03T18:02:12+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 2512,
+    "price_current_cents": 2261,
     "price_prev_cents": null,
-    "price_low_cents": 2512,
-    "price_high_cents": 2512
+    "price_low_cents": 2261,
+    "price_high_cents": 2261
   },
   "https://wildmanrocketry.com/products/pr24-1g-ss": {
     "currently_in_stock": false,
@@ -18970,14 +18970,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-04T02:02:52+00:00",
-    "last_change_at": "2026-10-04T02:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:13+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 2512,
-    "price_prev_cents": null,
-    "price_low_cents": 2512,
-    "price_high_cents": 2512
+    "price_current_cents": 2261,
+    "price_prev_cents": 2512,
+    "price_low_cents": 2261,
+    "price_high_cents": 2261
   },
   "https://wildmanrocketry.com/products/pr24-1g-wt": {
     "currently_in_stock": false,
@@ -18995,15 +18995,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/1g-reloads/cesaroni-f36-11a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:03+00:00",
-    "last_change_at": "2026-06-03T02:28:03+00:00",
+    "first_seen_at": "2026-12-03T18:02:16+00:00",
+    "last_change_at": "2026-12-03T18:02:16+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3350,
+    "price_current_cents": 3015,
     "price_prev_cents": null,
-    "price_low_cents": 3350,
-    "price_high_cents": 3350
+    "price_low_cents": 3015,
+    "price_high_cents": 3015
   },
   "https://wildmanrocketry.com/products/pr29-1g-ss": {
     "currently_in_stock": false,
@@ -19021,15 +19021,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/2g-reloads/cesaroni-f51-13a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:57+00:00",
-    "last_change_at": "2026-06-03T02:27:57+00:00",
+    "first_seen_at": "2026-12-03T18:02:13+00:00",
+    "last_change_at": "2026-12-03T18:02:13+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 2791,
+    "price_current_cents": 2512,
     "price_prev_cents": null,
-    "price_low_cents": 2791,
-    "price_high_cents": 2791
+    "price_low_cents": 2512,
+    "price_high_cents": 2512
   },
   "https://wildmanrocketry.com/products/pr24-2g-b": {
     "currently_in_stock": false,
@@ -19048,14 +19048,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-04T02:02:57+00:00",
-    "last_change_at": "2026-10-04T02:02:57+00:00",
+    "last_change_at": "2026-12-03T18:02:16+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3350,
-    "price_prev_cents": null,
-    "price_low_cents": 3350,
-    "price_high_cents": 3350
+    "price_current_cents": 3015,
+    "price_prev_cents": 3350,
+    "price_low_cents": 3015,
+    "price_high_cents": 3015
   },
   "https://wildmanrocketry.com/products/pr29-1g-b": {
     "currently_in_stock": false,
@@ -19074,14 +19074,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-17T01:02:14+00:00",
-    "last_change_at": "2026-10-17T01:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:16+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 2637,
-    "price_prev_cents": null,
-    "price_low_cents": 2637,
-    "price_high_cents": 2637
+    "price_current_cents": 2373,
+    "price_prev_cents": 2637,
+    "price_low_cents": 2373,
+    "price_high_cents": 2373
   },
   "https://wildmanrocketry.com/products/pr29-1g-w": {
     "currently_in_stock": false,
@@ -19100,14 +19100,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-05T01:02:09+00:00",
-    "last_change_at": "2026-09-05T01:02:09+00:00",
+    "last_change_at": "2026-12-03T18:02:13+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 2791,
-    "price_prev_cents": null,
-    "price_low_cents": 2791,
-    "price_high_cents": 2791
+    "price_current_cents": 2512,
+    "price_prev_cents": 2791,
+    "price_low_cents": 2512,
+    "price_high_cents": 2512
   },
   "https://wildmanrocketry.com/products/pr24-2g-wt": {
     "currently_in_stock": false,
@@ -19126,14 +19126,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-25T22:02:01+00:00",
-    "last_change_at": "2026-07-25T22:02:01+00:00",
+    "last_change_at": "2026-12-03T18:02:16+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3489,
-    "price_prev_cents": null,
-    "price_low_cents": 3489,
-    "price_high_cents": 3489
+    "price_current_cents": 3140,
+    "price_prev_cents": 3489,
+    "price_low_cents": 3140,
+    "price_high_cents": 3140
   },
   "https://wildmanrocketry.com/products/pr29-1g-i": {
     "currently_in_stock": false,
@@ -19151,15 +19151,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/1g-reloads/cesaroni-f31-12a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:02+00:00",
-    "last_change_at": "2026-06-03T02:28:02+00:00",
+    "first_seen_at": "2026-12-03T18:02:16+00:00",
+    "last_change_at": "2026-12-03T18:02:16+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3350,
+    "price_current_cents": 3015,
     "price_prev_cents": null,
-    "price_low_cents": 3350,
-    "price_high_cents": 3350
+    "price_low_cents": 3015,
+    "price_high_cents": 3015
   },
   "https://wildmanrocketry.com/products/pr29-1g-c": {
     "currently_in_stock": false,
@@ -19178,14 +19178,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-10T02:02:16+00:00",
-    "last_change_at": "2026-09-10T02:02:16+00:00",
+    "last_change_at": "2026-12-03T18:02:17+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3350,
-    "price_prev_cents": null,
-    "price_low_cents": 3350,
-    "price_high_cents": 3350
+    "price_current_cents": 3015,
+    "price_prev_cents": 3350,
+    "price_low_cents": 3015,
+    "price_high_cents": 3015
   },
   "https://wildmanrocketry.com/products/pr29-1g-wt": {
     "currently_in_stock": false,
@@ -19203,15 +19203,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/3g-reloads/cesaroni-f50-13a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:58+00:00",
-    "last_change_at": "2026-06-03T02:27:58+00:00",
+    "first_seen_at": "2026-12-03T18:02:13+00:00",
+    "last_change_at": "2026-12-03T18:02:13+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3070,
+    "price_current_cents": 2763,
     "price_prev_cents": null,
-    "price_low_cents": 3070,
-    "price_high_cents": 3070
+    "price_low_cents": 2763,
+    "price_high_cents": 2763
   },
   "https://wildmanrocketry.com/products/pr24-3g-sk": {
     "currently_in_stock": false,
@@ -19229,15 +19229,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/3g-reloads/cesaroni-f79-13a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:59+00:00",
-    "last_change_at": "2026-06-03T02:27:59+00:00",
+    "first_seen_at": "2026-12-03T18:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:14+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3070,
+    "price_current_cents": 2763,
     "price_prev_cents": null,
-    "price_low_cents": 3070,
-    "price_high_cents": 3070
+    "price_low_cents": 2763,
+    "price_high_cents": 2763
   },
   "https://wildmanrocketry.com/products/pr24-3g-ss": {
     "currently_in_stock": false,
@@ -19255,15 +19255,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/3g-reloads/cesaroni-f30-6a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:58+00:00",
-    "last_change_at": "2026-06-03T02:27:58+00:00",
+    "first_seen_at": "2026-12-03T18:02:13+00:00",
+    "last_change_at": "2026-12-03T18:02:13+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3070,
+    "price_current_cents": 2763,
     "price_prev_cents": null,
-    "price_low_cents": 3070,
-    "price_high_cents": 3070
+    "price_low_cents": 2763,
+    "price_high_cents": 2763
   },
   "https://wildmanrocketry.com/products/pr24-3g-w": {
     "currently_in_stock": false,
@@ -19281,15 +19281,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/3g-reloads/cesaroni-f85-15a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:59+00:00",
-    "last_change_at": "2026-06-03T02:27:59+00:00",
+    "first_seen_at": "2026-12-03T18:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:14+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3070,
+    "price_current_cents": 2763,
     "price_prev_cents": null,
-    "price_low_cents": 3070,
-    "price_high_cents": 3070
+    "price_low_cents": 2763,
+    "price_high_cents": 2763
   },
   "https://wildmanrocketry.com/products/pr24-3g-wt": {
     "currently_in_stock": false,
@@ -19307,15 +19307,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/3g-reloads/cesaroni-f51-12a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:59+00:00",
-    "last_change_at": "2026-06-03T02:27:59+00:00",
+    "first_seen_at": "2026-12-03T18:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:14+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3070,
+    "price_current_cents": 2763,
     "price_prev_cents": null,
-    "price_low_cents": 3070,
-    "price_high_cents": 3070
+    "price_low_cents": 2763,
+    "price_high_cents": 2763
   },
   "https://wildmanrocketry.com/products/pr24-3g-c": {
     "currently_in_stock": false,
@@ -19333,15 +19333,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/2g-reloads/cesaroni-g83-14a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:05+00:00",
-    "last_change_at": "2026-06-03T02:28:05+00:00",
+    "first_seen_at": "2026-12-03T18:02:18+00:00",
+    "last_change_at": "2026-12-03T18:02:18+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3769,
+    "price_current_cents": 3392,
     "price_prev_cents": null,
-    "price_low_cents": 3769,
-    "price_high_cents": 3769
+    "price_low_cents": 3392,
+    "price_high_cents": 3392
   },
   "https://wildmanrocketry.com/products/pr29-2g-b": {
     "currently_in_stock": false,
@@ -19360,14 +19360,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-05T01:02:13+00:00",
-    "last_change_at": "2026-09-05T01:02:13+00:00",
+    "last_change_at": "2026-12-03T18:02:17+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3769,
-    "price_prev_cents": null,
-    "price_low_cents": 3769,
-    "price_high_cents": 3769
+    "price_current_cents": 3392,
+    "price_prev_cents": 3769,
+    "price_low_cents": 3392,
+    "price_high_cents": 3392
   },
   "https://wildmanrocketry.com/products/pr29-2g-c": {
     "currently_in_stock": false,
@@ -19386,14 +19386,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-17T04:02:12+00:00",
-    "last_change_at": "2026-07-17T04:02:12+00:00",
+    "last_change_at": "2026-12-03T18:02:17+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3769,
-    "price_prev_cents": null,
-    "price_low_cents": 3769,
-    "price_high_cents": 3769
+    "price_current_cents": 3392,
+    "price_prev_cents": 3769,
+    "price_low_cents": 3392,
+    "price_high_cents": 3392
   },
   "https://wildmanrocketry.com/products/pr29-2g-w": {
     "currently_in_stock": false,
@@ -19411,15 +19411,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/6g-reloads/cesaroni-g100-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:59+00:00",
-    "last_change_at": "2026-06-03T02:27:59+00:00",
+    "first_seen_at": "2026-12-03T18:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:14+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4188,
+    "price_current_cents": 3769,
     "price_prev_cents": null,
-    "price_low_cents": 4188,
-    "price_high_cents": 4188
+    "price_low_cents": 3769,
+    "price_high_cents": 3769
   },
   "https://wildmanrocketry.com/products/pr24-6g-sk": {
     "currently_in_stock": false,
@@ -19437,15 +19437,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/2g-reloads/cesaroni-g126-13a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:03+00:00",
-    "last_change_at": "2026-06-03T02:28:03+00:00",
+    "first_seen_at": "2026-12-03T18:02:17+00:00",
+    "last_change_at": "2026-12-03T18:02:17+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3769,
+    "price_current_cents": 3392,
     "price_prev_cents": null,
-    "price_low_cents": 3769,
-    "price_high_cents": 3769
+    "price_low_cents": 3392,
+    "price_high_cents": 3392
   },
   "https://wildmanrocketry.com/products/pr29-2g-wt": {
     "currently_in_stock": false,
@@ -19464,14 +19464,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-06-09T16:02:28+00:00",
-    "last_change_at": "2026-06-09T16:02:28+00:00",
+    "last_change_at": "2026-12-03T18:02:27+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4885,
-    "price_prev_cents": null,
-    "price_low_cents": 4885,
-    "price_high_cents": 4885
+    "price_current_cents": 4397,
+    "price_prev_cents": 4885,
+    "price_low_cents": 4397,
+    "price_high_cents": 4397
   },
   "https://wildmanrocketry.com/products/pr38-1g-sk": {
     "currently_in_stock": false,
@@ -19490,14 +19490,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-07T16:02:12+00:00",
-    "last_change_at": "2026-09-07T16:02:12+00:00",
+    "last_change_at": "2026-12-03T18:02:19+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
-    "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_current_cents": 3642,
+    "price_prev_cents": 4047,
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://wildmanrocketry.com/products/pr29-3g-ss": {
     "currently_in_stock": false,
@@ -19515,15 +19515,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g46-11a-classic-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:15+00:00",
-    "last_change_at": "2026-06-03T02:28:15+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:15+00:00",
+    "first_seen_at": "2026-12-03T18:02:26+00:00",
+    "last_change_at": "2026-12-03T18:02:26+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:26+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4327,
+    "price_current_cents": 3894,
     "price_prev_cents": null,
-    "price_low_cents": 4327,
-    "price_high_cents": 4327
+    "price_low_cents": 3894,
+    "price_high_cents": 3894
   },
   "https://wildmanrocketry.com/products/pr38-1g-c": {
     "currently_in_stock": false,
@@ -19542,14 +19542,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-05T01:02:23+00:00",
-    "last_change_at": "2026-09-05T01:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:27+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4466,
-    "price_prev_cents": null,
-    "price_low_cents": 4466,
-    "price_high_cents": 4466
+    "price_current_cents": 4019,
+    "price_prev_cents": 4466,
+    "price_low_cents": 4019,
+    "price_high_cents": 4019
   },
   "https://wildmanrocketry.com/products/pr38-1g-ss": {
     "currently_in_stock": false,
@@ -19567,15 +19567,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/6g-reloads/cesaroni-g84-10a-green3-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:01+00:00",
-    "last_change_at": "2026-06-03T02:28:01+00:00",
+    "first_seen_at": "2026-12-03T18:02:16+00:00",
+    "last_change_at": "2026-12-03T18:02:16+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4188,
+    "price_current_cents": 3769,
     "price_prev_cents": null,
-    "price_low_cents": 4188,
-    "price_high_cents": 4188
+    "price_low_cents": 3769,
+    "price_high_cents": 3769
   },
   "https://wildmanrocketry.com/products/pr24-6g-g": {
     "currently_in_stock": false,
@@ -19594,14 +19594,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-06-14T04:02:19+00:00",
-    "last_change_at": "2026-06-14T04:02:19+00:00",
+    "last_change_at": "2026-12-03T18:02:26+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4607,
-    "price_prev_cents": null,
-    "price_low_cents": 4607,
-    "price_high_cents": 4607
+    "price_current_cents": 4146,
+    "price_prev_cents": 4607,
+    "price_low_cents": 4146,
+    "price_high_cents": 4146
   },
   "https://wildmanrocketry.com/products/pr38-1g-r": {
     "currently_in_stock": false,
@@ -19619,15 +19619,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/6g-reloads/cesaroni-g127-14a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:00+00:00",
-    "last_change_at": "2026-06-03T02:28:00+00:00",
+    "first_seen_at": "2026-12-03T18:02:15+00:00",
+    "last_change_at": "2026-12-03T18:02:15+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4188,
+    "price_current_cents": 3769,
     "price_prev_cents": null,
-    "price_low_cents": 4188,
-    "price_high_cents": 4188
+    "price_low_cents": 3769,
+    "price_high_cents": 3769
   },
   "https://wildmanrocketry.com/products/pr24-6g-r": {
     "currently_in_stock": false,
@@ -19645,15 +19645,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g58-13a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:16+00:00",
-    "last_change_at": "2026-06-03T02:28:16+00:00",
+    "first_seen_at": "2026-12-03T18:02:26+00:00",
+    "last_change_at": "2026-12-03T18:02:26+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4607,
+    "price_current_cents": 4146,
     "price_prev_cents": null,
-    "price_low_cents": 4607,
-    "price_high_cents": 4607
+    "price_low_cents": 4146,
+    "price_high_cents": 4146
   },
   "https://wildmanrocketry.com/products/pr38-1g-w": {
     "currently_in_stock": false,
@@ -19672,14 +19672,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-13T06:02:20+00:00",
-    "last_change_at": "2026-08-13T06:02:20+00:00",
+    "last_change_at": "2026-12-03T18:02:18+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4466,
-    "price_prev_cents": null,
-    "price_low_cents": 4466,
-    "price_high_cents": 4466
+    "price_current_cents": 4019,
+    "price_prev_cents": 4466,
+    "price_low_cents": 4019,
+    "price_high_cents": 4019
   },
   "https://wildmanrocketry.com/products/pr29-3g-sk": {
     "currently_in_stock": false,
@@ -19697,28 +19697,28 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/6g-reloads/cesaroni-g107-12a-white-dual-thrust-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:01+00:00",
-    "last_change_at": "2026-06-03T02:28:01+00:00",
+    "first_seen_at": "2026-12-03T18:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:14+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4188,
+    "price_current_cents": 3769,
     "price_prev_cents": null,
-    "price_low_cents": 4188,
-    "price_high_cents": 4188
+    "price_low_cents": 3769,
+    "price_high_cents": 3769
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/6g-reloads/cesaroni-g145-15a-pink-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:00+00:00",
-    "last_change_at": "2026-06-03T02:28:00+00:00",
+    "first_seen_at": "2026-12-03T18:02:15+00:00",
+    "last_change_at": "2026-12-03T18:02:15+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4188,
+    "price_current_cents": 3769,
     "price_prev_cents": null,
-    "price_low_cents": 4188,
-    "price_high_cents": 4188
+    "price_low_cents": 3769,
+    "price_high_cents": 3769
   },
   "https://wildmanrocketry.com/products/pr24-6g-p": {
     "currently_in_stock": false,
@@ -19736,15 +19736,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g115-13a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:15+00:00",
-    "last_change_at": "2026-06-03T02:28:15+00:00",
+    "first_seen_at": "2026-12-03T18:02:26+00:00",
+    "last_change_at": "2026-12-03T18:02:26+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4607,
+    "price_current_cents": 4146,
     "price_prev_cents": null,
-    "price_low_cents": 4607,
-    "price_high_cents": 4607
+    "price_low_cents": 4146,
+    "price_high_cents": 4146
   },
   "https://wildmanrocketry.com/products/pr38-1g-wt": {
     "currently_in_stock": false,
@@ -19762,15 +19762,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g78-15a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:17+00:00",
-    "last_change_at": "2026-06-03T02:28:17+00:00",
+    "first_seen_at": "2026-12-03T18:02:27+00:00",
+    "last_change_at": "2026-12-03T18:02:27+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4607,
+    "price_current_cents": 4146,
     "price_prev_cents": null,
-    "price_low_cents": 4607,
-    "price_high_cents": 4607
+    "price_low_cents": 4146,
+    "price_high_cents": 4146
   },
   "https://wildmanrocketry.com/products/pr38-1g-b": {
     "currently_in_stock": false,
@@ -19788,28 +19788,28 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/6g-reloads/cesaroni-g117-11a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:00+00:00",
-    "last_change_at": "2026-06-03T02:28:00+00:00",
+    "first_seen_at": "2026-12-03T18:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:14+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4188,
+    "price_current_cents": 3769,
     "price_prev_cents": null,
-    "price_low_cents": 4188,
-    "price_high_cents": 4188
+    "price_low_cents": 3769,
+    "price_high_cents": 3769
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/6g-reloads/cesaroni-g150-13a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:00+00:00",
-    "last_change_at": "2026-06-03T02:28:00+00:00",
+    "first_seen_at": "2026-12-03T18:02:15+00:00",
+    "last_change_at": "2026-12-03T18:02:15+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4188,
+    "price_current_cents": 3769,
     "price_prev_cents": null,
-    "price_low_cents": 4188,
-    "price_high_cents": 4188
+    "price_low_cents": 3769,
+    "price_high_cents": 3769
   },
   "https://wildmanrocketry.com/products/pr24-6g-b": {
     "currently_in_stock": false,
@@ -19827,15 +19827,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/3g-reloads/cesaroni-g33-9a-mellow-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:06+00:00",
-    "last_change_at": "2026-06-03T02:28:06+00:00",
+    "first_seen_at": "2026-12-03T18:02:19+00:00",
+    "last_change_at": "2026-12-03T18:02:19+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
+    "price_current_cents": 3642,
     "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://wildmanrocketry.com/products/pr29-3g-my": {
     "currently_in_stock": false,
@@ -19853,28 +19853,28 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-24/6g-reloads/cesaroni-g65-8a-white-longburn-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:01+00:00",
-    "last_change_at": "2026-06-03T02:28:01+00:00",
+    "first_seen_at": "2026-12-03T18:02:15+00:00",
+    "last_change_at": "2026-12-03T18:02:15+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4188,
+    "price_current_cents": 3769,
     "price_prev_cents": null,
-    "price_low_cents": 4188,
-    "price_high_cents": 4188
+    "price_low_cents": 3769,
+    "price_high_cents": 3769
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g50-15a-imax-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:15+00:00",
-    "last_change_at": "2026-06-03T02:28:15+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:15+00:00",
+    "first_seen_at": "2026-12-03T18:02:26+00:00",
+    "last_change_at": "2026-12-03T18:02:26+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:26+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4746,
+    "price_current_cents": 4271,
     "price_prev_cents": null,
-    "price_low_cents": 4746,
-    "price_high_cents": 4746
+    "price_low_cents": 4271,
+    "price_high_cents": 4271
   },
   "https://wildmanrocketry.com/products/pr38-1g-i": {
     "currently_in_stock": false,
@@ -19893,14 +19893,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-17T01:02:16+00:00",
-    "last_change_at": "2026-10-17T01:02:16+00:00",
+    "last_change_at": "2026-12-03T18:02:18+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
-    "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_current_cents": 3642,
+    "price_prev_cents": 4047,
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://wildmanrocketry.com/products/pr29-3g-bv": {
     "currently_in_stock": false,
@@ -19919,14 +19919,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-23T17:02:34+00:00",
-    "last_change_at": "2026-10-23T17:02:34+00:00",
+    "last_change_at": "2026-12-03T18:02:19+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
-    "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_current_cents": 3642,
+    "price_prev_cents": 4047,
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://wildmanrocketry.com/products/pr29-3g-r": {
     "currently_in_stock": false,
@@ -19945,14 +19945,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-05T01:02:15+00:00",
-    "last_change_at": "2026-09-05T01:02:15+00:00",
+    "last_change_at": "2026-12-03T18:02:19+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
-    "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_current_cents": 3642,
+    "price_prev_cents": 4047,
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://wildmanrocketry.com/products/pr29-3g-rmb": {
     "currently_in_stock": false,
@@ -19970,15 +19970,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/2g-reloads/cesaroni-g88-11a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:04+00:00",
-    "last_change_at": "2026-06-03T02:28:04+00:00",
+    "first_seen_at": "2026-12-03T18:02:18+00:00",
+    "last_change_at": "2026-12-03T18:02:18+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3769,
+    "price_current_cents": 3392,
     "price_prev_cents": null,
-    "price_low_cents": 3769,
-    "price_high_cents": 3769
+    "price_low_cents": 3392,
+    "price_high_cents": 3392
   },
   "https://wildmanrocketry.com/products/pr29-2g-ss": {
     "currently_in_stock": false,
@@ -19996,15 +19996,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/2g-reloads/cesaroni-g80-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:05+00:00",
-    "last_change_at": "2026-06-03T02:28:05+00:00",
+    "first_seen_at": "2026-12-03T18:02:18+00:00",
+    "last_change_at": "2026-12-03T18:02:18+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 3908,
+    "price_current_cents": 3517,
     "price_prev_cents": null,
-    "price_low_cents": 3908,
-    "price_high_cents": 3908
+    "price_low_cents": 3517,
+    "price_high_cents": 3517
   },
   "https://wildmanrocketry.com/products/pr29-2g-sk": {
     "currently_in_stock": false,
@@ -20023,14 +20023,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-12T16:02:20+00:00",
-    "last_change_at": "2026-10-12T16:02:20+00:00",
+    "last_change_at": "2026-12-03T18:02:19+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
-    "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_current_cents": 3642,
+    "price_prev_cents": 4047,
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://wildmanrocketry.com/products/pr29-3g-b": {
     "currently_in_stock": false,
@@ -20049,27 +20049,27 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-17T13:02:11+00:00",
-    "last_change_at": "2026-10-17T13:02:11+00:00",
+    "last_change_at": "2026-12-03T18:02:20+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
-    "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_current_cents": 3642,
+    "price_prev_cents": 4047,
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/3g-reloads/cesaroni-h163-14a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-01T20:02:25+00:00",
-    "last_change_at": "2026-10-01T20:02:25+00:00",
+    "last_change_at": "2026-12-03T18:02:20+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
-    "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_current_cents": 3642,
+    "price_prev_cents": 4047,
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://wildmanrocketry.com/products/pr29-3g-wt": {
     "currently_in_stock": false,
@@ -20087,15 +20087,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/4g-reloads/cesaroni-h175-14a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:09+00:00",
-    "last_change_at": "2026-06-03T02:28:09+00:00",
+    "first_seen_at": "2026-12-03T18:02:21+00:00",
+    "last_change_at": "2026-12-03T18:02:21+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4885,
+    "price_current_cents": 4397,
     "price_prev_cents": null,
-    "price_low_cents": 4885,
-    "price_high_cents": 4885
+    "price_low_cents": 4397,
+    "price_high_cents": 4397
   },
   "https://wildmanrocketry.com/products/pr29-4g-ss": {
     "currently_in_stock": false,
@@ -20114,14 +20114,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-24T16:02:29+00:00",
-    "last_change_at": "2026-07-24T16:02:29+00:00",
+    "last_change_at": "2026-12-03T18:02:20+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4047,
-    "price_prev_cents": null,
-    "price_low_cents": 4047,
-    "price_high_cents": 4047
+    "price_current_cents": 3642,
+    "price_prev_cents": 4047,
+    "price_low_cents": 3642,
+    "price_high_cents": 3642
   },
   "https://wildmanrocketry.com/products/pr29-3g-w": {
     "currently_in_stock": false,
@@ -20140,27 +20140,27 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-24T16:02:29+00:00",
-    "last_change_at": "2026-07-24T16:02:29+00:00",
+    "last_change_at": "2026-12-03T18:02:20+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4607,
-    "price_prev_cents": null,
-    "price_low_cents": 4607,
-    "price_high_cents": 4607
+    "price_current_cents": 4146,
+    "price_prev_cents": 4607,
+    "price_low_cents": 4146,
+    "price_high_cents": 4146
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/4g-reloads/cesaroni-h123-12a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:08+00:00",
-    "last_change_at": "2026-06-03T02:28:08+00:00",
+    "first_seen_at": "2026-12-03T18:02:21+00:00",
+    "last_change_at": "2026-12-03T18:02:21+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 5165,
+    "price_current_cents": 4649,
     "price_prev_cents": null,
-    "price_low_cents": 5165,
-    "price_high_cents": 5165
+    "price_low_cents": 4649,
+    "price_high_cents": 4649
   },
   "https://wildmanrocketry.com/products/pr29-4g-sk": {
     "currently_in_stock": false,
@@ -20178,15 +20178,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/4g-reloads/cesaroni-h42-10a-mellow-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:09+00:00",
-    "last_change_at": "2026-06-03T02:28:09+00:00",
+    "first_seen_at": "2026-12-03T18:02:22+00:00",
+    "last_change_at": "2026-12-03T18:02:22+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4885,
+    "price_current_cents": 4397,
     "price_prev_cents": null,
-    "price_low_cents": 4885,
-    "price_high_cents": 4885
+    "price_low_cents": 4397,
+    "price_high_cents": 4397
   },
   "https://wildmanrocketry.com/products/pr29-4g-my": {
     "currently_in_stock": false,
@@ -20204,15 +20204,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/5g-reloads/cesaroni-h237-13a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:11+00:00",
-    "last_change_at": "2026-06-03T02:28:11+00:00",
+    "first_seen_at": "2026-12-03T18:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:23+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 5584,
+    "price_current_cents": 5026,
     "price_prev_cents": null,
-    "price_low_cents": 5584,
-    "price_high_cents": 5584
+    "price_low_cents": 5026,
+    "price_high_cents": 5026
   },
   "https://wildmanrocketry.com/products/pr29-5g-ss": {
     "currently_in_stock": false,
@@ -20230,15 +20230,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/4g-reloads/cesaroni-h151-15a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:09+00:00",
-    "last_change_at": "2026-06-03T02:28:09+00:00",
+    "first_seen_at": "2026-12-03T18:02:21+00:00",
+    "last_change_at": "2026-12-03T18:02:21+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4885,
+    "price_current_cents": 4397,
     "price_prev_cents": null,
-    "price_low_cents": 4885,
-    "price_high_cents": 4885
+    "price_low_cents": 4397,
+    "price_high_cents": 4397
   },
   "https://wildmanrocketry.com/products/pr29-4g-r": {
     "currently_in_stock": false,
@@ -20256,15 +20256,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/4g-reloads/cesaroni-h118-12a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:08+00:00",
-    "last_change_at": "2026-06-03T02:28:08+00:00",
+    "first_seen_at": "2026-12-03T18:02:20+00:00",
+    "last_change_at": "2026-12-03T18:02:20+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4885,
+    "price_current_cents": 4397,
     "price_prev_cents": null,
-    "price_low_cents": 4885,
-    "price_high_cents": 4885
+    "price_low_cents": 4397,
+    "price_high_cents": 4397
   },
   "https://wildmanrocketry.com/products/pr29-4g-c": {
     "currently_in_stock": false,
@@ -20282,15 +20282,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/4g-reloads/cesaroni-h135-12a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:08+00:00",
-    "last_change_at": "2026-06-03T02:28:08+00:00",
+    "first_seen_at": "2026-12-03T18:02:21+00:00",
+    "last_change_at": "2026-12-03T18:02:21+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4885,
+    "price_current_cents": 4397,
     "price_prev_cents": null,
-    "price_low_cents": 4885,
-    "price_high_cents": 4885
+    "price_low_cents": 4397,
+    "price_high_cents": 4397
   },
   "https://wildmanrocketry.com/products/pr29-4g-w": {
     "currently_in_stock": false,
@@ -20308,15 +20308,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/4g-reloads/cesaroni-h170-14a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:09+00:00",
-    "last_change_at": "2026-06-03T02:28:09+00:00",
+    "first_seen_at": "2026-12-03T18:02:21+00:00",
+    "last_change_at": "2026-12-03T18:02:21+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4885,
+    "price_current_cents": 4397,
     "price_prev_cents": null,
-    "price_low_cents": 4885,
-    "price_high_cents": 4885
+    "price_low_cents": 4397,
+    "price_high_cents": 4397
   },
   "https://wildmanrocketry.com/products/pr29-4g-b": {
     "currently_in_stock": false,
@@ -20334,15 +20334,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/5g-reloads/cesaroni-h160-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:10+00:00",
-    "last_change_at": "2026-06-03T02:28:10+00:00",
+    "first_seen_at": "2026-12-03T18:02:22+00:00",
+    "last_change_at": "2026-12-03T18:02:22+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6003,
+    "price_current_cents": 5403,
     "price_prev_cents": null,
-    "price_low_cents": 6003,
-    "price_high_cents": 6003
+    "price_low_cents": 5403,
+    "price_high_cents": 5403
   },
   "https://wildmanrocketry.com/products/pr29-5g-sk": {
     "currently_in_stock": false,
@@ -20360,15 +20360,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/4g-reloads/cesaroni-h255-14a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:10+00:00",
-    "last_change_at": "2026-06-03T02:28:10+00:00",
+    "first_seen_at": "2026-12-03T18:02:22+00:00",
+    "last_change_at": "2026-12-03T18:02:22+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6282,
+    "price_current_cents": 5654,
     "price_prev_cents": null,
-    "price_low_cents": 6282,
-    "price_high_cents": 6282
+    "price_low_cents": 5654,
+    "price_high_cents": 5654
   },
   "https://wildmanrocketry.com/products/pr29-4g-wt": {
     "currently_in_stock": false,
@@ -20387,14 +20387,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-26T18:02:30+00:00",
-    "last_change_at": "2026-10-26T18:02:30+00:00",
+    "last_change_at": "2026-12-03T18:02:28+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6422,
-    "price_prev_cents": null,
-    "price_low_cents": 6422,
-    "price_high_cents": 6422
+    "price_current_cents": 5780,
+    "price_prev_cents": 6422,
+    "price_low_cents": 5780,
+    "price_high_cents": 5780
   },
   "https://wildmanrocketry.com/products/pr38-2g-sk": {
     "currently_in_stock": false,
@@ -20412,15 +20412,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/5g-reloads/cesaroni-h53-12a-mellow-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:11+00:00",
-    "last_change_at": "2026-06-03T02:28:11+00:00",
+    "first_seen_at": "2026-12-03T18:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:23+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 5584,
+    "price_current_cents": 5026,
     "price_prev_cents": null,
-    "price_low_cents": 5584,
-    "price_high_cents": 5584
+    "price_low_cents": 5026,
+    "price_high_cents": 5026
   },
   "https://wildmanrocketry.com/products/pr29-5g-my": {
     "currently_in_stock": false,
@@ -20438,15 +20438,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/2g-reloads/cesaroni-h143-13a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:19+00:00",
-    "last_change_at": "2026-06-03T02:28:19+00:00",
+    "first_seen_at": "2026-12-03T18:02:28+00:00",
+    "last_change_at": "2026-12-03T18:02:28+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6142,
+    "price_current_cents": 5528,
     "price_prev_cents": null,
-    "price_low_cents": 6142,
-    "price_high_cents": 6142
+    "price_low_cents": 5528,
+    "price_high_cents": 5528
   },
   "https://wildmanrocketry.com/products/pr38-2g-ss": {
     "currently_in_stock": false,
@@ -20464,15 +20464,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6g-reloads/cesaroni-h295-13a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:13+00:00",
-    "last_change_at": "2026-06-03T02:28:13+00:00",
+    "first_seen_at": "2026-12-03T18:02:24+00:00",
+    "last_change_at": "2026-12-03T18:02:24+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6561,
+    "price_current_cents": 5905,
     "price_prev_cents": null,
-    "price_low_cents": 6561,
-    "price_high_cents": 6561
+    "price_low_cents": 5905,
+    "price_high_cents": 5905
   },
   "https://wildmanrocketry.com/products/pr29-6g-ss": {
     "currently_in_stock": false,
@@ -20490,15 +20490,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6g-reloads/cesaroni-h180-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:13+00:00",
-    "last_change_at": "2026-06-03T02:28:13+00:00",
+    "first_seen_at": "2026-12-03T18:02:24+00:00",
+    "last_change_at": "2026-12-03T18:02:24+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6840,
+    "price_current_cents": 6156,
     "price_prev_cents": null,
-    "price_low_cents": 6840,
-    "price_high_cents": 6840
+    "price_low_cents": 6156,
+    "price_high_cents": 6156
   },
   "https://wildmanrocketry.com/products/pr29-6g-sk": {
     "currently_in_stock": false,
@@ -20516,15 +20516,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/5g-reloads/cesaroni-h194-14a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:10+00:00",
-    "last_change_at": "2026-06-03T02:28:10+00:00",
+    "first_seen_at": "2026-12-03T18:02:22+00:00",
+    "last_change_at": "2026-12-03T18:02:22+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 5584,
+    "price_current_cents": 5026,
     "price_prev_cents": null,
-    "price_low_cents": 5584,
-    "price_high_cents": 5584
+    "price_low_cents": 5026,
+    "price_high_cents": 5026
   },
   "https://wildmanrocketry.com/products/pr29-5g-r": {
     "currently_in_stock": false,
@@ -20543,14 +20543,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-31T20:02:44+00:00",
-    "last_change_at": "2026-08-31T20:02:44+00:00",
+    "last_change_at": "2026-12-03T18:02:28+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6142,
-    "price_prev_cents": null,
-    "price_low_cents": 6142,
-    "price_high_cents": 6142
+    "price_current_cents": 5528,
+    "price_prev_cents": 6142,
+    "price_low_cents": 5528,
+    "price_high_cents": 5528
   },
   "https://wildmanrocketry.com/products/pr38-2g-r": {
     "currently_in_stock": false,
@@ -20568,15 +20568,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/5g-reloads/cesaroni-h200-14a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:10+00:00",
-    "last_change_at": "2026-06-03T02:28:10+00:00",
+    "first_seen_at": "2026-12-03T18:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:23+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 5584,
+    "price_current_cents": 5026,
     "price_prev_cents": null,
-    "price_low_cents": 5584,
-    "price_high_cents": 5584
+    "price_low_cents": 5026,
+    "price_high_cents": 5026
   },
   "https://wildmanrocketry.com/products/pr29-5g-b": {
     "currently_in_stock": false,
@@ -20595,14 +20595,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-06T14:02:36+00:00",
-    "last_change_at": "2026-10-06T14:02:36+00:00",
+    "last_change_at": "2026-12-03T18:02:28+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6003,
-    "price_prev_cents": null,
-    "price_low_cents": 6003,
-    "price_high_cents": 6003
+    "price_current_cents": 5403,
+    "price_prev_cents": 6003,
+    "price_low_cents": 5403,
+    "price_high_cents": 5403
   },
   "https://wildmanrocketry.com/products/pr38-2g-c": {
     "currently_in_stock": false,
@@ -20620,15 +20620,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/5g-reloads/cesaroni-h140-11a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:11+00:00",
-    "last_change_at": "2026-06-03T02:28:11+00:00",
+    "first_seen_at": "2026-12-03T18:02:22+00:00",
+    "last_change_at": "2026-12-03T18:02:22+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 5584,
+    "price_current_cents": 5026,
     "price_prev_cents": null,
-    "price_low_cents": 5584,
-    "price_high_cents": 5584
+    "price_low_cents": 5026,
+    "price_high_cents": 5026
   },
   "https://wildmanrocketry.com/products/pr29-5g-c": {
     "currently_in_stock": false,
@@ -20647,14 +20647,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-26T18:02:29+00:00",
-    "last_change_at": "2026-10-26T18:02:29+00:00",
+    "last_change_at": "2026-12-03T18:02:27+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6142,
-    "price_prev_cents": null,
-    "price_low_cents": 6142,
-    "price_high_cents": 6142
+    "price_current_cents": 5528,
+    "price_prev_cents": 6142,
+    "price_low_cents": 5528,
+    "price_high_cents": 5528
   },
   "https://wildmanrocketry.com/products/pr38-2g-w": {
     "currently_in_stock": false,
@@ -20672,15 +20672,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/2g-reloads/cesaroni-h225-14a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:19+00:00",
-    "last_change_at": "2026-06-03T02:28:19+00:00",
+    "first_seen_at": "2026-12-03T18:02:29+00:00",
+    "last_change_at": "2026-12-03T18:02:29+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 4885,
+    "price_current_cents": 4397,
     "price_prev_cents": null,
-    "price_low_cents": 4885,
-    "price_high_cents": 4885
+    "price_low_cents": 4397,
+    "price_high_cents": 4397
   },
   "https://wildmanrocketry.com/products/pr38-2g-wt": {
     "currently_in_stock": false,
@@ -20698,15 +20698,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/2g-reloads/cesaroni-h152-17a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:18+00:00",
-    "last_change_at": "2026-06-03T02:28:18+00:00",
+    "first_seen_at": "2026-12-03T18:02:28+00:00",
+    "last_change_at": "2026-12-03T18:02:28+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6142,
+    "price_current_cents": 5528,
     "price_prev_cents": null,
-    "price_low_cents": 6142,
-    "price_high_cents": 6142
+    "price_low_cents": 5528,
+    "price_high_cents": 5528
   },
   "https://wildmanrocketry.com/products/pr38-2g-b": {
     "currently_in_stock": false,
@@ -20724,15 +20724,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6g-reloads/cesaroni-h399-12a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:13+00:00",
-    "last_change_at": "2026-06-03T02:28:13+00:00",
+    "first_seen_at": "2026-12-03T18:02:24+00:00",
+    "last_change_at": "2026-12-03T18:02:24+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6561,
+    "price_current_cents": 5905,
     "price_prev_cents": null,
-    "price_low_cents": 6561,
-    "price_high_cents": 6561
+    "price_low_cents": 5905,
+    "price_high_cents": 5905
   },
   "https://wildmanrocketry.com/products/pr29-6g-wt": {
     "currently_in_stock": false,
@@ -20751,14 +20751,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-05T21:02:21+00:00",
-    "last_change_at": "2026-09-05T21:02:21+00:00",
+    "last_change_at": "2026-12-03T18:02:27+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6422,
-    "price_prev_cents": null,
-    "price_low_cents": 6422,
-    "price_high_cents": 6422
+    "price_current_cents": 5780,
+    "price_prev_cents": 6422,
+    "price_low_cents": 5780,
+    "price_high_cents": 5780
   },
   "https://wildmanrocketry.com/products/pr38-2g-i": {
     "currently_in_stock": false,
@@ -20776,15 +20776,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6gxl-reloads/cesaroni-h340-14a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:14+00:00",
-    "last_change_at": "2026-06-03T02:28:14+00:00",
+    "first_seen_at": "2026-12-03T18:02:25+00:00",
+    "last_change_at": "2026-12-03T18:02:25+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7120,
+    "price_current_cents": 6408,
     "price_prev_cents": null,
-    "price_low_cents": 7120,
-    "price_high_cents": 7120
+    "price_low_cents": 6408,
+    "price_high_cents": 6408
   },
   "https://wildmanrocketry.com/products/pr29-6xl-ss": {
     "currently_in_stock": false,
@@ -20802,15 +20802,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6g-reloads/cesaroni-h159-15a-green3-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:12+00:00",
-    "last_change_at": "2026-06-03T02:28:12+00:00",
+    "first_seen_at": "2026-12-03T18:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:23+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6561,
+    "price_current_cents": 5905,
     "price_prev_cents": null,
-    "price_low_cents": 6561,
-    "price_high_cents": 6561
+    "price_low_cents": 5905,
+    "price_high_cents": 5905
   },
   "https://wildmanrocketry.com/products/pr29-6g-g": {
     "currently_in_stock": false,
@@ -20828,15 +20828,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6gxl-reloads/cesaroni-h226-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:14+00:00",
-    "last_change_at": "2026-06-03T02:28:14+00:00",
+    "first_seen_at": "2026-12-03T18:02:25+00:00",
+    "last_change_at": "2026-12-03T18:02:25+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7399,
+    "price_current_cents": 6659,
     "price_prev_cents": null,
-    "price_low_cents": 7399,
-    "price_high_cents": 7399
+    "price_low_cents": 6659,
+    "price_high_cents": 6659
   },
   "https://wildmanrocketry.com/products/pr29-6gxl-sk": {
     "currently_in_stock": false,
@@ -20854,15 +20854,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6g-reloads/cesaroni-h233-14a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:12+00:00",
-    "last_change_at": "2026-06-03T02:28:12+00:00",
+    "first_seen_at": "2026-12-03T18:02:24+00:00",
+    "last_change_at": "2026-12-03T18:02:24+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6561,
+    "price_current_cents": 5905,
     "price_prev_cents": null,
-    "price_low_cents": 6561,
-    "price_high_cents": 6561
+    "price_low_cents": 5905,
+    "price_high_cents": 5905
   },
   "https://wildmanrocketry.com/products/pr29-6g-r": {
     "currently_in_stock": false,
@@ -20880,15 +20880,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6g-reloads/cesaroni-h160-12a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:11+00:00",
-    "last_change_at": "2026-06-03T02:28:11+00:00",
+    "first_seen_at": "2026-12-03T18:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:23+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6561,
+    "price_current_cents": 5905,
     "price_prev_cents": null,
-    "price_low_cents": 6561,
-    "price_high_cents": 6561
+    "price_low_cents": 5905,
+    "price_high_cents": 5905
   },
   "https://wildmanrocketry.com/products/pr29-6g-c": {
     "currently_in_stock": false,
@@ -20906,15 +20906,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6g-reloads/cesaroni-h255-14a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:12+00:00",
-    "last_change_at": "2026-06-03T02:28:12+00:00",
+    "first_seen_at": "2026-12-03T18:02:24+00:00",
+    "last_change_at": "2026-12-03T18:02:24+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 6561,
+    "price_current_cents": 5905,
     "price_prev_cents": null,
-    "price_low_cents": 6561,
-    "price_high_cents": 6561
+    "price_low_cents": 5905,
+    "price_high_cents": 5905
   },
   "https://wildmanrocketry.com/products/pr29-6g-b": {
     "currently_in_stock": false,
@@ -20933,14 +20933,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-08T01:02:25+00:00",
-    "last_change_at": "2026-09-08T01:02:25+00:00",
+    "last_change_at": "2026-12-03T18:02:29+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 8097,
-    "price_prev_cents": null,
-    "price_low_cents": 8097,
-    "price_high_cents": 8097
+    "price_current_cents": 7287,
+    "price_prev_cents": 8097,
+    "price_low_cents": 7287,
+    "price_high_cents": 7287
   },
   "https://wildmanrocketry.com/products/pr38-3g-sk": {
     "currently_in_stock": false,
@@ -20958,15 +20958,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6g-reloads/cesaroni-i204-13a-imax-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:13+00:00",
-    "last_change_at": "2026-06-03T02:28:13+00:00",
+    "first_seen_at": "2026-12-03T18:02:25+00:00",
+    "last_change_at": "2026-12-03T18:02:25+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7818,
+    "price_current_cents": 7036,
     "price_prev_cents": null,
-    "price_low_cents": 7818,
-    "price_high_cents": 7818
+    "price_low_cents": 7036,
+    "price_high_cents": 7036
   },
   "https://wildmanrocketry.com/products/pr29-6g-i": {
     "currently_in_stock": false,
@@ -20985,14 +20985,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-13T06:02:34+00:00",
-    "last_change_at": "2026-08-13T06:02:34+00:00",
+    "last_change_at": "2026-12-03T18:02:30+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7678,
-    "price_prev_cents": null,
-    "price_low_cents": 7678,
-    "price_high_cents": 7678
+    "price_current_cents": 6910,
+    "price_prev_cents": 7678,
+    "price_low_cents": 6910,
+    "price_high_cents": 6910
   },
   "https://wildmanrocketry.com/products/pr38-3g-ss": {
     "currently_in_stock": false,
@@ -21010,15 +21010,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6gxl-reloads/cesaroni-i224-15a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:14+00:00",
-    "last_change_at": "2026-06-03T02:28:14+00:00",
+    "first_seen_at": "2026-12-03T18:02:25+00:00",
+    "last_change_at": "2026-12-03T18:02:25+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7120,
+    "price_current_cents": 6408,
     "price_prev_cents": null,
-    "price_low_cents": 7120,
-    "price_high_cents": 7120
+    "price_low_cents": 6408,
+    "price_high_cents": 6408
   },
   "https://wildmanrocketry.com/products/pr29-6xl-c": {
     "currently_in_stock": false,
@@ -21037,13 +21037,13 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-11-14T22:03:43+00:00",
-    "last_change_at": "2026-11-14T22:03:43+00:00",
+    "last_change_at": "2026-12-03T18:02:29+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7539,
-    "price_prev_cents": null,
-    "price_low_cents": 7539,
+    "price_current_cents": 6785,
+    "price_prev_cents": 7539,
+    "price_low_cents": 6785,
     "price_high_cents": 7539
   },
   "https://wildmanrocketry.com/products/pr38-3g-c": {
@@ -21062,15 +21062,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-29/6gxl-reloads/cesaroni-i243-13a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:15+00:00",
-    "last_change_at": "2026-06-03T02:28:15+00:00",
+    "first_seen_at": "2026-12-03T18:02:25+00:00",
+    "last_change_at": "2026-12-03T18:02:25+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7120,
+    "price_current_cents": 6408,
     "price_prev_cents": null,
-    "price_low_cents": 7120,
-    "price_high_cents": 7120
+    "price_low_cents": 6408,
+    "price_high_cents": 6408
   },
   "https://wildmanrocketry.com/products/pr29-6xl-w": {
     "currently_in_stock": false,
@@ -21089,13 +21089,13 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-11-11T17:03:53+00:00",
-    "last_change_at": "2026-11-11T17:03:53+00:00",
+    "last_change_at": "2026-12-03T18:02:30+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7539,
-    "price_prev_cents": null,
-    "price_low_cents": 7539,
+    "price_current_cents": 6785,
+    "price_prev_cents": 7539,
+    "price_low_cents": 6785,
     "price_high_cents": 7539
   },
   "https://wildmanrocketry.com/products/pr38-3g-my": {
@@ -21114,15 +21114,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/1g-reloads/cesaroni-i140-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:31+00:00",
-    "last_change_at": "2026-06-03T02:28:31+00:00",
+    "first_seen_at": "2026-12-03T18:02:37+00:00",
+    "last_change_at": "2026-12-03T18:02:37+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 8935,
+    "price_current_cents": 8042,
     "price_prev_cents": null,
-    "price_low_cents": 8935,
-    "price_high_cents": 8935
+    "price_low_cents": 8042,
+    "price_high_cents": 8042
   },
   "https://wildmanrocketry.com/products/pr54-1g-sk": {
     "currently_in_stock": false,
@@ -21141,14 +21141,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-13T06:02:33+00:00",
-    "last_change_at": "2026-08-13T06:02:33+00:00",
+    "last_change_at": "2026-12-03T18:02:29+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7539,
-    "price_prev_cents": null,
-    "price_low_cents": 7539,
-    "price_high_cents": 7539
+    "price_current_cents": 6785,
+    "price_prev_cents": 7539,
+    "price_low_cents": 6785,
+    "price_high_cents": 6785
   },
   "https://wildmanrocketry.com/products/pr38-3g-r": {
     "currently_in_stock": false,
@@ -21166,15 +21166,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/3g-reloads/cesaroni-i345-15a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:22+00:00",
-    "last_change_at": "2026-06-03T02:28:22+00:00",
+    "first_seen_at": "2026-12-03T18:02:30+00:00",
+    "last_change_at": "2026-12-03T18:02:30+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7958,
+    "price_current_cents": 7162,
     "price_prev_cents": null,
-    "price_low_cents": 7958,
-    "price_high_cents": 7958
+    "price_low_cents": 7162,
+    "price_high_cents": 7162
   },
   "https://wildmanrocketry.com/products/pr38-3g-wt": {
     "currently_in_stock": false,
@@ -21193,14 +21193,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-26T18:02:31+00:00",
-    "last_change_at": "2026-10-26T18:02:31+00:00",
+    "last_change_at": "2026-12-03T18:02:29+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7539,
-    "price_prev_cents": null,
-    "price_low_cents": 7539,
-    "price_high_cents": 7539
+    "price_current_cents": 6785,
+    "price_prev_cents": 7539,
+    "price_low_cents": 6785,
+    "price_high_cents": 6785
   },
   "https://wildmanrocketry.com/products/pr38-3g-w": {
     "currently_in_stock": false,
@@ -21219,14 +21219,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-18T01:02:23+00:00",
-    "last_change_at": "2026-08-18T01:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:30+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 7539,
-    "price_prev_cents": null,
-    "price_low_cents": 7539,
-    "price_high_cents": 7539
+    "price_current_cents": 6785,
+    "price_prev_cents": 7539,
+    "price_low_cents": 6785,
+    "price_high_cents": 6785
   },
   "https://wildmanrocketry.com/products/pr38-3g-b": {
     "currently_in_stock": false,
@@ -21245,14 +21245,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-08T01:02:26+00:00",
-    "last_change_at": "2026-09-08T01:02:26+00:00",
+    "last_change_at": "2026-12-03T18:02:30+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9634,
-    "price_prev_cents": null,
-    "price_low_cents": 9634,
-    "price_high_cents": 9634
+    "price_current_cents": 8671,
+    "price_prev_cents": 9634,
+    "price_low_cents": 8671,
+    "price_high_cents": 8671
   },
   "https://wildmanrocketry.com/products/pr38-4g-sk": {
     "currently_in_stock": false,
@@ -21270,15 +21270,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/1g-reloads/cesaroni-i150-11a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:31+00:00",
-    "last_change_at": "2026-06-03T02:28:31+00:00",
+    "first_seen_at": "2026-12-03T18:02:38+00:00",
+    "last_change_at": "2026-12-03T18:02:38+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 8935,
+    "price_current_cents": 8042,
     "price_prev_cents": null,
-    "price_low_cents": 8935,
-    "price_high_cents": 8935
+    "price_low_cents": 8042,
+    "price_high_cents": 8042
   },
   "https://wildmanrocketry.com/products/pr54-1g-b": {
     "currently_in_stock": false,
@@ -21297,13 +21297,13 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-11-16T20:02:23+00:00",
-    "last_change_at": "2026-11-16T20:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:31+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9215,
-    "price_prev_cents": null,
-    "price_low_cents": 9215,
+    "price_current_cents": 8294,
+    "price_prev_cents": 9215,
+    "price_low_cents": 8294,
     "price_high_cents": 9215
   },
   "https://wildmanrocketry.com/products/pr38-4g-ss": {
@@ -21322,15 +21322,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/1g-reloads/cesaroni-i218-14a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:32+00:00",
-    "last_change_at": "2026-06-03T02:28:32+00:00",
+    "first_seen_at": "2026-12-03T18:02:38+00:00",
+    "last_change_at": "2026-12-03T18:02:38+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9493,
+    "price_current_cents": 8544,
     "price_prev_cents": null,
-    "price_low_cents": 9493,
-    "price_high_cents": 9493
+    "price_low_cents": 8544,
+    "price_high_cents": 8544
   },
   "https://wildmanrocketry.com/products/pr54-1g-wt": {
     "currently_in_stock": false,
@@ -21348,15 +21348,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/1g-reloads/cesaroni-i120-15a-imax-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:32+00:00",
-    "last_change_at": "2026-06-03T02:28:32+00:00",
+    "first_seen_at": "2026-12-03T18:02:37+00:00",
+    "last_change_at": "2026-12-03T18:02:37+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9773,
+    "price_current_cents": 8796,
     "price_prev_cents": null,
-    "price_low_cents": 9773,
-    "price_high_cents": 9773
+    "price_low_cents": 8796,
+    "price_high_cents": 8796
   },
   "https://wildmanrocketry.com/products/pr54-1g-i": {
     "currently_in_stock": false,
@@ -21375,14 +21375,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-15T21:02:36+00:00",
-    "last_change_at": "2026-10-15T21:02:36+00:00",
+    "last_change_at": "2026-12-03T18:02:31+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9074,
-    "price_prev_cents": null,
-    "price_low_cents": 9074,
-    "price_high_cents": 9074
+    "price_current_cents": 8167,
+    "price_prev_cents": 9074,
+    "price_low_cents": 8167,
+    "price_high_cents": 8167
   },
   "https://wildmanrocketry.com/products/pr38-4g-c": {
     "currently_in_stock": false,
@@ -21401,14 +21401,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-23T00:02:14+00:00",
-    "last_change_at": "2026-08-23T00:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:31+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9074,
-    "price_prev_cents": null,
-    "price_low_cents": 9074,
-    "price_high_cents": 9074
+    "price_current_cents": 8167,
+    "price_prev_cents": 9074,
+    "price_low_cents": 8167,
+    "price_high_cents": 8167
   },
   "https://wildmanrocketry.com/products/pr38-4g-r": {
     "currently_in_stock": false,
@@ -21440,14 +21440,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-30T01:02:19+00:00",
-    "last_change_at": "2026-07-30T01:02:19+00:00",
+    "last_change_at": "2026-12-03T18:02:31+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9074,
-    "price_prev_cents": null,
-    "price_low_cents": 9074,
-    "price_high_cents": 9074
+    "price_current_cents": 8167,
+    "price_prev_cents": 9074,
+    "price_low_cents": 8167,
+    "price_high_cents": 8167
   },
   "https://wildmanrocketry.com/products/pr38-4g-b": {
     "currently_in_stock": false,
@@ -21465,15 +21465,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/4g-reloads/cesaroni-i470-15a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:23+00:00",
-    "last_change_at": "2026-06-03T02:28:23+00:00",
+    "first_seen_at": "2026-12-03T18:02:32+00:00",
+    "last_change_at": "2026-12-03T18:02:32+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9493,
+    "price_current_cents": 8544,
     "price_prev_cents": null,
-    "price_low_cents": 9493,
-    "price_high_cents": 9493
+    "price_low_cents": 8544,
+    "price_high_cents": 8544
   },
   "https://wildmanrocketry.com/products/pr38-4g-wt": {
     "currently_in_stock": false,
@@ -21492,13 +21492,13 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-11-11T18:02:27+00:00",
-    "last_change_at": "2026-11-11T18:02:27+00:00",
+    "last_change_at": "2026-12-03T18:02:31+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 9074,
-    "price_prev_cents": null,
-    "price_low_cents": 9074,
+    "price_current_cents": 8167,
+    "price_prev_cents": 9074,
+    "price_low_cents": 8167,
     "price_high_cents": 9074
   },
   "https://wildmanrocketry.com/products/pr38-4g-w": {
@@ -21517,15 +21517,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-i125-10a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:23+00:00",
-    "last_change_at": "2026-06-03T02:28:23+00:00",
+    "first_seen_at": "2026-12-03T18:02:32+00:00",
+    "last_change_at": "2026-12-03T18:02:32+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
+    "price_current_cents": 9550,
     "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-w-lb": {
     "currently_in_stock": false,
@@ -21544,14 +21544,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-21T23:02:14+00:00",
-    "last_change_at": "2026-08-21T23:02:14+00:00",
+    "last_change_at": "2026-12-03T18:02:32+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
-    "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_current_cents": 9550,
+    "price_prev_cents": 10611,
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-ss": {
     "currently_in_stock": false,
@@ -21569,15 +21569,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-i100-17a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:32+00:00",
-    "last_change_at": "2026-06-03T02:28:32+00:00",
+    "first_seen_at": "2026-12-03T18:02:38+00:00",
+    "last_change_at": "2026-12-03T18:02:38+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12985,
+    "price_current_cents": 11687,
     "price_prev_cents": null,
-    "price_low_cents": 12985,
-    "price_high_cents": 12985
+    "price_low_cents": 11687,
+    "price_high_cents": 11687
   },
   "https://wildmanrocketry.com/products/pr54-2g-r-lb": {
     "currently_in_stock": false,
@@ -21596,14 +21596,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-18T18:02:20+00:00",
-    "last_change_at": "2026-07-18T18:02:20+00:00",
+    "last_change_at": "2026-12-03T18:02:33+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
-    "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_current_cents": 9550,
+    "price_prev_cents": 10611,
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-wt": {
     "currently_in_stock": false,
@@ -21621,15 +21621,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-i216-14a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:24+00:00",
-    "last_change_at": "2026-06-03T02:28:24+00:00",
+    "first_seen_at": "2026-12-03T18:02:32+00:00",
+    "last_change_at": "2026-12-03T18:02:32+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10331,
+    "price_current_cents": 9298,
     "price_prev_cents": null,
-    "price_low_cents": 10331,
-    "price_high_cents": 10331
+    "price_low_cents": 9298,
+    "price_high_cents": 9298
   },
   "https://wildmanrocketry.com/products/pr38-5g-c-i": {
     "currently_in_stock": false,
@@ -21647,15 +21647,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6gxl-reloads/cesaroni-j420-15a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:31+00:00",
-    "last_change_at": "2026-06-03T02:28:31+00:00",
+    "first_seen_at": "2026-12-03T18:02:36+00:00",
+    "last_change_at": "2026-12-03T18:02:36+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 13263,
+    "price_current_cents": 11937,
     "price_prev_cents": null,
-    "price_low_cents": 13263,
-    "price_high_cents": 13263
+    "price_low_cents": 11937,
+    "price_high_cents": 11937
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-c": {
     "currently_in_stock": false,
@@ -21674,14 +21674,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-19T17:02:23+00:00",
-    "last_change_at": "2026-08-19T17:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:36+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 13263,
-    "price_prev_cents": null,
-    "price_low_cents": 13263,
-    "price_high_cents": 13263
+    "price_current_cents": 11937,
+    "price_prev_cents": 13263,
+    "price_low_cents": 11937,
+    "price_high_cents": 11937
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-w": {
     "currently_in_stock": false,
@@ -21699,15 +21699,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/3g-reloads/cesaroni-j360-15a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:35+00:00",
-    "last_change_at": "2026-06-03T02:28:35+00:00",
+    "first_seen_at": "2026-12-03T18:02:40+00:00",
+    "last_change_at": "2026-12-03T18:02:40+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 16614,
+    "price_current_cents": 14953,
     "price_prev_cents": null,
-    "price_low_cents": 16614,
-    "price_high_cents": 16614
+    "price_low_cents": 14953,
+    "price_high_cents": 14953
   },
   "https://wildmanrocketry.com/products/pr54-3g-sk": {
     "currently_in_stock": false,
@@ -21726,14 +21726,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-18T01:02:33+00:00",
-    "last_change_at": "2026-08-18T01:02:33+00:00",
+    "last_change_at": "2026-12-03T18:02:41+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 16336,
-    "price_prev_cents": null,
-    "price_low_cents": 16336,
-    "price_high_cents": 16336
+    "price_current_cents": 14702,
+    "price_prev_cents": 16336,
+    "price_low_cents": 14702,
+    "price_high_cents": 14702
   },
   "https://wildmanrocketry.com/products/pr54-3g-ss": {
     "currently_in_stock": false,
@@ -21751,15 +21751,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6gxl-reloads/cesaroni-j530-15a-imax-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:29+00:00",
-    "last_change_at": "2026-06-03T02:28:29+00:00",
+    "first_seen_at": "2026-12-03T18:02:36+00:00",
+    "last_change_at": "2026-12-03T18:02:36+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 15079,
+    "price_current_cents": 13571,
     "price_prev_cents": null,
-    "price_low_cents": 15079,
-    "price_high_cents": 15079
+    "price_low_cents": 13571,
+    "price_high_cents": 13571
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-i": {
     "currently_in_stock": false,
@@ -21778,14 +21778,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-21T21:03:06+00:00",
-    "last_change_at": "2026-09-21T21:03:06+00:00",
+    "last_change_at": "2026-12-03T18:02:40+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 16614,
-    "price_prev_cents": null,
-    "price_low_cents": 16614,
-    "price_high_cents": 16614
+    "price_current_cents": 14953,
+    "price_prev_cents": 16614,
+    "price_low_cents": 14953,
+    "price_high_cents": 14953
   },
   "https://wildmanrocketry.com/products/pr54-3g-r": {
     "currently_in_stock": false,
@@ -21804,14 +21804,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-28T04:02:38+00:00",
-    "last_change_at": "2026-08-28T04:02:38+00:00",
+    "last_change_at": "2026-12-03T18:02:40+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 15358,
-    "price_prev_cents": null,
-    "price_low_cents": 15358,
-    "price_high_cents": 15358
+    "price_current_cents": 13822,
+    "price_prev_cents": 15358,
+    "price_low_cents": 13822,
+    "price_high_cents": 13822
   },
   "https://wildmanrocketry.com/products/pr54-3g-c": {
     "currently_in_stock": false,
@@ -21829,15 +21829,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/3g-reloads/cesaroni-j140-p-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:34+00:00",
-    "last_change_at": "2026-06-03T02:28:34+00:00",
+    "first_seen_at": "2026-12-03T18:02:40+00:00",
+    "last_change_at": "2026-12-03T18:02:40+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 16336,
+    "price_current_cents": 14702,
     "price_prev_cents": null,
-    "price_low_cents": 16336,
-    "price_high_cents": 16336
+    "price_low_cents": 14702,
+    "price_high_cents": 14702
   },
   "https://wildmanrocketry.com/products/pr54-3g-w-lb": {
     "currently_in_stock": false,
@@ -21855,15 +21855,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/3g-reloads/cesaroni-j449-15a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:36+00:00",
-    "last_change_at": "2026-06-03T02:28:36+00:00",
+    "first_seen_at": "2026-12-03T18:02:41+00:00",
+    "last_change_at": "2026-12-03T18:02:41+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 16614,
+    "price_current_cents": 14953,
     "price_prev_cents": null,
-    "price_low_cents": 16614,
-    "price_high_cents": 16614
+    "price_low_cents": 14953,
+    "price_high_cents": 14953
   },
   "https://wildmanrocketry.com/products/pr54-3g-b": {
     "currently_in_stock": false,
@@ -21882,14 +21882,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-15T01:20:28+00:00",
-    "last_change_at": "2026-08-15T01:20:28+00:00",
+    "last_change_at": "2026-12-03T18:02:41+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 16614,
-    "price_prev_cents": null,
-    "price_low_cents": 16614,
-    "price_high_cents": 16614
+    "price_current_cents": 14953,
+    "price_prev_cents": 16614,
+    "price_low_cents": 14953,
+    "price_high_cents": 14953
   },
   "https://wildmanrocketry.com/products/pr54-3g-wt": {
     "currently_in_stock": false,
@@ -21907,15 +21907,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-j94-p-mellow-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:26+00:00",
-    "last_change_at": "2026-06-03T02:28:26+00:00",
+    "first_seen_at": "2026-12-03T18:02:34+00:00",
+    "last_change_at": "2026-12-03T18:02:34+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
+    "price_current_cents": 9550,
     "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-my": {
     "currently_in_stock": false,
@@ -21934,14 +21934,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-15T21:02:38+00:00",
-    "last_change_at": "2026-10-15T21:02:38+00:00",
+    "last_change_at": "2026-12-03T18:02:33+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10331,
-    "price_prev_cents": null,
-    "price_low_cents": 10331,
-    "price_high_cents": 10331
+    "price_current_cents": 9298,
+    "price_prev_cents": 10331,
+    "price_low_cents": 9298,
+    "price_high_cents": 9298
   },
   "https://wildmanrocketry.com/products/pr38-5g-c": {
     "currently_in_stock": false,
@@ -21960,14 +21960,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-05T19:02:20+00:00",
-    "last_change_at": "2026-08-05T19:02:20+00:00",
+    "last_change_at": "2026-12-03T18:02:34+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
-    "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_current_cents": 9550,
+    "price_prev_cents": 10611,
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-r": {
     "currently_in_stock": false,
@@ -21986,14 +21986,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-16T01:02:24+00:00",
-    "last_change_at": "2026-07-16T01:02:24+00:00",
+    "last_change_at": "2026-12-03T18:02:33+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
-    "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_current_cents": 9550,
+    "price_prev_cents": 10611,
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-g": {
     "currently_in_stock": false,
@@ -22012,14 +22012,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-06-17T23:02:23+00:00",
-    "last_change_at": "2026-06-17T23:02:23+00:00",
+    "last_change_at": "2026-12-03T18:02:33+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
-    "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_current_cents": 9550,
+    "price_prev_cents": 10611,
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-p": {
     "currently_in_stock": false,
@@ -22038,14 +22038,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-03T01:02:22+00:00",
-    "last_change_at": "2026-08-03T01:02:22+00:00",
+    "last_change_at": "2026-12-03T18:02:34+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
-    "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_current_cents": 9550,
+    "price_prev_cents": 10611,
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-b": {
     "currently_in_stock": false,
@@ -22063,15 +22063,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6g-reloads/cesaroni-j381-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:28+00:00",
-    "last_change_at": "2026-06-03T02:28:28+00:00",
+    "first_seen_at": "2026-12-03T18:02:34+00:00",
+    "last_change_at": "2026-12-03T18:02:34+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12705,
+    "price_current_cents": 11435,
     "price_prev_cents": null,
-    "price_low_cents": 12705,
-    "price_high_cents": 12705
+    "price_low_cents": 11435,
+    "price_high_cents": 11435
   },
   "https://wildmanrocketry.com/products/pr38-6g-sk": {
     "currently_in_stock": false,
@@ -22089,28 +22089,28 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-j250-15a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:33+00:00",
-    "last_change_at": "2026-06-03T02:28:33+00:00",
+    "first_seen_at": "2026-12-03T18:02:39+00:00",
+    "last_change_at": "2026-12-03T18:02:39+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12985,
+    "price_current_cents": 11687,
     "price_prev_cents": null,
-    "price_low_cents": 12985,
-    "price_high_cents": 12985
+    "price_low_cents": 11687,
+    "price_high_cents": 11687
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-j290-15a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-14T17:02:48+00:00",
-    "last_change_at": "2026-10-14T17:02:48+00:00",
+    "last_change_at": "2026-12-03T18:02:33+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 10611,
-    "price_prev_cents": null,
-    "price_low_cents": 10611,
-    "price_high_cents": 10611
+    "price_current_cents": 9550,
+    "price_prev_cents": 10611,
+    "price_low_cents": 9550,
+    "price_high_cents": 9550
   },
   "https://wildmanrocketry.com/products/pr38-5g-w": {
     "currently_in_stock": false,
@@ -22128,15 +22128,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-j145-19a-skidmark-longburn-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:32+00:00",
-    "last_change_at": "2026-06-03T02:28:32+00:00",
+    "first_seen_at": "2026-12-03T18:02:38+00:00",
+    "last_change_at": "2026-12-03T18:02:38+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12985,
+    "price_current_cents": 11687,
     "price_prev_cents": null,
-    "price_low_cents": 12985,
-    "price_high_cents": 12985
+    "price_low_cents": 11687,
+    "price_high_cents": 11687
   },
   "https://wildmanrocketry.com/products/pr54-2g-sk-lb": {
     "currently_in_stock": false,
@@ -22154,15 +22154,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6g-reloads/cesaroni-j400-16a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:27+00:00",
-    "last_change_at": "2026-06-03T02:28:27+00:00",
+    "first_seen_at": "2026-12-03T18:02:35+00:00",
+    "last_change_at": "2026-12-03T18:02:35+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 11867,
+    "price_current_cents": 10680,
     "price_prev_cents": null,
-    "price_low_cents": 11867,
-    "price_high_cents": 11867
+    "price_low_cents": 10680,
+    "price_high_cents": 10680
   },
   "https://wildmanrocketry.com/products/pr38-6g-ss": {
     "currently_in_stock": false,
@@ -22180,15 +22180,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-j280-16a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:35+00:00",
-    "last_change_at": "2026-06-03T02:28:35+00:00",
+    "first_seen_at": "2026-12-03T18:02:39+00:00",
+    "last_change_at": "2026-12-03T18:02:39+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12705,
+    "price_current_cents": 11435,
     "price_prev_cents": null,
-    "price_low_cents": 12705,
-    "price_high_cents": 12705
+    "price_low_cents": 11435,
+    "price_high_cents": 11435
   },
   "https://wildmanrocketry.com/products/pr54-2g-ss": {
     "currently_in_stock": false,
@@ -22207,14 +22207,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-06-23T06:02:30+00:00",
-    "last_change_at": "2026-06-23T06:02:30+00:00",
+    "last_change_at": "2026-12-03T18:02:34+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 11309,
-    "price_prev_cents": null,
-    "price_low_cents": 11309,
-    "price_high_cents": 11309
+    "price_current_cents": 10178,
+    "price_prev_cents": 11309,
+    "price_low_cents": 10178,
+    "price_high_cents": 10178
   },
   "https://wildmanrocketry.com/products/pr38-6g-c": {
     "currently_in_stock": false,
@@ -22232,15 +22232,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6g-reloads/cesaroni-j410-16a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:28+00:00",
-    "last_change_at": "2026-06-03T02:28:28+00:00",
+    "first_seen_at": "2026-12-03T18:02:35+00:00",
+    "last_change_at": "2026-12-03T18:02:35+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 11867,
+    "price_current_cents": 10680,
     "price_prev_cents": null,
-    "price_low_cents": 11867,
-    "price_high_cents": 11867
+    "price_low_cents": 10680,
+    "price_high_cents": 10680
   },
   "https://wildmanrocketry.com/products/pr38-6g-r": {
     "currently_in_stock": false,
@@ -22258,15 +22258,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6g-reloads/cesaroni-j425-16a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:28+00:00",
-    "last_change_at": "2026-06-03T02:28:28+00:00",
+    "first_seen_at": "2026-12-03T18:02:35+00:00",
+    "last_change_at": "2026-12-03T18:02:35+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 11867,
+    "price_current_cents": 10680,
     "price_prev_cents": null,
-    "price_low_cents": 11867,
-    "price_high_cents": 11867
+    "price_low_cents": 10680,
+    "price_high_cents": 10680
   },
   "https://wildmanrocketry.com/products/pr38-6g-b": {
     "currently_in_stock": false,
@@ -22284,15 +22284,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-j240-16a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:33+00:00",
-    "last_change_at": "2026-06-03T02:28:33+00:00",
+    "first_seen_at": "2026-12-03T18:02:39+00:00",
+    "last_change_at": "2026-12-03T18:02:39+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12985,
+    "price_current_cents": 11687,
     "price_prev_cents": null,
-    "price_low_cents": 12985,
-    "price_high_cents": 12985
+    "price_low_cents": 11687,
+    "price_high_cents": 11687
   },
   "https://wildmanrocketry.com/products/pr54-2g-r": {
     "currently_in_stock": false,
@@ -22310,15 +22310,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6g-reloads/cesaroni-j354-16a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:27+00:00",
-    "last_change_at": "2026-06-03T02:28:27+00:00",
+    "first_seen_at": "2026-12-03T18:02:34+00:00",
+    "last_change_at": "2026-12-03T18:02:34+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 11867,
+    "price_current_cents": 10680,
     "price_prev_cents": null,
-    "price_low_cents": 11867,
-    "price_high_cents": 11867
+    "price_low_cents": 10680,
+    "price_high_cents": 10680
   },
   "https://wildmanrocketry.com/products/pr38-6g-w": {
     "currently_in_stock": false,
@@ -22337,14 +22337,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-09T22:02:25+00:00",
-    "last_change_at": "2026-08-09T22:02:25+00:00",
+    "last_change_at": "2026-12-03T18:02:39+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12985,
-    "price_prev_cents": null,
-    "price_low_cents": 12985,
-    "price_high_cents": 12985
+    "price_current_cents": 11687,
+    "price_prev_cents": 12985,
+    "price_low_cents": 11687,
+    "price_high_cents": 11687
   },
   "https://wildmanrocketry.com/products/pr54-2g-wt": {
     "currently_in_stock": false,
@@ -22362,15 +22362,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-j210-16a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:33+00:00",
-    "last_change_at": "2026-06-03T02:28:33+00:00",
+    "first_seen_at": "2026-12-03T18:02:38+00:00",
+    "last_change_at": "2026-12-03T18:02:38+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12147,
+    "price_current_cents": 10932,
     "price_prev_cents": null,
-    "price_low_cents": 12147,
-    "price_high_cents": 12147
+    "price_low_cents": 10932,
+    "price_high_cents": 10932
   },
   "https://wildmanrocketry.com/products/pr54-2g-c": {
     "currently_in_stock": false,
@@ -22388,15 +22388,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-j293-13a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:34+00:00",
-    "last_change_at": "2026-06-03T02:28:34+00:00",
+    "first_seen_at": "2026-12-03T18:02:39+00:00",
+    "last_change_at": "2026-12-03T18:02:39+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12985,
+    "price_current_cents": 11687,
     "price_prev_cents": null,
-    "price_low_cents": 12985,
-    "price_high_cents": 12985
+    "price_low_cents": 11687,
+    "price_high_cents": 11687
   },
   "https://wildmanrocketry.com/products/pr54-2g-b": {
     "currently_in_stock": false,
@@ -22414,15 +22414,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6gxl-reloads/cesaroni-j520-16a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:30+00:00",
-    "last_change_at": "2026-06-03T02:28:30+00:00",
+    "first_seen_at": "2026-12-03T18:02:36+00:00",
+    "last_change_at": "2026-12-03T18:02:36+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 15079,
+    "price_current_cents": 13571,
     "price_prev_cents": null,
-    "price_low_cents": 15079,
-    "price_high_cents": 15079
+    "price_low_cents": 13571,
+    "price_high_cents": 13571
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-sk": {
     "currently_in_stock": false,
@@ -22440,15 +22440,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/2g-reloads/cesaroni-j244-14a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:33+00:00",
-    "last_change_at": "2026-06-03T02:28:33+00:00",
+    "first_seen_at": "2026-12-03T18:02:39+00:00",
+    "last_change_at": "2026-12-03T18:02:39+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 12985,
+    "price_current_cents": 11687,
     "price_prev_cents": null,
-    "price_low_cents": 12985,
-    "price_high_cents": 12985
+    "price_low_cents": 11687,
+    "price_high_cents": 11687
   },
   "https://wildmanrocketry.com/products/pr54-2g-w": {
     "currently_in_stock": false,
@@ -22466,15 +22466,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6gxl-reloads/cesaroni-j580-17a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:30+00:00",
-    "last_change_at": "2026-06-03T02:28:30+00:00",
+    "first_seen_at": "2026-12-03T18:02:37+00:00",
+    "last_change_at": "2026-12-03T18:02:37+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 13263,
+    "price_current_cents": 11937,
     "price_prev_cents": null,
-    "price_low_cents": 13263,
-    "price_high_cents": 13263
+    "price_low_cents": 11937,
+    "price_high_cents": 11937
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-ss": {
     "currently_in_stock": false,
@@ -22492,15 +22492,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6gxl-reloads/cesaroni-j150-p-mellow-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:28+00:00",
-    "last_change_at": "2026-06-03T02:28:28+00:00",
+    "first_seen_at": "2026-12-03T18:02:35+00:00",
+    "last_change_at": "2026-12-03T18:02:35+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 13263,
+    "price_current_cents": 11937,
     "price_prev_cents": null,
-    "price_low_cents": 13263,
-    "price_high_cents": 13263
+    "price_low_cents": 11937,
+    "price_high_cents": 11937
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-my": {
     "currently_in_stock": false,
@@ -22518,15 +22518,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6gxl-reloads/cesaroni-j394-13a-green3-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:29+00:00",
-    "last_change_at": "2026-06-03T02:28:29+00:00",
+    "first_seen_at": "2026-12-03T18:02:35+00:00",
+    "last_change_at": "2026-12-03T18:02:35+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 13263,
+    "price_current_cents": 11937,
     "price_prev_cents": null,
-    "price_low_cents": 13263,
-    "price_high_cents": 13263
+    "price_low_cents": 11937,
+    "price_high_cents": 11937
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-g": {
     "currently_in_stock": false,
@@ -22544,15 +22544,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6gxl-reloads/cesaroni-j595-16a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:30+00:00",
-    "last_change_at": "2026-06-03T02:28:30+00:00",
+    "first_seen_at": "2026-12-03T18:02:37+00:00",
+    "last_change_at": "2026-12-03T18:02:37+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 13263,
+    "price_current_cents": 11937,
     "price_prev_cents": null,
-    "price_low_cents": 13263,
-    "price_high_cents": 13263
+    "price_low_cents": 11937,
+    "price_high_cents": 11937
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-b": {
     "currently_in_stock": false,
@@ -22570,15 +22570,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/6gxl-reloads/cesaroni-j600-16a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:31+00:00",
-    "last_change_at": "2026-06-03T02:28:31+00:00",
+    "first_seen_at": "2026-12-03T18:02:37+00:00",
+    "last_change_at": "2026-12-03T18:02:37+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 13263,
+    "price_current_cents": 11937,
     "price_prev_cents": null,
-    "price_low_cents": 13263,
-    "price_high_cents": 13263
+    "price_low_cents": 11937,
+    "price_high_cents": 11937
   },
   "https://wildmanrocketry.com/products/pr38-6gxl-r": {
     "currently_in_stock": false,
@@ -22597,14 +22597,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-04T14:02:30+00:00",
-    "last_change_at": "2026-09-04T14:02:30+00:00",
+    "last_change_at": "2026-12-03T18:02:41+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 16614,
-    "price_prev_cents": null,
-    "price_low_cents": 16614,
-    "price_high_cents": 16614
+    "price_current_cents": 14953,
+    "price_prev_cents": 16614,
+    "price_low_cents": 14953,
+    "price_high_cents": 14953
   },
   "https://wildmanrocketry.com/products/pr54-3g-w": {
     "currently_in_stock": false,
@@ -22622,15 +22622,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/4g-reloads/cesaroni-k454-19a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:38+00:00",
-    "last_change_at": "2026-06-03T02:28:38+00:00",
+    "first_seen_at": "2026-12-03T18:02:42+00:00",
+    "last_change_at": "2026-12-03T18:02:42+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20525,
+    "price_current_cents": 18473,
     "price_prev_cents": null,
-    "price_low_cents": 20525,
-    "price_high_cents": 20525
+    "price_low_cents": 18473,
+    "price_high_cents": 18473
   },
   "https://wildmanrocketry.com/products/pr54-4g-sk": {
     "currently_in_stock": false,
@@ -22648,15 +22648,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/4g-reloads/cesaroni-k530-16a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:39+00:00",
-    "last_change_at": "2026-06-03T02:28:39+00:00",
+    "first_seen_at": "2026-12-03T18:02:43+00:00",
+    "last_change_at": "2026-12-03T18:02:43+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20106,
+    "price_current_cents": 18095,
     "price_prev_cents": null,
-    "price_low_cents": 20106,
-    "price_high_cents": 20106
+    "price_low_cents": 18095,
+    "price_high_cents": 18095
   },
   "https://wildmanrocketry.com/products/pr54-4g-ss": {
     "currently_in_stock": false,
@@ -22675,14 +22675,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-12T06:02:34+00:00",
-    "last_change_at": "2026-09-12T06:02:34+00:00",
+    "last_change_at": "2026-12-03T18:02:41+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20106,
-    "price_prev_cents": null,
-    "price_low_cents": 20106,
-    "price_high_cents": 20106
+    "price_current_cents": 18095,
+    "price_prev_cents": 20106,
+    "price_low_cents": 18095,
+    "price_high_cents": 18095
   },
   "https://wildmanrocketry.com/products/pr54-4g-c-lb": {
     "currently_in_stock": false,
@@ -22700,15 +22700,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/4g-reloads/cesaroni-k500-18a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:38+00:00",
-    "last_change_at": "2026-06-03T02:28:38+00:00",
+    "first_seen_at": "2026-12-03T18:02:42+00:00",
+    "last_change_at": "2026-12-03T18:02:42+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20106,
+    "price_current_cents": 18095,
     "price_prev_cents": null,
-    "price_low_cents": 20106,
-    "price_high_cents": 20106
+    "price_low_cents": 18095,
+    "price_high_cents": 18095
   },
   "https://wildmanrocketry.com/products/pr54-4g-r": {
     "currently_in_stock": false,
@@ -22727,14 +22727,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-27T14:02:34+00:00",
-    "last_change_at": "2026-07-27T14:02:34+00:00",
+    "last_change_at": "2026-12-03T18:02:41+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20106,
-    "price_prev_cents": null,
-    "price_low_cents": 20106,
-    "price_high_cents": 20106
+    "price_current_cents": 18095,
+    "price_prev_cents": 20106,
+    "price_low_cents": 18095,
+    "price_high_cents": 18095
   },
   "https://wildmanrocketry.com/products/pr54-4g-g": {
     "currently_in_stock": false,
@@ -22752,15 +22752,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/4g-reloads/cesaroni-k940-18a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:40+00:00",
-    "last_change_at": "2026-06-03T02:28:40+00:00",
+    "first_seen_at": "2026-12-03T18:02:43+00:00",
+    "last_change_at": "2026-12-03T18:02:43+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20106,
+    "price_current_cents": 18095,
     "price_prev_cents": null,
-    "price_low_cents": 20106,
-    "price_high_cents": 20106
+    "price_low_cents": 18095,
+    "price_high_cents": 18095
   },
   "https://wildmanrocketry.com/products/pr54-4g-wt": {
     "currently_in_stock": false,
@@ -22779,14 +22779,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-28T18:02:59+00:00",
-    "last_change_at": "2026-09-28T18:02:59+00:00",
+    "last_change_at": "2026-12-03T18:02:42+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 19128,
-    "price_prev_cents": null,
-    "price_low_cents": 19128,
-    "price_high_cents": 19128
+    "price_current_cents": 17215,
+    "price_prev_cents": 19128,
+    "price_low_cents": 17215,
+    "price_high_cents": 17215
   },
   "https://wildmanrocketry.com/products/pr54-4g-c": {
     "currently_in_stock": false,
@@ -22804,15 +22804,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k515-15a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:41+00:00",
-    "last_change_at": "2026-06-03T02:28:41+00:00",
+    "first_seen_at": "2026-12-03T18:02:44+00:00",
+    "last_change_at": "2026-12-03T18:02:44+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 24155,
+    "price_current_cents": 21740,
     "price_prev_cents": null,
-    "price_low_cents": 24155,
-    "price_high_cents": 24155
+    "price_low_cents": 21740,
+    "price_high_cents": 21740
   },
   "https://wildmanrocketry.com/products/pr54-5g-sk": {
     "currently_in_stock": false,
@@ -22830,15 +22830,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/4g-reloads/cesaroni-k630-15a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:39+00:00",
-    "last_change_at": "2026-06-03T02:28:39+00:00",
+    "first_seen_at": "2026-12-03T18:02:43+00:00",
+    "last_change_at": "2026-12-03T18:02:43+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20106,
+    "price_current_cents": 18095,
     "price_prev_cents": null,
-    "price_low_cents": 20106,
-    "price_high_cents": 20106
+    "price_low_cents": 18095,
+    "price_high_cents": 18095
   },
   "https://wildmanrocketry.com/products/pr54-4g-b": {
     "currently_in_stock": false,
@@ -22857,14 +22857,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-28T18:02:59+00:00",
-    "last_change_at": "2026-09-28T18:02:59+00:00",
+    "last_change_at": "2026-12-03T18:02:42+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20106,
-    "price_prev_cents": null,
-    "price_low_cents": 20106,
-    "price_high_cents": 20106
+    "price_current_cents": 18095,
+    "price_prev_cents": 20106,
+    "price_low_cents": 18095,
+    "price_high_cents": 18095
   },
   "https://wildmanrocketry.com/products/pr54-4g-w": {
     "currently_in_stock": false,
@@ -22882,15 +22882,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k650-16a-smokey-sam-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:42+00:00",
-    "last_change_at": "2026-06-03T02:28:42+00:00",
+    "first_seen_at": "2026-12-03T18:02:45+00:00",
+    "last_change_at": "2026-12-03T18:02:45+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 24574,
+    "price_current_cents": 22117,
     "price_prev_cents": null,
-    "price_low_cents": 24574,
-    "price_high_cents": 24574
+    "price_low_cents": 22117,
+    "price_high_cents": 22117
   },
   "https://wildmanrocketry.com/products/pr54-5g-ss": {
     "currently_in_stock": false,
@@ -22909,14 +22909,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-16T23:02:28+00:00",
-    "last_change_at": "2026-08-16T23:02:28+00:00",
+    "last_change_at": "2026-12-03T18:02:43+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 20106,
-    "price_prev_cents": null,
-    "price_low_cents": 20106,
-    "price_high_cents": 20106
+    "price_current_cents": 18095,
+    "price_prev_cents": 20106,
+    "price_low_cents": 18095,
+    "price_high_cents": 18095
   },
   "https://wildmanrocketry.com/products/pr54-4g-cs": {
     "currently_in_stock": false,
@@ -22934,15 +22934,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/2g-reloads/cesaroni-k735-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:48+00:00",
-    "last_change_at": "2026-06-03T02:28:48+00:00",
+    "first_seen_at": "2026-12-03T18:02:49+00:00",
+    "last_change_at": "2026-12-03T18:02:49+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
+    "price_current_cents": 21362,
     "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr75-2g-sk": {
     "currently_in_stock": false,
@@ -22961,14 +22961,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-04T14:02:33+00:00",
-    "last_change_at": "2026-09-04T14:02:33+00:00",
+    "last_change_at": "2026-12-03T18:02:44+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
-    "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_current_cents": 21362,
+    "price_prev_cents": 23736,
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr54-5g-g": {
     "currently_in_stock": false,
@@ -22986,15 +22986,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k635-17a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:42+00:00",
-    "last_change_at": "2026-06-03T02:28:42+00:00",
+    "first_seen_at": "2026-12-03T18:02:44+00:00",
+    "last_change_at": "2026-12-03T18:02:44+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
+    "price_current_cents": 21362,
     "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr54-5g-r": {
     "currently_in_stock": false,
@@ -23012,15 +23012,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k650-21a-pink-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:42+00:00",
-    "last_change_at": "2026-06-03T02:28:42+00:00",
+    "first_seen_at": "2026-12-03T18:02:45+00:00",
+    "last_change_at": "2026-12-03T18:02:45+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
+    "price_current_cents": 21362,
     "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr54-5g-p": {
     "currently_in_stock": false,
@@ -23039,14 +23039,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-19T17:02:33+00:00",
-    "last_change_at": "2026-08-19T17:02:33+00:00",
+    "last_change_at": "2026-12-03T18:02:46+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 27785,
-    "price_prev_cents": null,
-    "price_low_cents": 27785,
-    "price_high_cents": 27785
+    "price_current_cents": 25007,
+    "price_prev_cents": 27785,
+    "price_low_cents": 25007,
+    "price_high_cents": 25007
   },
   "https://wildmanrocketry.com/products/pr54-6g-sk": {
     "currently_in_stock": false,
@@ -23064,15 +23064,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k1200-16a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:40+00:00",
-    "last_change_at": "2026-06-03T02:28:40+00:00",
+    "first_seen_at": "2026-12-03T18:02:43+00:00",
+    "last_change_at": "2026-12-03T18:02:43+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 24574,
+    "price_current_cents": 22117,
     "price_prev_cents": null,
-    "price_low_cents": 24574,
-    "price_high_cents": 24574
+    "price_low_cents": 22117,
+    "price_high_cents": 22117
   },
   "https://wildmanrocketry.com/products/pr54-5g-wt": {
     "currently_in_stock": false,
@@ -23090,15 +23090,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k261-p-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:41+00:00",
-    "last_change_at": "2026-06-03T02:28:41+00:00",
+    "first_seen_at": "2026-12-03T18:02:44+00:00",
+    "last_change_at": "2026-12-03T18:02:44+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 24574,
+    "price_current_cents": 22117,
     "price_prev_cents": null,
-    "price_low_cents": 24574,
-    "price_high_cents": 24574
+    "price_low_cents": 22117,
+    "price_high_cents": 22117
   },
   "https://wildmanrocketry.com/products/k261-white-long-burn": {
     "currently_in_stock": false,
@@ -23116,15 +23116,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k570-17a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:41+00:00",
-    "last_change_at": "2026-06-03T02:28:41+00:00",
+    "first_seen_at": "2026-12-03T18:02:44+00:00",
+    "last_change_at": "2026-12-03T18:02:44+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 22759,
+    "price_current_cents": 20483,
     "price_prev_cents": null,
-    "price_low_cents": 22759,
-    "price_high_cents": 22759
+    "price_low_cents": 20483,
+    "price_high_cents": 20483
   },
   "https://wildmanrocketry.com/products/pr54-5g-c": {
     "currently_in_stock": false,
@@ -23142,15 +23142,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/5g-reloads/cesaroni-k780-15a-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:42+00:00",
-    "last_change_at": "2026-06-03T02:28:42+00:00",
+    "first_seen_at": "2026-12-03T18:02:45+00:00",
+    "last_change_at": "2026-12-03T18:02:45+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
+    "price_current_cents": 21362,
     "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr54-5g-b": {
     "currently_in_stock": false,
@@ -23169,14 +23169,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-19T17:02:31+00:00",
-    "last_change_at": "2026-08-19T17:02:31+00:00",
+    "last_change_at": "2026-12-03T18:02:44+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
-    "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_current_cents": 21362,
+    "price_prev_cents": 23736,
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr54-5g-w": {
     "currently_in_stock": false,
@@ -23194,15 +23194,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6g-reloads/cesaroni-k260-p-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:43+00:00",
-    "last_change_at": "2026-06-03T02:28:43+00:00",
+    "first_seen_at": "2026-12-03T18:02:46+00:00",
+    "last_change_at": "2026-12-03T18:02:46+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 27227,
+    "price_current_cents": 24504,
     "price_prev_cents": null,
-    "price_low_cents": 27227,
-    "price_high_cents": 27227
+    "price_low_cents": 24504,
+    "price_high_cents": 24504
   },
   "https://wildmanrocketry.com/products/pr54-6g-c-lb": {
     "currently_in_stock": false,
@@ -23220,15 +23220,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6gxl-reloads/cesaroni-k815-p-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:45+00:00",
-    "last_change_at": "2026-06-03T02:28:45+00:00",
+    "first_seen_at": "2026-12-03T18:02:47+00:00",
+    "last_change_at": "2026-12-03T18:02:47+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 31276,
+    "price_current_cents": 28148,
     "price_prev_cents": null,
-    "price_low_cents": 31276,
-    "price_high_cents": 31276
+    "price_low_cents": 28148,
+    "price_high_cents": 28148
   },
   "https://wildmanrocketry.com/products/pr54-6gxl-sk": {
     "currently_in_stock": false,
@@ -23246,15 +23246,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6g-reloads/cesaroni-k750-18a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:44+00:00",
-    "last_change_at": "2026-06-03T02:28:44+00:00",
+    "first_seen_at": "2026-12-03T18:02:46+00:00",
+    "last_change_at": "2026-12-03T18:02:46+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 27227,
+    "price_current_cents": 24504,
     "price_prev_cents": null,
-    "price_low_cents": 27227,
-    "price_high_cents": 27227
+    "price_low_cents": 24504,
+    "price_high_cents": 24504
   },
   "https://wildmanrocketry.com/products/pr54-6g-r": {
     "currently_in_stock": false,
@@ -23272,15 +23272,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6g-reloads/cesaroni-k1440-17a-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:43+00:00",
-    "last_change_at": "2026-06-03T02:28:43+00:00",
+    "first_seen_at": "2026-12-03T18:02:45+00:00",
+    "last_change_at": "2026-12-03T18:02:45+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 28065,
+    "price_current_cents": 25259,
     "price_prev_cents": null,
-    "price_low_cents": 28065,
-    "price_high_cents": 28065
+    "price_low_cents": 25259,
+    "price_high_cents": 25259
   },
   "https://wildmanrocketry.com/products/pr54-6g-wt": {
     "currently_in_stock": false,
@@ -23298,15 +23298,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6g-reloads/cesaroni-k711-18a-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:44+00:00",
-    "last_change_at": "2026-06-03T02:28:44+00:00",
+    "first_seen_at": "2026-12-03T18:02:46+00:00",
+    "last_change_at": "2026-12-03T18:02:46+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 27227,
+    "price_current_cents": 24504,
     "price_prev_cents": null,
-    "price_low_cents": 27227,
-    "price_high_cents": 27227
+    "price_low_cents": 24504,
+    "price_high_cents": 24504
   },
   "https://wildmanrocketry.com/products/pr54-6g-w": {
     "currently_in_stock": false,
@@ -23325,14 +23325,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-07T03:02:52+00:00",
-    "last_change_at": "2026-09-07T03:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:47+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 27227,
-    "price_prev_cents": null,
-    "price_low_cents": 27227,
-    "price_high_cents": 27227
+    "price_current_cents": 24504,
+    "price_prev_cents": 27227,
+    "price_low_cents": 24504,
+    "price_high_cents": 24504
   },
   "https://wildmanrocketry.com/products/pr54-6g-b": {
     "currently_in_stock": false,
@@ -23351,14 +23351,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-06-20T17:02:34+00:00",
-    "last_change_at": "2026-06-20T17:02:34+00:00",
+    "last_change_at": "2026-12-03T18:02:49+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
-    "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_current_cents": 21362,
+    "price_prev_cents": 23736,
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr75-2g-w": {
     "currently_in_stock": false,
@@ -23376,15 +23376,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/2g-reloads/cesaroni-k1085-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:47+00:00",
-    "last_change_at": "2026-06-03T02:28:47+00:00",
+    "first_seen_at": "2026-12-03T18:02:48+00:00",
+    "last_change_at": "2026-12-03T18:02:48+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 24992,
+    "price_current_cents": 22493,
     "price_prev_cents": null,
-    "price_low_cents": 24992,
-    "price_high_cents": 24992
+    "price_low_cents": 22493,
+    "price_high_cents": 22493
   },
   "https://wildmanrocketry.com/products/pr75-2g-wt": {
     "currently_in_stock": false,
@@ -23402,15 +23402,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/2g-reloads/cesaroni-k661-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:48+00:00",
-    "last_change_at": "2026-06-03T02:28:48+00:00",
+    "first_seen_at": "2026-12-03T18:02:49+00:00",
+    "last_change_at": "2026-12-03T18:02:49+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
+    "price_current_cents": 21362,
     "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr75-2g-b": {
     "currently_in_stock": false,
@@ -23428,15 +23428,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6g-reloads/cesaroni-k660-17a-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:43+00:00",
-    "last_change_at": "2026-06-03T02:28:43+00:00",
+    "first_seen_at": "2026-12-03T18:02:46+00:00",
+    "last_change_at": "2026-12-03T18:02:46+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 26529,
+    "price_current_cents": 23876,
     "price_prev_cents": null,
-    "price_low_cents": 26529,
-    "price_high_cents": 26529
+    "price_low_cents": 23876,
+    "price_high_cents": 23876
   },
   "https://wildmanrocketry.com/products/pr54-6g-c": {
     "currently_in_stock": false,
@@ -23454,15 +23454,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/2g-reloads/cesaroni-k510-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:47+00:00",
-    "last_change_at": "2026-06-03T02:28:47+00:00",
+    "first_seen_at": "2026-12-03T18:02:49+00:00",
+    "last_change_at": "2026-12-03T18:02:49+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
+    "price_current_cents": 21362,
     "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr75-2g-c": {
     "currently_in_stock": false,
@@ -23480,15 +23480,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6gxl-reloads/cesaroni-k300-p-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:45+00:00",
-    "last_change_at": "2026-06-03T02:28:45+00:00",
+    "first_seen_at": "2026-12-03T18:02:47+00:00",
+    "last_change_at": "2026-12-03T18:02:47+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 30718,
+    "price_current_cents": 27646,
     "price_prev_cents": null,
-    "price_low_cents": 30718,
-    "price_high_cents": 30718
+    "price_low_cents": 27646,
+    "price_high_cents": 27646
   },
   "https://wildmanrocketry.com/products/pr54-6gxl-c-lb": {
     "currently_in_stock": false,
@@ -23506,15 +23506,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6gxl-reloads/cesaroni-l265-p-mellow-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:46+00:00",
-    "last_change_at": "2026-06-03T02:28:46+00:00",
+    "first_seen_at": "2026-12-03T18:02:47+00:00",
+    "last_change_at": "2026-12-03T18:02:47+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 30718,
+    "price_current_cents": 27646,
     "price_prev_cents": null,
-    "price_low_cents": 30718,
-    "price_high_cents": 30718
+    "price_low_cents": 27646,
+    "price_high_cents": 27646
   },
   "https://wildmanrocketry.com/products/pr54-6gxl-my": {
     "currently_in_stock": false,
@@ -23532,15 +23532,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/2g-reloads/cesaroni-l585-imax-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:48+00:00",
-    "last_change_at": "2026-06-03T02:28:48+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:48+00:00",
+    "first_seen_at": "2026-12-03T18:02:49+00:00",
+    "last_change_at": "2026-12-03T18:02:49+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:49+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 33092,
+    "price_current_cents": 29783,
     "price_prev_cents": null,
-    "price_low_cents": 33092,
-    "price_high_cents": 33092
+    "price_low_cents": 29783,
+    "price_high_cents": 29783
   },
   "https://wildmanrocketry.com/products/pr75-2g-i": {
     "currently_in_stock": false,
@@ -23558,15 +23558,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6gxl-reloads/cesaroni-l730-p-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:46+00:00",
-    "last_change_at": "2026-06-03T02:28:46+00:00",
+    "first_seen_at": "2026-12-03T18:02:47+00:00",
+    "last_change_at": "2026-12-03T18:02:47+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 29600,
+    "price_current_cents": 26640,
     "price_prev_cents": null,
-    "price_low_cents": 29600,
-    "price_high_cents": 29600
+    "price_low_cents": 26640,
+    "price_high_cents": 26640
   },
   "https://wildmanrocketry.com/products/pr54-6gxl-c": {
     "currently_in_stock": false,
@@ -23585,14 +23585,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-19T17:02:35+00:00",
-    "last_change_at": "2026-08-19T17:02:35+00:00",
+    "last_change_at": "2026-12-03T18:02:48+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 30718,
-    "price_prev_cents": null,
-    "price_low_cents": 30718,
-    "price_high_cents": 30718
+    "price_current_cents": 27646,
+    "price_prev_cents": 30718,
+    "price_low_cents": 27646,
+    "price_high_cents": 27646
   },
   "https://wildmanrocketry.com/products/pr54-6gxl-b": {
     "currently_in_stock": false,
@@ -23611,14 +23611,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-07T03:02:52+00:00",
-    "last_change_at": "2026-09-07T03:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:47+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 30718,
-    "price_prev_cents": null,
-    "price_low_cents": 30718,
-    "price_high_cents": 30718
+    "price_current_cents": 27646,
+    "price_prev_cents": 30718,
+    "price_low_cents": 27646,
+    "price_high_cents": 27646
   },
   "https://wildmanrocketry.com/products/pr54-6gxl-r": {
     "currently_in_stock": false,
@@ -23636,15 +23636,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-54/6gxl-reloads/cesaroni-l805-p-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:46+00:00",
-    "last_change_at": "2026-06-03T02:28:46+00:00",
+    "first_seen_at": "2026-12-03T18:02:48+00:00",
+    "last_change_at": "2026-12-03T18:02:48+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 30718,
+    "price_current_cents": 27646,
     "price_prev_cents": null,
-    "price_low_cents": 30718,
-    "price_high_cents": 30718
+    "price_low_cents": 27646,
+    "price_high_cents": 27646
   },
   "https://wildmanrocketry.com/products/pr54-6gxl-w": {
     "currently_in_stock": false,
@@ -23662,15 +23662,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/2g-reloads/cesaroni-l910-c-star-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:49+00:00",
-    "last_change_at": "2026-06-03T02:28:49+00:00",
+    "first_seen_at": "2026-12-03T18:02:49+00:00",
+    "last_change_at": "2026-12-03T18:02:49+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 23736,
+    "price_current_cents": 21362,
     "price_prev_cents": null,
-    "price_low_cents": 23736,
-    "price_high_cents": 23736
+    "price_low_cents": 21362,
+    "price_high_cents": 21362
   },
   "https://wildmanrocketry.com/products/pr75-2g-cs": {
     "currently_in_stock": false,
@@ -23688,15 +23688,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/3g-reloads/cesaroni-l820-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:51+00:00",
-    "last_change_at": "2026-06-03T02:28:51+00:00",
+    "first_seen_at": "2026-12-03T18:02:51+00:00",
+    "last_change_at": "2026-12-03T18:02:51+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 33789,
+    "price_current_cents": 30410,
     "price_prev_cents": null,
-    "price_low_cents": 33789,
-    "price_high_cents": 33789
+    "price_low_cents": 30410,
+    "price_high_cents": 30410
   },
   "https://wildmanrocketry.com/products/pr75-3g-sk": {
     "currently_in_stock": false,
@@ -23715,14 +23715,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-24T18:43:54+00:00",
-    "last_change_at": "2026-08-24T18:43:54+00:00",
+    "last_change_at": "2026-12-03T18:02:48+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 35605,
-    "price_prev_cents": null,
-    "price_low_cents": 35605,
-    "price_high_cents": 35605
+    "price_current_cents": 32045,
+    "price_prev_cents": 35605,
+    "price_low_cents": 32045,
+    "price_high_cents": 32045
   },
   "https://wildmanrocketry.com/products/pr54-6gxl-i": {
     "currently_in_stock": false,
@@ -23741,13 +23741,13 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-11-05T23:02:46+00:00",
-    "last_change_at": "2026-11-05T23:02:46+00:00",
+    "last_change_at": "2026-12-03T18:02:50+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 33789,
-    "price_prev_cents": null,
-    "price_low_cents": 33789,
+    "price_current_cents": 30410,
+    "price_prev_cents": 33789,
+    "price_low_cents": 30410,
     "price_high_cents": 33789
   },
   "https://wildmanrocketry.com/products/pr75-3g-g": {
@@ -23767,14 +23767,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-04T22:02:58+00:00",
-    "last_change_at": "2026-09-04T22:02:58+00:00",
+    "last_change_at": "2026-12-03T18:02:51+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 33789,
-    "price_prev_cents": null,
-    "price_low_cents": 33789,
-    "price_high_cents": 33789
+    "price_current_cents": 30410,
+    "price_prev_cents": 33789,
+    "price_low_cents": 30410,
+    "price_high_cents": 30410
   },
   "https://wildmanrocketry.com/products/pr75-3g-r": {
     "currently_in_stock": false,
@@ -23792,15 +23792,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/3g-reloads/cesaroni-l1720-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:50+00:00",
-    "last_change_at": "2026-06-03T02:28:50+00:00",
+    "first_seen_at": "2026-12-03T18:02:50+00:00",
+    "last_change_at": "2026-12-03T18:02:50+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 35605,
+    "price_current_cents": 32045,
     "price_prev_cents": null,
-    "price_low_cents": 35605,
-    "price_high_cents": 35605
+    "price_low_cents": 32045,
+    "price_high_cents": 32045
   },
   "https://wildmanrocketry.com/products/pr75-3g-wt": {
     "currently_in_stock": false,
@@ -23818,15 +23818,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/3g-reloads/cesaroni-l851-white-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:51+00:00",
-    "last_change_at": "2026-06-03T02:28:51+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:51+00:00",
+    "first_seen_at": "2026-12-03T18:02:51+00:00",
+    "last_change_at": "2026-12-03T18:02:51+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:51+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 33789,
+    "price_current_cents": 30410,
     "price_prev_cents": null,
-    "price_low_cents": 33789,
-    "price_high_cents": 33789
+    "price_low_cents": 30410,
+    "price_high_cents": 30410
   },
   "https://wildmanrocketry.com/products/pr75-3g-w": {
     "currently_in_stock": true,
@@ -23845,14 +23845,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-13T02:02:36+00:00",
-    "last_change_at": "2026-08-13T02:02:36+00:00",
+    "last_change_at": "2026-12-03T18:02:50+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 33789,
-    "price_prev_cents": null,
-    "price_low_cents": 33789,
-    "price_high_cents": 33789
+    "price_current_cents": 30410,
+    "price_prev_cents": 33789,
+    "price_low_cents": 30410,
+    "price_high_cents": 30410
   },
   "https://wildmanrocketry.com/products/pr75-3g-b": {
     "currently_in_stock": false,
@@ -23870,15 +23870,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/3g-reloads/cesaroni-l800-classic-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:50+00:00",
-    "last_change_at": "2026-06-03T02:28:50+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:50+00:00",
+    "first_seen_at": "2026-12-03T18:02:50+00:00",
+    "last_change_at": "2026-12-03T18:02:50+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:50+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 33789,
+    "price_current_cents": 30410,
     "price_prev_cents": null,
-    "price_low_cents": 33789,
-    "price_high_cents": 33789
+    "price_low_cents": 30410,
+    "price_high_cents": 30410
   },
   "https://wildmanrocketry.com/products/pr75-3g-c": {
     "currently_in_stock": true,
@@ -23896,15 +23896,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/4g-reloads/cesaroni-l1355-smokey-sam-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:52+00:00",
-    "last_change_at": "2026-06-03T02:28:52+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:52+00:00",
+    "first_seen_at": "2026-12-03T18:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:52+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:52+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 43983,
+    "price_current_cents": 39585,
     "price_prev_cents": null,
-    "price_low_cents": 43983,
-    "price_high_cents": 43983
+    "price_low_cents": 39585,
+    "price_high_cents": 39585
   },
   "https://wildmanrocketry.com/products/pr75-4g-ss": {
     "currently_in_stock": false,
@@ -23922,15 +23922,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/3g-reloads/cesaroni-l1350-c-star-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:49+00:00",
-    "last_change_at": "2026-06-03T02:28:49+00:00",
+    "first_seen_at": "2026-12-03T18:02:50+00:00",
+    "last_change_at": "2026-12-03T18:02:50+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 33789,
+    "price_current_cents": 30410,
     "price_prev_cents": null,
-    "price_low_cents": 33789,
-    "price_high_cents": 33789
+    "price_low_cents": 30410,
+    "price_high_cents": 30410
   },
   "https://wildmanrocketry.com/products/pr75-3g-cs": {
     "currently_in_stock": false,
@@ -23948,15 +23948,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-l1410-skidmark-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:53+00:00",
-    "last_change_at": "2026-06-03T02:28:53+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:53+00:00",
+    "first_seen_at": "2026-12-03T18:02:53+00:00",
+    "last_change_at": "2026-12-03T18:02:53+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:53+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-sk": {
     "currently_in_stock": true,
@@ -23974,15 +23974,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/2g-reloads/cesaroni-l610-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:00+00:00",
-    "last_change_at": "2026-06-03T02:29:00+00:00",
+    "first_seen_at": "2026-12-03T18:02:57+00:00",
+    "last_change_at": "2026-12-03T18:02:57+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 48032,
+    "price_current_cents": 43229,
     "price_prev_cents": null,
-    "price_low_cents": 48032,
-    "price_high_cents": 48032
+    "price_low_cents": 43229,
+    "price_high_cents": 43229
   },
   "https://wildmanrocketry.com/products/pr98-2g-c": {
     "currently_in_stock": false,
@@ -24000,15 +24000,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/4g-reloads/cesaroni-l2375-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:52+00:00",
-    "last_change_at": "2026-06-03T02:28:52+00:00",
+    "first_seen_at": "2026-12-03T18:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:52+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 49848,
+    "price_current_cents": 44863,
     "price_prev_cents": null,
-    "price_low_cents": 49848,
-    "price_high_cents": 49848
+    "price_low_cents": 44863,
+    "price_high_cents": 44863
   },
   "https://wildmanrocketry.com/products/pr75-4g-wt": {
     "currently_in_stock": false,
@@ -24026,15 +24026,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/4g-reloads/cesaroni-l1395-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:52+00:00",
-    "last_change_at": "2026-06-03T02:28:52+00:00",
+    "first_seen_at": "2026-12-03T18:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:52+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 43983,
+    "price_current_cents": 39585,
     "price_prev_cents": null,
-    "price_low_cents": 43983,
-    "price_high_cents": 43983
+    "price_low_cents": 39585,
+    "price_high_cents": 39585
   },
   "https://wildmanrocketry.com/products/pr75-4g-b": {
     "currently_in_stock": false,
@@ -24052,15 +24052,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-l395-mellow-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:54+00:00",
-    "last_change_at": "2026-06-03T02:28:54+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:54+00:00",
+    "first_seen_at": "2026-12-03T18:02:53+00:00",
+    "last_change_at": "2026-12-03T18:02:53+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:53+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-my": {
     "currently_in_stock": false,
@@ -24079,14 +24079,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-09-05T16:02:48+00:00",
-    "last_change_at": "2026-09-05T16:02:48+00:00",
+    "last_change_at": "2026-12-03T18:02:51+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 43983,
-    "price_prev_cents": null,
-    "price_low_cents": 43983,
-    "price_high_cents": 43983
+    "price_current_cents": 39585,
+    "price_prev_cents": 43983,
+    "price_low_cents": 39585,
+    "price_high_cents": 39585
   },
   "https://wildmanrocketry.com/products/pr75-4g-c": {
     "currently_in_stock": false,
@@ -24104,15 +24104,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-l1685-smokey-sam-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:28:54+00:00",
-    "last_change_at": "2026-06-03T02:28:54+00:00",
-    "last_in_stock_at": "2026-06-03T02:28:54+00:00",
+    "first_seen_at": "2026-12-03T18:02:55+00:00",
+    "last_change_at": "2026-12-03T18:02:55+00:00",
+    "last_in_stock_at": "2026-12-03T18:02:55+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-ss": {
     "currently_in_stock": false,
@@ -24130,15 +24130,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/4g-reloads/cesaroni-m795-classic-moonburner-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:29:04+00:00",
-    "last_change_at": "2026-06-03T02:29:04+00:00",
-    "last_in_stock_at": "2026-06-03T02:29:04+00:00",
+    "first_seen_at": "2026-12-03T18:03:00+00:00",
+    "last_change_at": "2026-12-03T18:03:00+00:00",
+    "last_in_stock_at": "2026-12-03T18:03:00+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 109052,
+    "price_current_cents": 98147,
     "price_prev_cents": null,
-    "price_low_cents": 109052,
-    "price_high_cents": 109052
+    "price_low_cents": 98147,
+    "price_high_cents": 98147
   },
   "https://wildmanrocketry.com/products/pr98-4g-c-lb": {
     "currently_in_stock": false,
@@ -24156,15 +24156,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/4g-reloads/cesaroni-m1101-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:53+00:00",
-    "last_change_at": "2026-06-03T02:28:53+00:00",
+    "first_seen_at": "2026-12-03T18:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:52+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 43983,
+    "price_current_cents": 39585,
     "price_prev_cents": null,
-    "price_low_cents": 43983,
-    "price_high_cents": 43983
+    "price_low_cents": 39585,
+    "price_high_cents": 39585
   },
   "https://wildmanrocketry.com/products/pr75-4g-w": {
     "currently_in_stock": false,
@@ -24183,14 +24183,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-21T04:02:54+00:00",
-    "last_change_at": "2026-08-21T04:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:57+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 49848,
-    "price_prev_cents": null,
-    "price_low_cents": 49848,
-    "price_high_cents": 49848
+    "price_current_cents": 44863,
+    "price_prev_cents": 49848,
+    "price_low_cents": 44863,
+    "price_high_cents": 44863
   },
   "https://wildmanrocketry.com/products/pr98-2g-wt": {
     "currently_in_stock": false,
@@ -24208,15 +24208,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/4g-reloads/cesaroni-m1230-imax-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:53+00:00",
-    "last_change_at": "2026-06-03T02:28:53+00:00",
+    "first_seen_at": "2026-12-03T18:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:52+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 59483,
+    "price_current_cents": 53535,
     "price_prev_cents": null,
-    "price_low_cents": 59483,
-    "price_high_cents": 59483
+    "price_low_cents": 53535,
+    "price_high_cents": 53535
   },
   "https://wildmanrocketry.com/products/pr75-4g-i": {
     "currently_in_stock": false,
@@ -24234,15 +24234,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/4g-reloads/cesaroni-m1830-c-star-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:53+00:00",
-    "last_change_at": "2026-06-03T02:28:53+00:00",
+    "first_seen_at": "2026-12-03T18:02:53+00:00",
+    "last_change_at": "2026-12-03T18:02:53+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 47474,
+    "price_current_cents": 42727,
     "price_prev_cents": null,
-    "price_low_cents": 47474,
-    "price_high_cents": 47474
+    "price_low_cents": 42727,
+    "price_high_cents": 42727
   },
   "https://wildmanrocketry.com/products/pr75-4g-cs": {
     "currently_in_stock": false,
@@ -24260,15 +24260,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-m1160-green3-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:54+00:00",
-    "last_change_at": "2026-06-03T02:28:54+00:00",
+    "first_seen_at": "2026-12-03T18:02:55+00:00",
+    "last_change_at": "2026-12-03T18:02:55+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-g": {
     "currently_in_stock": false,
@@ -24312,15 +24312,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-m1670-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:55+00:00",
-    "last_change_at": "2026-06-03T02:28:55+00:00",
+    "first_seen_at": "2026-12-03T18:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:54+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-b": {
     "currently_in_stock": false,
@@ -24338,15 +24338,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-m3100-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:56+00:00",
-    "last_change_at": "2026-06-03T02:28:56+00:00",
+    "first_seen_at": "2026-12-03T18:02:55+00:00",
+    "last_change_at": "2026-12-03T18:02:55+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 60460,
+    "price_current_cents": 54414,
     "price_prev_cents": null,
-    "price_low_cents": 60460,
-    "price_high_cents": 60460
+    "price_low_cents": 54414,
+    "price_high_cents": 54414
   },
   "https://wildmanrocketry.com/products/pr75-5g-wt": {
     "currently_in_stock": false,
@@ -24364,15 +24364,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-m1810-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:56+00:00",
-    "last_change_at": "2026-06-03T02:28:56+00:00",
+    "first_seen_at": "2026-12-03T18:02:55+00:00",
+    "last_change_at": "2026-12-03T18:02:55+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-r": {
     "currently_in_stock": false,
@@ -24390,15 +24390,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-m1675-pink-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:56+00:00",
-    "last_change_at": "2026-06-03T02:28:56+00:00",
+    "first_seen_at": "2026-12-03T18:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:54+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-p": {
     "currently_in_stock": false,
@@ -24416,15 +24416,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-m1400-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:55+00:00",
-    "last_change_at": "2026-06-03T02:28:55+00:00",
+    "first_seen_at": "2026-12-03T18:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:54+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-c": {
     "currently_in_stock": false,
@@ -24442,15 +24442,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-m1401-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:55+00:00",
-    "last_change_at": "2026-06-03T02:28:55+00:00",
+    "first_seen_at": "2026-12-03T18:02:55+00:00",
+    "last_change_at": "2026-12-03T18:02:55+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 53338,
+    "price_current_cents": 48004,
     "price_prev_cents": null,
-    "price_low_cents": 53338,
-    "price_high_cents": 53338
+    "price_low_cents": 48004,
+    "price_high_cents": 48004
   },
   "https://wildmanrocketry.com/products/pr75-5g-w": {
     "currently_in_stock": false,
@@ -24495,14 +24495,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-05T21:02:54+00:00",
-    "last_change_at": "2026-08-05T21:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:56+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 62242,
-    "price_prev_cents": null,
-    "price_low_cents": 62242,
-    "price_high_cents": 62242
+    "price_current_cents": 56018,
+    "price_prev_cents": 62242,
+    "price_low_cents": 56018,
+    "price_high_cents": 56018
   },
   "https://wildmanrocketry.com/products/pr75-6g-wt": {
     "currently_in_stock": false,
@@ -24520,15 +24520,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-m1540-imax-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:55+00:00",
-    "last_change_at": "2026-06-03T02:28:55+00:00",
+    "first_seen_at": "2026-12-03T18:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:54+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 73306,
+    "price_current_cents": 65975,
     "price_prev_cents": null,
-    "price_low_cents": 73306,
-    "price_high_cents": 73306
+    "price_low_cents": 65975,
+    "price_high_cents": 65975
   },
   "https://wildmanrocketry.com/products/pr75-5g-i": {
     "currently_in_stock": false,
@@ -24546,15 +24546,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/6gxl-reloads/cesaroni-m2080-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:00+00:00",
-    "last_change_at": "2026-06-03T02:29:00+00:00",
+    "first_seen_at": "2026-12-03T18:02:57+00:00",
+    "last_change_at": "2026-12-03T18:02:57+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 67581,
+    "price_current_cents": 60823,
     "price_prev_cents": null,
-    "price_low_cents": 67581,
-    "price_high_cents": 67581
+    "price_low_cents": 60823,
+    "price_high_cents": 60823
   },
   "https://wildmanrocketry.com/products/pr75-6gxl-sk": {
     "currently_in_stock": false,
@@ -24598,15 +24598,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/3g-reloads/cesaroni-m520-classic-moonburner-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:02+00:00",
-    "last_change_at": "2026-06-03T02:29:02+00:00",
+    "first_seen_at": "2026-12-03T18:02:58+00:00",
+    "last_change_at": "2026-12-03T18:02:58+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 83638,
+    "price_current_cents": 75274,
     "price_prev_cents": null,
-    "price_low_cents": 83638,
-    "price_high_cents": 83638
+    "price_low_cents": 75274,
+    "price_high_cents": 75274
   },
   "https://wildmanrocketry.com/products/pr98-3g-c-lb": {
     "currently_in_stock": false,
@@ -24625,13 +24625,13 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-11-05T23:02:54+00:00",
-    "last_change_at": "2026-11-05T23:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:58+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 73725,
-    "price_prev_cents": null,
-    "price_low_cents": 73725,
+    "price_current_cents": 66353,
+    "price_prev_cents": 73725,
+    "price_low_cents": 66353,
     "price_high_cents": 73725
   },
   "https://wildmanrocketry.com/products/pr98-3g-c": {
@@ -24650,15 +24650,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/3g-reloads/cesaroni-m2505-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:02+00:00",
-    "last_change_at": "2026-06-03T02:29:02+00:00",
+    "first_seen_at": "2026-12-03T18:02:58+00:00",
+    "last_change_at": "2026-12-03T18:02:58+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 76378,
+    "price_current_cents": 68740,
     "price_prev_cents": null,
-    "price_low_cents": 76378,
-    "price_high_cents": 76378
+    "price_low_cents": 68740,
+    "price_high_cents": 68740
   },
   "https://wildmanrocketry.com/products/pr98-3g-wt": {
     "currently_in_stock": false,
@@ -24755,13 +24755,13 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-11-05T23:02:54+00:00",
-    "last_change_at": "2026-11-05T23:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:58+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 73725,
-    "price_prev_cents": null,
-    "price_low_cents": 73725,
+    "price_current_cents": 66353,
+    "price_prev_cents": 73725,
+    "price_low_cents": 66353,
     "price_high_cents": 73725
   },
   "https://wildmanrocketry.com/products/pr98-3g-b": {
@@ -24780,15 +24780,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/3g-reloads/cesaroni-m1290-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:00+00:00",
-    "last_change_at": "2026-06-03T02:29:00+00:00",
+    "first_seen_at": "2026-12-03T18:02:58+00:00",
+    "last_change_at": "2026-12-03T18:02:58+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 73725,
+    "price_current_cents": 66353,
     "price_prev_cents": null,
-    "price_low_cents": 73725,
-    "price_high_cents": 73725
+    "price_low_cents": 66353,
+    "price_high_cents": 66353
   },
   "https://wildmanrocketry.com/products/pr98-3g-w": {
     "currently_in_stock": false,
@@ -24807,13 +24807,13 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-11-24T18:02:54+00:00",
-    "last_change_at": "2026-11-24T18:02:54+00:00",
+    "last_change_at": "2026-12-03T18:02:59+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 97742,
-    "price_prev_cents": null,
-    "price_low_cents": 97742,
+    "price_current_cents": 87968,
+    "price_prev_cents": 97742,
+    "price_low_cents": 87968,
     "price_high_cents": 97742
   },
   "https://wildmanrocketry.com/products/pr98-4g-sk": {
@@ -24833,14 +24833,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-06-13T17:02:39+00:00",
-    "last_change_at": "2026-06-13T17:02:39+00:00",
+    "last_change_at": "2026-12-03T18:02:57+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 67581,
-    "price_prev_cents": null,
-    "price_low_cents": 67581,
-    "price_high_cents": 67581
+    "price_current_cents": 60823,
+    "price_prev_cents": 67581,
+    "price_low_cents": 60823,
+    "price_high_cents": 60823
   },
   "https://wildmanrocketry.com/products/pr75-6gxl-g": {
     "currently_in_stock": false,
@@ -24859,14 +24859,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-10T17:02:37+00:00",
-    "last_change_at": "2026-10-12T02:02:45+00:00",
+    "last_change_at": "2026-12-03T18:02:55+00:00",
     "last_in_stock_at": "2026-10-02T16:03:20+00:00",
     "last_restock_at": "2026-10-02T16:03:20+00:00",
     "restock_count": 1,
-    "price_current_cents": 84617,
-    "price_prev_cents": null,
-    "price_low_cents": 84617,
-    "price_high_cents": 84617
+    "price_current_cents": 76155,
+    "price_prev_cents": 84617,
+    "price_low_cents": 76155,
+    "price_high_cents": 76155
   },
   "https://wildmanrocketry.com/products/pr75-6g-i": {
     "currently_in_stock": false,
@@ -24885,14 +24885,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-24T00:03:08+00:00",
-    "last_change_at": "2026-10-24T00:03:08+00:00",
+    "last_change_at": "2026-12-03T18:02:59+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 97742,
-    "price_prev_cents": null,
-    "price_low_cents": 97742,
-    "price_high_cents": 97742
+    "price_current_cents": 87968,
+    "price_prev_cents": 97742,
+    "price_low_cents": 87968,
+    "price_high_cents": 87968
   },
   "https://wildmanrocketry.com/products/pr98-4g-b": {
     "currently_in_stock": false,
@@ -24910,15 +24910,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/4g-reloads/cesaroni-m1890-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:03+00:00",
-    "last_change_at": "2026-06-03T02:29:03+00:00",
+    "first_seen_at": "2026-12-03T18:02:59+00:00",
+    "last_change_at": "2026-12-03T18:02:59+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 97742,
+    "price_current_cents": 87968,
     "price_prev_cents": null,
-    "price_low_cents": 97742,
-    "price_high_cents": 97742
+    "price_low_cents": 87968,
+    "price_high_cents": 87968
   },
   "https://wildmanrocketry.com/products/pr98-4g-r": {
     "currently_in_stock": false,
@@ -24937,14 +24937,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-28T02:02:52+00:00",
-    "last_change_at": "2026-08-28T02:02:52+00:00",
+    "last_change_at": "2026-12-03T18:02:59+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 97742,
-    "price_prev_cents": null,
-    "price_low_cents": 97742,
-    "price_high_cents": 97742
+    "price_current_cents": 87968,
+    "price_prev_cents": 97742,
+    "price_low_cents": 87968,
+    "price_high_cents": 87968
   },
   "https://wildmanrocketry.com/products/pr98-4g-c": {
     "currently_in_stock": false,
@@ -24963,14 +24963,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-06T04:04:27+00:00",
-    "last_change_at": "2026-11-03T13:03:06+00:00",
+    "last_change_at": "2026-12-03T18:02:57+00:00",
     "last_in_stock_at": "2026-10-06T15:03:48+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 86795,
-    "price_prev_cents": 108494,
-    "price_low_cents": 86795,
-    "price_high_cents": 86795
+    "price_current_cents": 97645,
+    "price_prev_cents": 86795,
+    "price_low_cents": 97645,
+    "price_high_cents": 97645
   },
   "https://wildmanrocketry.com/products/pr75-6gxl-i": {
     "currently_in_stock": false,
@@ -24989,14 +24989,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-21T03:02:41+00:00",
-    "last_change_at": "2026-08-21T03:02:41+00:00",
+    "last_change_at": "2026-12-03T18:02:59+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 101232,
-    "price_prev_cents": null,
-    "price_low_cents": 101232,
-    "price_high_cents": 101232
+    "price_current_cents": 91109,
+    "price_prev_cents": 101232,
+    "price_low_cents": 91109,
+    "price_high_cents": 91109
   },
   "https://wildmanrocketry.com/products/pr98-4g-wt": {
     "currently_in_stock": false,
@@ -25015,14 +25015,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-26T22:02:43+00:00",
-    "last_change_at": "2026-07-26T22:02:43+00:00",
+    "last_change_at": "2026-12-03T18:03:00+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 97742,
-    "price_prev_cents": null,
-    "price_low_cents": 97742,
-    "price_high_cents": 97742
+    "price_current_cents": 87968,
+    "price_prev_cents": 97742,
+    "price_low_cents": 87968,
+    "price_high_cents": 87968
   },
   "https://wildmanrocketry.com/products/pr98-4g-w": {
     "currently_in_stock": false,
@@ -25040,15 +25040,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6g-reloads/cesaroni-n2600-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:06+00:00",
-    "last_change_at": "2026-06-03T02:29:06+00:00",
+    "first_seen_at": "2026-12-03T18:03:01+00:00",
+    "last_change_at": "2026-12-03T18:03:01+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 137118,
+    "price_current_cents": 123406,
     "price_prev_cents": null,
-    "price_low_cents": 137118,
-    "price_high_cents": 137118
+    "price_low_cents": 123406,
+    "price_high_cents": 123406
   },
   "https://wildmanrocketry.com/products/pr98-6g-sk": {
     "currently_in_stock": false,
@@ -25067,14 +25067,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-31T02:02:56+00:00",
-    "last_change_at": "2026-07-31T02:02:56+00:00",
+    "last_change_at": "2026-12-03T18:03:00+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 120083,
-    "price_prev_cents": null,
-    "price_low_cents": 120083,
-    "price_high_cents": 120083
+    "price_current_cents": 108075,
+    "price_prev_cents": 120083,
+    "price_low_cents": 108075,
+    "price_high_cents": 108075
   },
   "https://wildmanrocketry.com/products/pr98-5g-p": {
     "currently_in_stock": false,
@@ -25092,15 +25092,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6g-reloads/cesaroni-n5600-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:07+00:00",
-    "last_change_at": "2026-06-03T02:29:07+00:00",
+    "first_seen_at": "2026-12-03T18:03:02+00:00",
+    "last_change_at": "2026-12-03T18:03:02+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 156388,
+    "price_current_cents": 140749,
     "price_prev_cents": null,
-    "price_low_cents": 156388,
-    "price_high_cents": 156388
+    "price_low_cents": 140749,
+    "price_high_cents": 140749
   },
   "https://wildmanrocketry.com/products/pr98-6g-wt": {
     "currently_in_stock": false,
@@ -25118,15 +25118,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6g-reloads/cesaroni-n2500-classic-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:06+00:00",
-    "last_change_at": "2026-06-03T02:29:06+00:00",
+    "first_seen_at": "2026-12-03T18:03:01+00:00",
+    "last_change_at": "2026-12-03T18:03:01+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 137118,
+    "price_current_cents": 123406,
     "price_prev_cents": null,
-    "price_low_cents": 137118,
-    "price_high_cents": 137118
+    "price_low_cents": 123406,
+    "price_high_cents": 123406
   },
   "https://wildmanrocketry.com/products/pr98-6g-c": {
     "currently_in_stock": false,
@@ -25144,15 +25144,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6g-reloads/cesaroni-n2850-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:06+00:00",
-    "last_change_at": "2026-06-03T02:29:06+00:00",
+    "first_seen_at": "2026-12-03T18:03:01+00:00",
+    "last_change_at": "2026-12-03T18:03:01+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 137118,
+    "price_current_cents": 123406,
     "price_prev_cents": null,
-    "price_low_cents": 137118,
-    "price_high_cents": 137118
+    "price_low_cents": 123406,
+    "price_high_cents": 123406
   },
   "https://wildmanrocketry.com/products/pr98-6g-b": {
     "currently_in_stock": false,
@@ -25170,15 +25170,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6g-reloads/cesaroni-n1100-classic-moonburner-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:05+00:00",
-    "last_change_at": "2026-06-03T02:29:05+00:00",
+    "first_seen_at": "2026-12-03T18:03:00+00:00",
+    "last_change_at": "2026-12-03T18:03:00+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 150942,
+    "price_current_cents": 135848,
     "price_prev_cents": null,
-    "price_low_cents": 150942,
-    "price_high_cents": 150942
+    "price_low_cents": 135848,
+    "price_high_cents": 135848
   },
   "https://wildmanrocketry.com/products/pr98-6g-c-lb": {
     "currently_in_stock": false,
@@ -25196,15 +25196,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6g-reloads/cesaroni-n3180-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:07+00:00",
-    "last_change_at": "2026-06-03T02:29:07+00:00",
+    "first_seen_at": "2026-12-03T18:03:01+00:00",
+    "last_change_at": "2026-12-03T18:03:01+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 137118,
+    "price_current_cents": 123406,
     "price_prev_cents": null,
-    "price_low_cents": 137118,
-    "price_high_cents": 137118
+    "price_low_cents": 123406,
+    "price_high_cents": 123406
   },
   "https://wildmanrocketry.com/products/pr98-6g-r": {
     "currently_in_stock": false,
@@ -25222,28 +25222,28 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6gxl-reloads/cesaroni-n3400-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:08+00:00",
-    "last_change_at": "2026-06-03T02:29:08+00:00",
+    "first_seen_at": "2026-12-03T18:03:03+00:00",
+    "last_change_at": "2026-12-03T18:03:03+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 162951,
+    "price_current_cents": 146656,
     "price_prev_cents": null,
-    "price_low_cents": 162951,
-    "price_high_cents": 162951
+    "price_low_cents": 146656,
+    "price_high_cents": 146656
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6g-reloads/cesaroni-n1975-green3-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-07-09T13:06:33+00:00",
-    "last_change_at": "2026-07-09T13:06:33+00:00",
+    "last_change_at": "2026-12-03T18:03:00+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 159459,
-    "price_prev_cents": null,
-    "price_low_cents": 159459,
-    "price_high_cents": 159459
+    "price_current_cents": 143513,
+    "price_prev_cents": 159459,
+    "price_low_cents": 143513,
+    "price_high_cents": 143513
   },
   "https://wildmanrocketry.com/products/pr98-6g-g": {
     "currently_in_stock": false,
@@ -25261,15 +25261,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6g-reloads/cesaroni-n2501-white-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:05+00:00",
-    "last_change_at": "2026-06-03T02:29:05+00:00",
+    "first_seen_at": "2026-12-03T18:03:01+00:00",
+    "last_change_at": "2026-12-03T18:03:01+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 137118,
+    "price_current_cents": 123406,
     "price_prev_cents": null,
-    "price_low_cents": 137118,
-    "price_high_cents": 137118
+    "price_low_cents": 123406,
+    "price_high_cents": 123406
   },
   "https://wildmanrocketry.com/products/pr98-6g-w": {
     "currently_in_stock": false,
@@ -25287,15 +25287,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6gxl-reloads/cesaroni-n1560-white-rocket-motor.html": {
     "currently_in_stock": true,
     "status_current": "in_stock_with_count",
-    "first_seen_at": "2026-06-03T02:29:07+00:00",
-    "last_change_at": "2026-06-03T02:29:07+00:00",
-    "last_in_stock_at": "2026-06-03T02:29:07+00:00",
+    "first_seen_at": "2026-12-03T18:03:02+00:00",
+    "last_change_at": "2026-12-03T18:03:02+00:00",
+    "last_in_stock_at": "2026-12-03T18:03:02+00:00",
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 192274,
+    "price_current_cents": 173047,
     "price_prev_cents": null,
-    "price_low_cents": 192274,
-    "price_high_cents": 192274
+    "price_low_cents": 173047,
+    "price_high_cents": 173047
   },
   "https://wildmanrocketry.com/products/pr98-6gxl-w-lb": {
     "currently_in_stock": false,
@@ -25314,14 +25314,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-07T18:03:29+00:00",
-    "last_change_at": "2026-10-07T18:03:29+00:00",
+    "last_change_at": "2026-12-03T18:03:02+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 162951,
-    "price_prev_cents": null,
-    "price_low_cents": 162951,
-    "price_high_cents": 162951
+    "price_current_cents": 146656,
+    "price_prev_cents": 162951,
+    "price_low_cents": 146656,
+    "price_high_cents": 146656
   },
   "https://wildmanrocketry.com/products/pr98-6gxl-c": {
     "currently_in_stock": false,
@@ -25340,14 +25340,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-19T08:03:21+00:00",
-    "last_change_at": "2026-10-19T08:03:21+00:00",
+    "last_change_at": "2026-12-03T18:03:03+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 162951,
-    "price_prev_cents": null,
-    "price_low_cents": 162951,
-    "price_high_cents": 162951
+    "price_current_cents": 146656,
+    "price_prev_cents": 162951,
+    "price_low_cents": 146656,
+    "price_high_cents": 146656
   },
   "https://wildmanrocketry.com/products/pr98-6gxl-b": {
     "currently_in_stock": false,
@@ -25366,14 +25366,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-09T16:03:36+00:00",
-    "last_change_at": "2026-10-09T16:03:36+00:00",
+    "last_change_at": "2026-12-03T18:03:03+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 162951,
-    "price_prev_cents": null,
-    "price_low_cents": 162951,
-    "price_high_cents": 162951
+    "price_current_cents": 146656,
+    "price_prev_cents": 162951,
+    "price_low_cents": 146656,
+    "price_high_cents": 146656
   },
   "https://wildmanrocketry.com/products/pr98-6gxl-r": {
     "currently_in_stock": false,
@@ -25391,15 +25391,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6gxl-reloads/cesaroni-n2540-green3-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:09+00:00",
-    "last_change_at": "2026-06-03T02:29:09+00:00",
+    "first_seen_at": "2026-12-03T18:03:02+00:00",
+    "last_change_at": "2026-12-03T18:03:02+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 188643,
+    "price_current_cents": 169779,
     "price_prev_cents": null,
-    "price_low_cents": 188643,
-    "price_high_cents": 188643
+    "price_low_cents": 169779,
+    "price_high_cents": 169779
   },
   "https://wildmanrocketry.com/products/pr98-6gxl-g": {
     "currently_in_stock": false,
@@ -25418,14 +25418,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-10-14T17:03:18+00:00",
-    "last_change_at": "2026-10-14T17:03:18+00:00",
+    "last_change_at": "2026-12-03T18:03:03+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 162951,
-    "price_prev_cents": null,
-    "price_low_cents": 162951,
-    "price_high_cents": 162951
+    "price_current_cents": 146656,
+    "price_prev_cents": 162951,
+    "price_low_cents": 146656,
+    "price_high_cents": 146656
   },
   "https://wildmanrocketry.com/products/pr98-6gxl-w": {
     "currently_in_stock": false,
@@ -25443,15 +25443,15 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6gxl-reloads/cesaroni-n5800-c-star-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:29:09+00:00",
-    "last_change_at": "2026-06-03T02:29:09+00:00",
+    "first_seen_at": "2026-12-03T18:03:03+00:00",
+    "last_change_at": "2026-12-03T18:03:03+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 197160,
+    "price_current_cents": 177444,
     "price_prev_cents": null,
-    "price_low_cents": 197160,
-    "price_high_cents": 197160
+    "price_low_cents": 177444,
+    "price_high_cents": 177444
   },
   "https://wildmanrocketry.com/products/pr98-6gxl-cs": {
     "currently_in_stock": false,
@@ -25470,14 +25470,14 @@
     "currently_in_stock": false,
     "status_current": "out_of_stock",
     "first_seen_at": "2026-08-24T04:02:55+00:00",
-    "last_change_at": "2026-08-24T04:02:55+00:00",
+    "last_change_at": "2026-12-03T18:03:03+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 245893,
-    "price_prev_cents": null,
-    "price_low_cents": 245893,
-    "price_high_cents": 245893
+    "price_current_cents": 221304,
+    "price_prev_cents": 245893,
+    "price_low_cents": 221304,
+    "price_high_cents": 221304
   },
   "https://wildmanrocketry.com/products/pr98-6gxl-i": {
     "currently_in_stock": false,
@@ -25495,67 +25495,67 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-150/4g-40kns-reloads/cesaroni-o3700-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:56+00:00",
-    "last_change_at": "2026-06-03T02:27:56+00:00",
+    "first_seen_at": "2026-12-03T18:02:12+00:00",
+    "last_change_at": "2026-12-03T18:02:12+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 944199,
+    "price_current_cents": 849779,
     "price_prev_cents": null,
-    "price_low_cents": 944199,
-    "price_high_cents": 944199
+    "price_low_cents": 849779,
+    "price_high_cents": 849779
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-150/3g-30kns-reloads/cesaroni-o5800-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:55+00:00",
-    "last_change_at": "2026-06-03T02:27:55+00:00",
+    "first_seen_at": "2026-12-03T18:02:12+00:00",
+    "last_change_at": "2026-12-03T18:02:12+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 736704,
+    "price_current_cents": 663034,
     "price_prev_cents": null,
-    "price_low_cents": 736704,
-    "price_high_cents": 736704
+    "price_low_cents": 663034,
+    "price_high_cents": 663034
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-150/4g-40kns-reloads/cesaroni-o4900-blue-streak-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:56+00:00",
-    "last_change_at": "2026-06-03T02:27:56+00:00",
+    "first_seen_at": "2026-12-03T18:02:12+00:00",
+    "last_change_at": "2026-12-03T18:02:12+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 944199,
+    "price_current_cents": 849779,
     "price_prev_cents": null,
-    "price_low_cents": 944199,
-    "price_high_cents": 944199
+    "price_low_cents": 849779,
+    "price_high_cents": 849779
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-150/4g-40kns-reloads/cesaroni-o8000-white-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:27:57+00:00",
-    "last_change_at": "2026-06-03T02:27:57+00:00",
+    "first_seen_at": "2026-12-03T18:02:12+00:00",
+    "last_change_at": "2026-12-03T18:02:12+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 944199,
+    "price_current_cents": 849779,
     "price_prev_cents": null,
-    "price_low_cents": 944199,
-    "price_high_cents": 944199
+    "price_low_cents": 849779,
+    "price_high_cents": 849779
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-i297-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-03T02:28:24+00:00",
-    "last_change_at": "2026-06-03T02:28:24+00:00",
+    "first_seen_at": "2026-12-03T18:02:32+00:00",
+    "last_change_at": "2026-12-03T18:02:32+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
-    "price_current_cents": 11169,
+    "price_current_cents": 10052,
     "price_prev_cents": null,
-    "price_low_cents": 11169,
-    "price_high_cents": 11169
+    "price_low_cents": 10052,
+    "price_high_cents": 10052
   },
   "https://wildmanrocketry.com/products/pr38-5g-sk": {
     "currently_in_stock": false,

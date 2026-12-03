@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-03T17:07:48+00:00",
+  "updated_at": "2026-12-03T18:07:40+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -24681,9 +24681,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:57+00:00",
+          "t": "2026-12-03T18:02:12+00:00",
           "status": "out_of_stock",
-          "price_cents": 2512
+          "price_cents": 2261
         }
       ]
     },
@@ -24709,6 +24709,11 @@
           "t": "2026-10-04T02:02:52+00:00",
           "status": "out_of_stock",
           "price_cents": 2512
+        },
+        {
+          "t": "2026-12-03T18:02:13+00:00",
+          "status": "out_of_stock",
+          "price_cents": 2261
         }
       ]
     },
@@ -24731,9 +24736,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:03+00:00",
+          "t": "2026-12-03T18:02:16+00:00",
           "status": "out_of_stock",
-          "price_cents": 3350
+          "price_cents": 3015
         }
       ]
     },
@@ -24751,9 +24756,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:57+00:00",
+          "t": "2026-12-03T18:02:13+00:00",
           "status": "out_of_stock",
-          "price_cents": 2791
+          "price_cents": 2512
         }
       ]
     },
@@ -24779,6 +24784,11 @@
           "t": "2026-10-04T02:02:57+00:00",
           "status": "out_of_stock",
           "price_cents": 3350
+        },
+        {
+          "t": "2026-12-03T18:02:16+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3015
         }
       ]
     },
@@ -24799,6 +24809,11 @@
           "t": "2026-10-17T01:02:14+00:00",
           "status": "out_of_stock",
           "price_cents": 2637
+        },
+        {
+          "t": "2026-12-03T18:02:16+00:00",
+          "status": "out_of_stock",
+          "price_cents": 2373
         }
       ]
     },
@@ -24819,6 +24834,11 @@
           "t": "2026-09-05T01:02:09+00:00",
           "status": "out_of_stock",
           "price_cents": 2791
+        },
+        {
+          "t": "2026-12-03T18:02:13+00:00",
+          "status": "out_of_stock",
+          "price_cents": 2512
         }
       ]
     },
@@ -24839,6 +24859,11 @@
           "t": "2026-07-25T22:02:01+00:00",
           "status": "out_of_stock",
           "price_cents": 3489
+        },
+        {
+          "t": "2026-12-03T18:02:16+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3140
         }
       ]
     },
@@ -24856,9 +24881,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:02+00:00",
+          "t": "2026-12-03T18:02:16+00:00",
           "status": "out_of_stock",
-          "price_cents": 3350
+          "price_cents": 3015
         }
       ]
     },
@@ -24879,6 +24904,11 @@
           "t": "2026-09-10T02:02:16+00:00",
           "status": "out_of_stock",
           "price_cents": 3350
+        },
+        {
+          "t": "2026-12-03T18:02:17+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3015
         }
       ]
     },
@@ -24901,9 +24931,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:58+00:00",
+          "t": "2026-12-03T18:02:13+00:00",
           "status": "out_of_stock",
-          "price_cents": 3070
+          "price_cents": 2763
         }
       ]
     },
@@ -24921,9 +24951,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:59+00:00",
+          "t": "2026-12-03T18:02:14+00:00",
           "status": "out_of_stock",
-          "price_cents": 3070
+          "price_cents": 2763
         }
       ]
     },
@@ -24941,9 +24971,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:58+00:00",
+          "t": "2026-12-03T18:02:13+00:00",
           "status": "out_of_stock",
-          "price_cents": 3070
+          "price_cents": 2763
         }
       ]
     },
@@ -24961,9 +24991,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:59+00:00",
+          "t": "2026-12-03T18:02:14+00:00",
           "status": "out_of_stock",
-          "price_cents": 3070
+          "price_cents": 2763
         }
       ]
     },
@@ -24981,9 +25011,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:59+00:00",
+          "t": "2026-12-03T18:02:14+00:00",
           "status": "out_of_stock",
-          "price_cents": 3070
+          "price_cents": 2763
         }
       ]
     },
@@ -25001,9 +25031,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:05+00:00",
+          "t": "2026-12-03T18:02:18+00:00",
           "status": "out_of_stock",
-          "price_cents": 3769
+          "price_cents": 3392
         }
       ]
     },
@@ -25029,6 +25059,11 @@
           "t": "2026-09-05T01:02:13+00:00",
           "status": "out_of_stock",
           "price_cents": 3769
+        },
+        {
+          "t": "2026-12-03T18:02:17+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3392
         }
       ]
     },
@@ -25049,6 +25084,11 @@
           "t": "2026-07-17T04:02:12+00:00",
           "status": "out_of_stock",
           "price_cents": 3769
+        },
+        {
+          "t": "2026-12-03T18:02:17+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3392
         }
       ]
     },
@@ -25066,9 +25106,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:59+00:00",
+          "t": "2026-12-03T18:02:14+00:00",
           "status": "out_of_stock",
-          "price_cents": 4188
+          "price_cents": 3769
         }
       ]
     },
@@ -25086,9 +25126,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:03+00:00",
+          "t": "2026-12-03T18:02:17+00:00",
           "status": "out_of_stock",
-          "price_cents": 3769
+          "price_cents": 3392
         }
       ]
     },
@@ -25109,6 +25149,11 @@
           "t": "2026-06-09T16:02:28+00:00",
           "status": "out_of_stock",
           "price_cents": 4885
+        },
+        {
+          "t": "2026-12-03T18:02:27+00:00",
+          "status": "out_of_stock",
+          "price_cents": 4397
         }
       ]
     },
@@ -25129,6 +25174,11 @@
           "t": "2026-09-07T16:02:12+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
+        },
+        {
+          "t": "2026-12-03T18:02:19+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3642
         }
       ]
     },
@@ -25146,9 +25196,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:15+00:00",
+          "t": "2026-12-03T18:02:26+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 4327
+          "price_cents": 3894
         }
       ]
     },
@@ -25169,6 +25219,11 @@
           "t": "2026-09-05T01:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 4466
+        },
+        {
+          "t": "2026-12-03T18:02:27+00:00",
+          "status": "out_of_stock",
+          "price_cents": 4019
         }
       ]
     },
@@ -25186,9 +25241,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:01+00:00",
+          "t": "2026-12-03T18:02:16+00:00",
           "status": "out_of_stock",
-          "price_cents": 4188
+          "price_cents": 3769
         }
       ]
     },
@@ -25209,6 +25264,11 @@
           "t": "2026-06-14T04:02:19+00:00",
           "status": "out_of_stock",
           "price_cents": 4607
+        },
+        {
+          "t": "2026-12-03T18:02:26+00:00",
+          "status": "out_of_stock",
+          "price_cents": 4146
         }
       ]
     },
@@ -25226,9 +25286,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:00+00:00",
+          "t": "2026-12-03T18:02:15+00:00",
           "status": "out_of_stock",
-          "price_cents": 4188
+          "price_cents": 3769
         }
       ]
     },
@@ -25246,9 +25306,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:16+00:00",
+          "t": "2026-12-03T18:02:26+00:00",
           "status": "out_of_stock",
-          "price_cents": 4607
+          "price_cents": 4146
         }
       ]
     },
@@ -25269,6 +25329,11 @@
           "t": "2026-08-13T06:02:20+00:00",
           "status": "out_of_stock",
           "price_cents": 4466
+        },
+        {
+          "t": "2026-12-03T18:02:18+00:00",
+          "status": "out_of_stock",
+          "price_cents": 4019
         }
       ]
     },
@@ -25286,9 +25351,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:01+00:00",
+          "t": "2026-12-03T18:02:14+00:00",
           "status": "out_of_stock",
-          "price_cents": 4188
+          "price_cents": 3769
         }
       ]
     },
@@ -25296,9 +25361,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:00+00:00",
+          "t": "2026-12-03T18:02:15+00:00",
           "status": "out_of_stock",
-          "price_cents": 4188
+          "price_cents": 3769
         }
       ]
     },
@@ -25316,9 +25381,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:15+00:00",
+          "t": "2026-12-03T18:02:26+00:00",
           "status": "out_of_stock",
-          "price_cents": 4607
+          "price_cents": 4146
         }
       ]
     },
@@ -25336,9 +25401,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:17+00:00",
+          "t": "2026-12-03T18:02:27+00:00",
           "status": "out_of_stock",
-          "price_cents": 4607
+          "price_cents": 4146
         }
       ]
     },
@@ -25356,9 +25421,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:00+00:00",
+          "t": "2026-12-03T18:02:14+00:00",
           "status": "out_of_stock",
-          "price_cents": 4188
+          "price_cents": 3769
         }
       ]
     },
@@ -25366,9 +25431,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:00+00:00",
+          "t": "2026-12-03T18:02:15+00:00",
           "status": "out_of_stock",
-          "price_cents": 4188
+          "price_cents": 3769
         }
       ]
     },
@@ -25386,9 +25451,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:06+00:00",
+          "t": "2026-12-03T18:02:19+00:00",
           "status": "out_of_stock",
-          "price_cents": 4047
+          "price_cents": 3642
         }
       ]
     },
@@ -25406,9 +25471,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:01+00:00",
+          "t": "2026-12-03T18:02:15+00:00",
           "status": "out_of_stock",
-          "price_cents": 4188
+          "price_cents": 3769
         }
       ]
     },
@@ -25416,9 +25481,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:15+00:00",
+          "t": "2026-12-03T18:02:26+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 4746
+          "price_cents": 4271
         }
       ]
     },
@@ -25439,6 +25504,11 @@
           "t": "2026-10-17T01:02:16+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
+        },
+        {
+          "t": "2026-12-03T18:02:18+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3642
         }
       ]
     },
@@ -25459,6 +25529,11 @@
           "t": "2026-10-23T17:02:34+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
+        },
+        {
+          "t": "2026-12-03T18:02:19+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3642
         }
       ]
     },
@@ -25479,6 +25554,11 @@
           "t": "2026-09-05T01:02:15+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
+        },
+        {
+          "t": "2026-12-03T18:02:19+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3642
         }
       ]
     },
@@ -25496,9 +25576,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:04+00:00",
+          "t": "2026-12-03T18:02:18+00:00",
           "status": "out_of_stock",
-          "price_cents": 3769
+          "price_cents": 3392
         }
       ]
     },
@@ -25516,9 +25596,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:05+00:00",
+          "t": "2026-12-03T18:02:18+00:00",
           "status": "out_of_stock",
-          "price_cents": 3908
+          "price_cents": 3517
         }
       ]
     },
@@ -25539,6 +25619,11 @@
           "t": "2026-10-12T16:02:20+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
+        },
+        {
+          "t": "2026-12-03T18:02:19+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3642
         }
       ]
     },
@@ -25559,6 +25644,11 @@
           "t": "2026-10-17T13:02:11+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
+        },
+        {
+          "t": "2026-12-03T18:02:20+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3642
         }
       ]
     },
@@ -25569,6 +25659,11 @@
           "t": "2026-10-01T20:02:25+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
+        },
+        {
+          "t": "2026-12-03T18:02:20+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3642
         }
       ]
     },
@@ -25586,9 +25681,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:09+00:00",
+          "t": "2026-12-03T18:02:21+00:00",
           "status": "out_of_stock",
-          "price_cents": 4885
+          "price_cents": 4397
         }
       ]
     },
@@ -25609,6 +25704,11 @@
           "t": "2026-07-24T16:02:29+00:00",
           "status": "out_of_stock",
           "price_cents": 4047
+        },
+        {
+          "t": "2026-12-03T18:02:20+00:00",
+          "status": "out_of_stock",
+          "price_cents": 3642
         }
       ]
     },
@@ -25629,6 +25729,11 @@
           "t": "2026-07-24T16:02:29+00:00",
           "status": "out_of_stock",
           "price_cents": 4607
+        },
+        {
+          "t": "2026-12-03T18:02:20+00:00",
+          "status": "out_of_stock",
+          "price_cents": 4146
         }
       ]
     },
@@ -25636,9 +25741,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:08+00:00",
+          "t": "2026-12-03T18:02:21+00:00",
           "status": "out_of_stock",
-          "price_cents": 5165
+          "price_cents": 4649
         }
       ]
     },
@@ -25656,9 +25761,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:09+00:00",
+          "t": "2026-12-03T18:02:22+00:00",
           "status": "out_of_stock",
-          "price_cents": 4885
+          "price_cents": 4397
         }
       ]
     },
@@ -25676,9 +25781,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:11+00:00",
+          "t": "2026-12-03T18:02:23+00:00",
           "status": "out_of_stock",
-          "price_cents": 5584
+          "price_cents": 5026
         }
       ]
     },
@@ -25696,9 +25801,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:09+00:00",
+          "t": "2026-12-03T18:02:21+00:00",
           "status": "out_of_stock",
-          "price_cents": 4885
+          "price_cents": 4397
         }
       ]
     },
@@ -25716,9 +25821,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:08+00:00",
+          "t": "2026-12-03T18:02:20+00:00",
           "status": "out_of_stock",
-          "price_cents": 4885
+          "price_cents": 4397
         }
       ]
     },
@@ -25741,9 +25846,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:08+00:00",
+          "t": "2026-12-03T18:02:21+00:00",
           "status": "out_of_stock",
-          "price_cents": 4885
+          "price_cents": 4397
         }
       ]
     },
@@ -25761,9 +25866,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:09+00:00",
+          "t": "2026-12-03T18:02:21+00:00",
           "status": "out_of_stock",
-          "price_cents": 4885
+          "price_cents": 4397
         }
       ]
     },
@@ -25781,9 +25886,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:10+00:00",
+          "t": "2026-12-03T18:02:22+00:00",
           "status": "out_of_stock",
-          "price_cents": 6003
+          "price_cents": 5403
         }
       ]
     },
@@ -25801,9 +25906,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:10+00:00",
+          "t": "2026-12-03T18:02:22+00:00",
           "status": "out_of_stock",
-          "price_cents": 6282
+          "price_cents": 5654
         }
       ]
     },
@@ -25824,6 +25929,11 @@
           "t": "2026-10-26T18:02:30+00:00",
           "status": "out_of_stock",
           "price_cents": 6422
+        },
+        {
+          "t": "2026-12-03T18:02:28+00:00",
+          "status": "out_of_stock",
+          "price_cents": 5780
         }
       ]
     },
@@ -25846,9 +25956,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:11+00:00",
+          "t": "2026-12-03T18:02:23+00:00",
           "status": "out_of_stock",
-          "price_cents": 5584
+          "price_cents": 5026
         }
       ]
     },
@@ -25866,9 +25976,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:19+00:00",
+          "t": "2026-12-03T18:02:28+00:00",
           "status": "out_of_stock",
-          "price_cents": 6142
+          "price_cents": 5528
         }
       ]
     },
@@ -25886,9 +25996,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:13+00:00",
+          "t": "2026-12-03T18:02:24+00:00",
           "status": "out_of_stock",
-          "price_cents": 6561
+          "price_cents": 5905
         }
       ]
     },
@@ -25906,9 +26016,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:13+00:00",
+          "t": "2026-12-03T18:02:24+00:00",
           "status": "out_of_stock",
-          "price_cents": 6840
+          "price_cents": 6156
         }
       ]
     },
@@ -25926,9 +26036,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:10+00:00",
+          "t": "2026-12-03T18:02:22+00:00",
           "status": "out_of_stock",
-          "price_cents": 5584
+          "price_cents": 5026
         }
       ]
     },
@@ -25949,6 +26059,11 @@
           "t": "2026-08-31T20:02:44+00:00",
           "status": "out_of_stock",
           "price_cents": 6142
+        },
+        {
+          "t": "2026-12-03T18:02:28+00:00",
+          "status": "out_of_stock",
+          "price_cents": 5528
         }
       ]
     },
@@ -25966,9 +26081,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:10+00:00",
+          "t": "2026-12-03T18:02:23+00:00",
           "status": "out_of_stock",
-          "price_cents": 5584
+          "price_cents": 5026
         }
       ]
     },
@@ -26004,6 +26119,11 @@
           "t": "2026-10-06T14:02:36+00:00",
           "status": "out_of_stock",
           "price_cents": 6003
+        },
+        {
+          "t": "2026-12-03T18:02:28+00:00",
+          "status": "out_of_stock",
+          "price_cents": 5403
         }
       ]
     },
@@ -26021,9 +26141,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:11+00:00",
+          "t": "2026-12-03T18:02:22+00:00",
           "status": "out_of_stock",
-          "price_cents": 5584
+          "price_cents": 5026
         }
       ]
     },
@@ -26059,6 +26179,11 @@
           "t": "2026-10-26T18:02:29+00:00",
           "status": "out_of_stock",
           "price_cents": 6142
+        },
+        {
+          "t": "2026-12-03T18:02:27+00:00",
+          "status": "out_of_stock",
+          "price_cents": 5528
         }
       ]
     },
@@ -26076,9 +26201,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:19+00:00",
+          "t": "2026-12-03T18:02:29+00:00",
           "status": "out_of_stock",
-          "price_cents": 4885
+          "price_cents": 4397
         }
       ]
     },
@@ -26096,9 +26221,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:18+00:00",
+          "t": "2026-12-03T18:02:28+00:00",
           "status": "out_of_stock",
-          "price_cents": 6142
+          "price_cents": 5528
         }
       ]
     },
@@ -26116,9 +26241,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:13+00:00",
+          "t": "2026-12-03T18:02:24+00:00",
           "status": "out_of_stock",
-          "price_cents": 6561
+          "price_cents": 5905
         }
       ]
     },
@@ -26139,6 +26264,11 @@
           "t": "2026-09-05T21:02:21+00:00",
           "status": "out_of_stock",
           "price_cents": 6422
+        },
+        {
+          "t": "2026-12-03T18:02:27+00:00",
+          "status": "out_of_stock",
+          "price_cents": 5780
         }
       ]
     },
@@ -26156,9 +26286,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:14+00:00",
+          "t": "2026-12-03T18:02:25+00:00",
           "status": "out_of_stock",
-          "price_cents": 7120
+          "price_cents": 6408
         }
       ]
     },
@@ -26181,9 +26311,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:12+00:00",
+          "t": "2026-12-03T18:02:23+00:00",
           "status": "out_of_stock",
-          "price_cents": 6561
+          "price_cents": 5905
         }
       ]
     },
@@ -26201,9 +26331,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:14+00:00",
+          "t": "2026-12-03T18:02:25+00:00",
           "status": "out_of_stock",
-          "price_cents": 7399
+          "price_cents": 6659
         }
       ]
     },
@@ -26221,9 +26351,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:12+00:00",
+          "t": "2026-12-03T18:02:24+00:00",
           "status": "out_of_stock",
-          "price_cents": 6561
+          "price_cents": 5905
         }
       ]
     },
@@ -26241,9 +26371,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:11+00:00",
+          "t": "2026-12-03T18:02:23+00:00",
           "status": "out_of_stock",
-          "price_cents": 6561
+          "price_cents": 5905
         }
       ]
     },
@@ -26261,9 +26391,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:12+00:00",
+          "t": "2026-12-03T18:02:24+00:00",
           "status": "out_of_stock",
-          "price_cents": 6561
+          "price_cents": 5905
         }
       ]
     },
@@ -26284,6 +26414,11 @@
           "t": "2026-09-08T01:02:25+00:00",
           "status": "out_of_stock",
           "price_cents": 8097
+        },
+        {
+          "t": "2026-12-03T18:02:29+00:00",
+          "status": "out_of_stock",
+          "price_cents": 7287
         }
       ]
     },
@@ -26301,9 +26436,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:13+00:00",
+          "t": "2026-12-03T18:02:25+00:00",
           "status": "out_of_stock",
-          "price_cents": 7818
+          "price_cents": 7036
         }
       ]
     },
@@ -26324,6 +26459,11 @@
           "t": "2026-08-13T06:02:34+00:00",
           "status": "out_of_stock",
           "price_cents": 7678
+        },
+        {
+          "t": "2026-12-03T18:02:30+00:00",
+          "status": "out_of_stock",
+          "price_cents": 6910
         }
       ]
     },
@@ -26341,9 +26481,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:14+00:00",
+          "t": "2026-12-03T18:02:25+00:00",
           "status": "out_of_stock",
-          "price_cents": 7120
+          "price_cents": 6408
         }
       ]
     },
@@ -26364,6 +26504,11 @@
           "t": "2026-11-14T22:03:43+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
+        },
+        {
+          "t": "2026-12-03T18:02:29+00:00",
+          "status": "out_of_stock",
+          "price_cents": 6785
         }
       ]
     },
@@ -26381,9 +26526,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:15+00:00",
+          "t": "2026-12-03T18:02:25+00:00",
           "status": "out_of_stock",
-          "price_cents": 7120
+          "price_cents": 6408
         }
       ]
     },
@@ -26404,6 +26549,11 @@
           "t": "2026-11-11T17:03:53+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
+        },
+        {
+          "t": "2026-12-03T18:02:30+00:00",
+          "status": "out_of_stock",
+          "price_cents": 6785
         }
       ]
     },
@@ -26421,9 +26571,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:31+00:00",
+          "t": "2026-12-03T18:02:37+00:00",
           "status": "out_of_stock",
-          "price_cents": 8935
+          "price_cents": 8042
         }
       ]
     },
@@ -26444,6 +26594,11 @@
           "t": "2026-08-13T06:02:33+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
+        },
+        {
+          "t": "2026-12-03T18:02:29+00:00",
+          "status": "out_of_stock",
+          "price_cents": 6785
         }
       ]
     },
@@ -26461,9 +26616,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:22+00:00",
+          "t": "2026-12-03T18:02:30+00:00",
           "status": "out_of_stock",
-          "price_cents": 7958
+          "price_cents": 7162
         }
       ]
     },
@@ -26484,6 +26639,11 @@
           "t": "2026-10-26T18:02:31+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
+        },
+        {
+          "t": "2026-12-03T18:02:29+00:00",
+          "status": "out_of_stock",
+          "price_cents": 6785
         }
       ]
     },
@@ -26504,6 +26664,11 @@
           "t": "2026-08-18T01:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 7539
+        },
+        {
+          "t": "2026-12-03T18:02:30+00:00",
+          "status": "out_of_stock",
+          "price_cents": 6785
         }
       ]
     },
@@ -26524,6 +26689,11 @@
           "t": "2026-09-08T01:02:26+00:00",
           "status": "out_of_stock",
           "price_cents": 9634
+        },
+        {
+          "t": "2026-12-03T18:02:30+00:00",
+          "status": "out_of_stock",
+          "price_cents": 8671
         }
       ]
     },
@@ -26541,9 +26711,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:31+00:00",
+          "t": "2026-12-03T18:02:38+00:00",
           "status": "out_of_stock",
-          "price_cents": 8935
+          "price_cents": 8042
         }
       ]
     },
@@ -26564,6 +26734,11 @@
           "t": "2026-11-16T20:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 9215
+        },
+        {
+          "t": "2026-12-03T18:02:31+00:00",
+          "status": "out_of_stock",
+          "price_cents": 8294
         }
       ]
     },
@@ -26581,9 +26756,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:32+00:00",
+          "t": "2026-12-03T18:02:38+00:00",
           "status": "out_of_stock",
-          "price_cents": 9493
+          "price_cents": 8544
         }
       ]
     },
@@ -26601,9 +26776,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:32+00:00",
+          "t": "2026-12-03T18:02:37+00:00",
           "status": "out_of_stock",
-          "price_cents": 9773
+          "price_cents": 8796
         }
       ]
     },
@@ -26629,6 +26804,11 @@
           "t": "2026-10-15T21:02:36+00:00",
           "status": "out_of_stock",
           "price_cents": 9074
+        },
+        {
+          "t": "2026-12-03T18:02:31+00:00",
+          "status": "out_of_stock",
+          "price_cents": 8167
         }
       ]
     },
@@ -26649,6 +26829,11 @@
           "t": "2026-08-23T00:02:14+00:00",
           "status": "out_of_stock",
           "price_cents": 9074
+        },
+        {
+          "t": "2026-12-03T18:02:31+00:00",
+          "status": "out_of_stock",
+          "price_cents": 8167
         }
       ]
     },
@@ -26689,6 +26874,11 @@
           "t": "2026-07-30T01:02:19+00:00",
           "status": "out_of_stock",
           "price_cents": 9074
+        },
+        {
+          "t": "2026-12-03T18:02:31+00:00",
+          "status": "out_of_stock",
+          "price_cents": 8167
         }
       ]
     },
@@ -26706,9 +26896,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:23+00:00",
+          "t": "2026-12-03T18:02:32+00:00",
           "status": "out_of_stock",
-          "price_cents": 9493
+          "price_cents": 8544
         }
       ]
     },
@@ -26729,6 +26919,11 @@
           "t": "2026-11-11T18:02:27+00:00",
           "status": "out_of_stock",
           "price_cents": 9074
+        },
+        {
+          "t": "2026-12-03T18:02:31+00:00",
+          "status": "out_of_stock",
+          "price_cents": 8167
         }
       ]
     },
@@ -26746,9 +26941,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:23+00:00",
+          "t": "2026-12-03T18:02:32+00:00",
           "status": "out_of_stock",
-          "price_cents": 10611
+          "price_cents": 9550
         }
       ]
     },
@@ -26769,6 +26964,11 @@
           "t": "2026-08-21T23:02:14+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
+        },
+        {
+          "t": "2026-12-03T18:02:32+00:00",
+          "status": "out_of_stock",
+          "price_cents": 9550
         }
       ]
     },
@@ -26786,9 +26986,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:32+00:00",
+          "t": "2026-12-03T18:02:38+00:00",
           "status": "out_of_stock",
-          "price_cents": 12985
+          "price_cents": 11687
         }
       ]
     },
@@ -26809,6 +27009,11 @@
           "t": "2026-07-18T18:02:20+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
+        },
+        {
+          "t": "2026-12-03T18:02:33+00:00",
+          "status": "out_of_stock",
+          "price_cents": 9550
         }
       ]
     },
@@ -26826,9 +27031,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:24+00:00",
+          "t": "2026-12-03T18:02:32+00:00",
           "status": "out_of_stock",
-          "price_cents": 10331
+          "price_cents": 9298
         }
       ]
     },
@@ -26846,9 +27051,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:31+00:00",
+          "t": "2026-12-03T18:02:36+00:00",
           "status": "out_of_stock",
-          "price_cents": 13263
+          "price_cents": 11937
         }
       ]
     },
@@ -26869,6 +27074,11 @@
           "t": "2026-08-19T17:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 13263
+        },
+        {
+          "t": "2026-12-03T18:02:36+00:00",
+          "status": "out_of_stock",
+          "price_cents": 11937
         }
       ]
     },
@@ -26886,9 +27096,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:35+00:00",
+          "t": "2026-12-03T18:02:40+00:00",
           "status": "out_of_stock",
-          "price_cents": 16614
+          "price_cents": 14953
         }
       ]
     },
@@ -26909,6 +27119,11 @@
           "t": "2026-08-18T01:02:33+00:00",
           "status": "out_of_stock",
           "price_cents": 16336
+        },
+        {
+          "t": "2026-12-03T18:02:41+00:00",
+          "status": "out_of_stock",
+          "price_cents": 14702
         }
       ]
     },
@@ -26926,9 +27141,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:29+00:00",
+          "t": "2026-12-03T18:02:36+00:00",
           "status": "out_of_stock",
-          "price_cents": 15079
+          "price_cents": 13571
         }
       ]
     },
@@ -26949,6 +27164,11 @@
           "t": "2026-09-21T21:03:06+00:00",
           "status": "out_of_stock",
           "price_cents": 16614
+        },
+        {
+          "t": "2026-12-03T18:02:40+00:00",
+          "status": "out_of_stock",
+          "price_cents": 14953
         }
       ]
     },
@@ -26969,6 +27189,11 @@
           "t": "2026-08-28T04:02:38+00:00",
           "status": "out_of_stock",
           "price_cents": 15358
+        },
+        {
+          "t": "2026-12-03T18:02:40+00:00",
+          "status": "out_of_stock",
+          "price_cents": 13822
         }
       ]
     },
@@ -26986,9 +27211,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:34+00:00",
+          "t": "2026-12-03T18:02:40+00:00",
           "status": "out_of_stock",
-          "price_cents": 16336
+          "price_cents": 14702
         }
       ]
     },
@@ -27011,9 +27236,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:36+00:00",
+          "t": "2026-12-03T18:02:41+00:00",
           "status": "out_of_stock",
-          "price_cents": 16614
+          "price_cents": 14953
         }
       ]
     },
@@ -27034,6 +27259,11 @@
           "t": "2026-08-15T01:20:28+00:00",
           "status": "out_of_stock",
           "price_cents": 16614
+        },
+        {
+          "t": "2026-12-03T18:02:41+00:00",
+          "status": "out_of_stock",
+          "price_cents": 14953
         }
       ]
     },
@@ -27051,9 +27281,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:26+00:00",
+          "t": "2026-12-03T18:02:34+00:00",
           "status": "out_of_stock",
-          "price_cents": 10611
+          "price_cents": 9550
         }
       ]
     },
@@ -27074,6 +27304,11 @@
           "t": "2026-10-15T21:02:38+00:00",
           "status": "out_of_stock",
           "price_cents": 10331
+        },
+        {
+          "t": "2026-12-03T18:02:33+00:00",
+          "status": "out_of_stock",
+          "price_cents": 9298
         }
       ]
     },
@@ -27094,6 +27329,11 @@
           "t": "2026-08-05T19:02:20+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
+        },
+        {
+          "t": "2026-12-03T18:02:34+00:00",
+          "status": "out_of_stock",
+          "price_cents": 9550
         }
       ]
     },
@@ -27114,6 +27354,11 @@
           "t": "2026-07-16T01:02:24+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
+        },
+        {
+          "t": "2026-12-03T18:02:33+00:00",
+          "status": "out_of_stock",
+          "price_cents": 9550
         }
       ]
     },
@@ -27134,6 +27379,11 @@
           "t": "2026-06-17T23:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
+        },
+        {
+          "t": "2026-12-03T18:02:33+00:00",
+          "status": "out_of_stock",
+          "price_cents": 9550
         }
       ]
     },
@@ -27154,6 +27404,11 @@
           "t": "2026-08-03T01:02:22+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
+        },
+        {
+          "t": "2026-12-03T18:02:34+00:00",
+          "status": "out_of_stock",
+          "price_cents": 9550
         }
       ]
     },
@@ -27171,9 +27426,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:28+00:00",
+          "t": "2026-12-03T18:02:34+00:00",
           "status": "out_of_stock",
-          "price_cents": 12705
+          "price_cents": 11435
         }
       ]
     },
@@ -27191,9 +27446,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:33+00:00",
+          "t": "2026-12-03T18:02:39+00:00",
           "status": "out_of_stock",
-          "price_cents": 12985
+          "price_cents": 11687
         }
       ]
     },
@@ -27204,6 +27459,11 @@
           "t": "2026-10-14T17:02:48+00:00",
           "status": "out_of_stock",
           "price_cents": 10611
+        },
+        {
+          "t": "2026-12-03T18:02:33+00:00",
+          "status": "out_of_stock",
+          "price_cents": 9550
         }
       ]
     },
@@ -27221,9 +27481,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:32+00:00",
+          "t": "2026-12-03T18:02:38+00:00",
           "status": "out_of_stock",
-          "price_cents": 12985
+          "price_cents": 11687
         }
       ]
     },
@@ -27241,9 +27501,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:27+00:00",
+          "t": "2026-12-03T18:02:35+00:00",
           "status": "out_of_stock",
-          "price_cents": 11867
+          "price_cents": 10680
         }
       ]
     },
@@ -27261,9 +27521,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:35+00:00",
+          "t": "2026-12-03T18:02:39+00:00",
           "status": "out_of_stock",
-          "price_cents": 12705
+          "price_cents": 11435
         }
       ]
     },
@@ -27284,6 +27544,11 @@
           "t": "2026-06-23T06:02:30+00:00",
           "status": "out_of_stock",
           "price_cents": 11309
+        },
+        {
+          "t": "2026-12-03T18:02:34+00:00",
+          "status": "out_of_stock",
+          "price_cents": 10178
         }
       ]
     },
@@ -27301,9 +27566,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:28+00:00",
+          "t": "2026-12-03T18:02:35+00:00",
           "status": "out_of_stock",
-          "price_cents": 11867
+          "price_cents": 10680
         }
       ]
     },
@@ -27321,9 +27586,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:28+00:00",
+          "t": "2026-12-03T18:02:35+00:00",
           "status": "out_of_stock",
-          "price_cents": 11867
+          "price_cents": 10680
         }
       ]
     },
@@ -27341,9 +27606,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:33+00:00",
+          "t": "2026-12-03T18:02:39+00:00",
           "status": "out_of_stock",
-          "price_cents": 12985
+          "price_cents": 11687
         }
       ]
     },
@@ -27361,9 +27626,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:27+00:00",
+          "t": "2026-12-03T18:02:34+00:00",
           "status": "out_of_stock",
-          "price_cents": 11867
+          "price_cents": 10680
         }
       ]
     },
@@ -27384,6 +27649,11 @@
           "t": "2026-08-09T22:02:25+00:00",
           "status": "out_of_stock",
           "price_cents": 12985
+        },
+        {
+          "t": "2026-12-03T18:02:39+00:00",
+          "status": "out_of_stock",
+          "price_cents": 11687
         }
       ]
     },
@@ -27401,9 +27671,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:33+00:00",
+          "t": "2026-12-03T18:02:38+00:00",
           "status": "out_of_stock",
-          "price_cents": 12147
+          "price_cents": 10932
         }
       ]
     },
@@ -27421,9 +27691,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:34+00:00",
+          "t": "2026-12-03T18:02:39+00:00",
           "status": "out_of_stock",
-          "price_cents": 12985
+          "price_cents": 11687
         }
       ]
     },
@@ -27441,9 +27711,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:30+00:00",
+          "t": "2026-12-03T18:02:36+00:00",
           "status": "out_of_stock",
-          "price_cents": 15079
+          "price_cents": 13571
         }
       ]
     },
@@ -27461,9 +27731,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:33+00:00",
+          "t": "2026-12-03T18:02:39+00:00",
           "status": "out_of_stock",
-          "price_cents": 12985
+          "price_cents": 11687
         }
       ]
     },
@@ -27481,9 +27751,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:30+00:00",
+          "t": "2026-12-03T18:02:37+00:00",
           "status": "out_of_stock",
-          "price_cents": 13263
+          "price_cents": 11937
         }
       ]
     },
@@ -27501,9 +27771,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:28+00:00",
+          "t": "2026-12-03T18:02:35+00:00",
           "status": "out_of_stock",
-          "price_cents": 13263
+          "price_cents": 11937
         }
       ]
     },
@@ -27521,9 +27791,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:29+00:00",
+          "t": "2026-12-03T18:02:35+00:00",
           "status": "out_of_stock",
-          "price_cents": 13263
+          "price_cents": 11937
         }
       ]
     },
@@ -27541,9 +27811,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:30+00:00",
+          "t": "2026-12-03T18:02:37+00:00",
           "status": "out_of_stock",
-          "price_cents": 13263
+          "price_cents": 11937
         }
       ]
     },
@@ -27561,9 +27831,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:31+00:00",
+          "t": "2026-12-03T18:02:37+00:00",
           "status": "out_of_stock",
-          "price_cents": 13263
+          "price_cents": 11937
         }
       ]
     },
@@ -27584,6 +27854,11 @@
           "t": "2026-09-04T14:02:30+00:00",
           "status": "out_of_stock",
           "price_cents": 16614
+        },
+        {
+          "t": "2026-12-03T18:02:41+00:00",
+          "status": "out_of_stock",
+          "price_cents": 14953
         }
       ]
     },
@@ -27601,9 +27876,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:38+00:00",
+          "t": "2026-12-03T18:02:42+00:00",
           "status": "out_of_stock",
-          "price_cents": 20525
+          "price_cents": 18473
         }
       ]
     },
@@ -27621,9 +27896,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:39+00:00",
+          "t": "2026-12-03T18:02:43+00:00",
           "status": "out_of_stock",
-          "price_cents": 20106
+          "price_cents": 18095
         }
       ]
     },
@@ -27644,6 +27919,11 @@
           "t": "2026-09-12T06:02:34+00:00",
           "status": "out_of_stock",
           "price_cents": 20106
+        },
+        {
+          "t": "2026-12-03T18:02:41+00:00",
+          "status": "out_of_stock",
+          "price_cents": 18095
         }
       ]
     },
@@ -27661,9 +27941,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:38+00:00",
+          "t": "2026-12-03T18:02:42+00:00",
           "status": "out_of_stock",
-          "price_cents": 20106
+          "price_cents": 18095
         }
       ]
     },
@@ -27684,6 +27964,11 @@
           "t": "2026-07-27T14:02:34+00:00",
           "status": "out_of_stock",
           "price_cents": 20106
+        },
+        {
+          "t": "2026-12-03T18:02:41+00:00",
+          "status": "out_of_stock",
+          "price_cents": 18095
         }
       ]
     },
@@ -27701,9 +27986,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:40+00:00",
+          "t": "2026-12-03T18:02:43+00:00",
           "status": "out_of_stock",
-          "price_cents": 20106
+          "price_cents": 18095
         }
       ]
     },
@@ -27724,6 +28009,11 @@
           "t": "2026-09-28T18:02:59+00:00",
           "status": "out_of_stock",
           "price_cents": 19128
+        },
+        {
+          "t": "2026-12-03T18:02:42+00:00",
+          "status": "out_of_stock",
+          "price_cents": 17215
         }
       ]
     },
@@ -27741,9 +28031,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:41+00:00",
+          "t": "2026-12-03T18:02:44+00:00",
           "status": "out_of_stock",
-          "price_cents": 24155
+          "price_cents": 21740
         }
       ]
     },
@@ -27761,9 +28051,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:39+00:00",
+          "t": "2026-12-03T18:02:43+00:00",
           "status": "out_of_stock",
-          "price_cents": 20106
+          "price_cents": 18095
         }
       ]
     },
@@ -27784,6 +28074,11 @@
           "t": "2026-09-28T18:02:59+00:00",
           "status": "out_of_stock",
           "price_cents": 20106
+        },
+        {
+          "t": "2026-12-03T18:02:42+00:00",
+          "status": "out_of_stock",
+          "price_cents": 18095
         }
       ]
     },
@@ -27801,9 +28096,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:42+00:00",
+          "t": "2026-12-03T18:02:45+00:00",
           "status": "out_of_stock",
-          "price_cents": 24574
+          "price_cents": 22117
         }
       ]
     },
@@ -27824,6 +28119,11 @@
           "t": "2026-08-16T23:02:28+00:00",
           "status": "out_of_stock",
           "price_cents": 20106
+        },
+        {
+          "t": "2026-12-03T18:02:43+00:00",
+          "status": "out_of_stock",
+          "price_cents": 18095
         }
       ]
     },
@@ -27841,9 +28141,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:48+00:00",
+          "t": "2026-12-03T18:02:49+00:00",
           "status": "out_of_stock",
-          "price_cents": 23736
+          "price_cents": 21362
         }
       ]
     },
@@ -27864,6 +28164,11 @@
           "t": "2026-09-04T14:02:33+00:00",
           "status": "out_of_stock",
           "price_cents": 23736
+        },
+        {
+          "t": "2026-12-03T18:02:44+00:00",
+          "status": "out_of_stock",
+          "price_cents": 21362
         }
       ]
     },
@@ -27881,9 +28186,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:42+00:00",
+          "t": "2026-12-03T18:02:44+00:00",
           "status": "out_of_stock",
-          "price_cents": 23736
+          "price_cents": 21362
         }
       ]
     },
@@ -27901,9 +28206,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:42+00:00",
+          "t": "2026-12-03T18:02:45+00:00",
           "status": "out_of_stock",
-          "price_cents": 23736
+          "price_cents": 21362
         }
       ]
     },
@@ -27924,6 +28229,11 @@
           "t": "2026-08-19T17:02:33+00:00",
           "status": "out_of_stock",
           "price_cents": 27785
+        },
+        {
+          "t": "2026-12-03T18:02:46+00:00",
+          "status": "out_of_stock",
+          "price_cents": 25007
         }
       ]
     },
@@ -27941,9 +28251,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:40+00:00",
+          "t": "2026-12-03T18:02:43+00:00",
           "status": "out_of_stock",
-          "price_cents": 24574
+          "price_cents": 22117
         }
       ]
     },
@@ -27961,9 +28271,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:41+00:00",
+          "t": "2026-12-03T18:02:44+00:00",
           "status": "out_of_stock",
-          "price_cents": 24574
+          "price_cents": 22117
         }
       ]
     },
@@ -27981,9 +28291,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:41+00:00",
+          "t": "2026-12-03T18:02:44+00:00",
           "status": "out_of_stock",
-          "price_cents": 22759
+          "price_cents": 20483
         }
       ]
     },
@@ -28001,9 +28311,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:42+00:00",
+          "t": "2026-12-03T18:02:45+00:00",
           "status": "out_of_stock",
-          "price_cents": 23736
+          "price_cents": 21362
         }
       ]
     },
@@ -28024,6 +28334,11 @@
           "t": "2026-08-19T17:02:31+00:00",
           "status": "out_of_stock",
           "price_cents": 23736
+        },
+        {
+          "t": "2026-12-03T18:02:44+00:00",
+          "status": "out_of_stock",
+          "price_cents": 21362
         }
       ]
     },
@@ -28041,9 +28356,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:43+00:00",
+          "t": "2026-12-03T18:02:46+00:00",
           "status": "out_of_stock",
-          "price_cents": 27227
+          "price_cents": 24504
         }
       ]
     },
@@ -28061,9 +28376,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:45+00:00",
+          "t": "2026-12-03T18:02:47+00:00",
           "status": "out_of_stock",
-          "price_cents": 31276
+          "price_cents": 28148
         }
       ]
     },
@@ -28081,9 +28396,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:44+00:00",
+          "t": "2026-12-03T18:02:46+00:00",
           "status": "out_of_stock",
-          "price_cents": 27227
+          "price_cents": 24504
         }
       ]
     },
@@ -28101,9 +28416,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:43+00:00",
+          "t": "2026-12-03T18:02:45+00:00",
           "status": "out_of_stock",
-          "price_cents": 28065
+          "price_cents": 25259
         }
       ]
     },
@@ -28121,9 +28436,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:44+00:00",
+          "t": "2026-12-03T18:02:46+00:00",
           "status": "out_of_stock",
-          "price_cents": 27227
+          "price_cents": 24504
         }
       ]
     },
@@ -28144,6 +28459,11 @@
           "t": "2026-09-07T03:02:52+00:00",
           "status": "out_of_stock",
           "price_cents": 27227
+        },
+        {
+          "t": "2026-12-03T18:02:47+00:00",
+          "status": "out_of_stock",
+          "price_cents": 24504
         }
       ]
     },
@@ -28164,6 +28484,11 @@
           "t": "2026-06-20T17:02:34+00:00",
           "status": "out_of_stock",
           "price_cents": 23736
+        },
+        {
+          "t": "2026-12-03T18:02:49+00:00",
+          "status": "out_of_stock",
+          "price_cents": 21362
         }
       ]
     },
@@ -28181,9 +28506,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:47+00:00",
+          "t": "2026-12-03T18:02:48+00:00",
           "status": "out_of_stock",
-          "price_cents": 24992
+          "price_cents": 22493
         }
       ]
     },
@@ -28201,9 +28526,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:48+00:00",
+          "t": "2026-12-03T18:02:49+00:00",
           "status": "out_of_stock",
-          "price_cents": 23736
+          "price_cents": 21362
         }
       ]
     },
@@ -28221,9 +28546,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:43+00:00",
+          "t": "2026-12-03T18:02:46+00:00",
           "status": "out_of_stock",
-          "price_cents": 26529
+          "price_cents": 23876
         }
       ]
     },
@@ -28241,9 +28566,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:47+00:00",
+          "t": "2026-12-03T18:02:49+00:00",
           "status": "out_of_stock",
-          "price_cents": 23736
+          "price_cents": 21362
         }
       ]
     },
@@ -28266,9 +28591,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:45+00:00",
+          "t": "2026-12-03T18:02:47+00:00",
           "status": "out_of_stock",
-          "price_cents": 30718
+          "price_cents": 27646
         }
       ]
     },
@@ -28286,9 +28611,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:46+00:00",
+          "t": "2026-12-03T18:02:47+00:00",
           "status": "out_of_stock",
-          "price_cents": 30718
+          "price_cents": 27646
         }
       ]
     },
@@ -28306,9 +28631,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:48+00:00",
+          "t": "2026-12-03T18:02:49+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 33092
+          "price_cents": 29783
         }
       ]
     },
@@ -28326,9 +28651,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:46+00:00",
+          "t": "2026-12-03T18:02:47+00:00",
           "status": "out_of_stock",
-          "price_cents": 29600
+          "price_cents": 26640
         }
       ]
     },
@@ -28354,6 +28679,11 @@
           "t": "2026-08-19T17:02:35+00:00",
           "status": "out_of_stock",
           "price_cents": 30718
+        },
+        {
+          "t": "2026-12-03T18:02:48+00:00",
+          "status": "out_of_stock",
+          "price_cents": 27646
         }
       ]
     },
@@ -28374,6 +28704,11 @@
           "t": "2026-09-07T03:02:52+00:00",
           "status": "out_of_stock",
           "price_cents": 30718
+        },
+        {
+          "t": "2026-12-03T18:02:47+00:00",
+          "status": "out_of_stock",
+          "price_cents": 27646
         }
       ]
     },
@@ -28391,9 +28726,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:46+00:00",
+          "t": "2026-12-03T18:02:48+00:00",
           "status": "out_of_stock",
-          "price_cents": 30718
+          "price_cents": 27646
         }
       ]
     },
@@ -28411,9 +28746,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:49+00:00",
+          "t": "2026-12-03T18:02:49+00:00",
           "status": "out_of_stock",
-          "price_cents": 23736
+          "price_cents": 21362
         }
       ]
     },
@@ -28431,9 +28766,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:51+00:00",
+          "t": "2026-12-03T18:02:51+00:00",
           "status": "out_of_stock",
-          "price_cents": 33789
+          "price_cents": 30410
         }
       ]
     },
@@ -28454,6 +28789,11 @@
           "t": "2026-08-24T18:43:54+00:00",
           "status": "out_of_stock",
           "price_cents": 35605
+        },
+        {
+          "t": "2026-12-03T18:02:48+00:00",
+          "status": "out_of_stock",
+          "price_cents": 32045
         }
       ]
     },
@@ -28474,6 +28814,11 @@
           "t": "2026-11-05T23:02:46+00:00",
           "status": "out_of_stock",
           "price_cents": 33789
+        },
+        {
+          "t": "2026-12-03T18:02:50+00:00",
+          "status": "out_of_stock",
+          "price_cents": 30410
         }
       ]
     },
@@ -28499,6 +28844,11 @@
           "t": "2026-09-04T22:02:58+00:00",
           "status": "out_of_stock",
           "price_cents": 33789
+        },
+        {
+          "t": "2026-12-03T18:02:51+00:00",
+          "status": "out_of_stock",
+          "price_cents": 30410
         }
       ]
     },
@@ -28516,9 +28866,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:50+00:00",
+          "t": "2026-12-03T18:02:50+00:00",
           "status": "out_of_stock",
-          "price_cents": 35605
+          "price_cents": 32045
         }
       ]
     },
@@ -28536,9 +28886,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:51+00:00",
+          "t": "2026-12-03T18:02:51+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 33789
+          "price_cents": 30410
         }
       ]
     },
@@ -28559,6 +28909,11 @@
           "t": "2026-08-13T02:02:36+00:00",
           "status": "out_of_stock",
           "price_cents": 33789
+        },
+        {
+          "t": "2026-12-03T18:02:50+00:00",
+          "status": "out_of_stock",
+          "price_cents": 30410
         }
       ]
     },
@@ -28576,9 +28931,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:50+00:00",
+          "t": "2026-12-03T18:02:50+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 33789
+          "price_cents": 30410
         }
       ]
     },
@@ -28596,9 +28951,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:52+00:00",
+          "t": "2026-12-03T18:02:52+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 43983
+          "price_cents": 39585
         }
       ]
     },
@@ -28616,9 +28971,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:49+00:00",
+          "t": "2026-12-03T18:02:50+00:00",
           "status": "out_of_stock",
-          "price_cents": 33789
+          "price_cents": 30410
         }
       ]
     },
@@ -28641,9 +28996,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:53+00:00",
+          "t": "2026-12-03T18:02:53+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -28661,9 +29016,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:00+00:00",
+          "t": "2026-12-03T18:02:57+00:00",
           "status": "out_of_stock",
-          "price_cents": 48032
+          "price_cents": 43229
         }
       ]
     },
@@ -28681,9 +29036,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:52+00:00",
+          "t": "2026-12-03T18:02:52+00:00",
           "status": "out_of_stock",
-          "price_cents": 49848
+          "price_cents": 44863
         }
       ]
     },
@@ -28701,9 +29056,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:52+00:00",
+          "t": "2026-12-03T18:02:52+00:00",
           "status": "out_of_stock",
-          "price_cents": 43983
+          "price_cents": 39585
         }
       ]
     },
@@ -28721,9 +29076,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:54+00:00",
+          "t": "2026-12-03T18:02:53+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -28744,6 +29099,11 @@
           "t": "2026-09-05T16:02:48+00:00",
           "status": "out_of_stock",
           "price_cents": 43983
+        },
+        {
+          "t": "2026-12-03T18:02:51+00:00",
+          "status": "out_of_stock",
+          "price_cents": 39585
         }
       ]
     },
@@ -28766,9 +29126,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:54+00:00",
+          "t": "2026-12-03T18:02:55+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -28786,9 +29146,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:04+00:00",
+          "t": "2026-12-03T18:03:00+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 109052
+          "price_cents": 98147
         }
       ]
     },
@@ -28806,9 +29166,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:53+00:00",
+          "t": "2026-12-03T18:02:52+00:00",
           "status": "out_of_stock",
-          "price_cents": 43983
+          "price_cents": 39585
         }
       ]
     },
@@ -28829,6 +29189,11 @@
           "t": "2026-08-21T04:02:54+00:00",
           "status": "out_of_stock",
           "price_cents": 49848
+        },
+        {
+          "t": "2026-12-03T18:02:57+00:00",
+          "status": "out_of_stock",
+          "price_cents": 44863
         }
       ]
     },
@@ -28846,9 +29211,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:53+00:00",
+          "t": "2026-12-03T18:02:52+00:00",
           "status": "out_of_stock",
-          "price_cents": 59483
+          "price_cents": 53535
         }
       ]
     },
@@ -28871,9 +29236,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:53+00:00",
+          "t": "2026-12-03T18:02:53+00:00",
           "status": "out_of_stock",
-          "price_cents": 47474
+          "price_cents": 42727
         }
       ]
     },
@@ -28891,9 +29256,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:54+00:00",
+          "t": "2026-12-03T18:02:55+00:00",
           "status": "out_of_stock",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -28936,9 +29301,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:55+00:00",
+          "t": "2026-12-03T18:02:54+00:00",
           "status": "out_of_stock",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -28956,9 +29321,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:56+00:00",
+          "t": "2026-12-03T18:02:55+00:00",
           "status": "out_of_stock",
-          "price_cents": 60460
+          "price_cents": 54414
         }
       ]
     },
@@ -28976,9 +29341,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:56+00:00",
+          "t": "2026-12-03T18:02:55+00:00",
           "status": "out_of_stock",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -29001,9 +29366,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:56+00:00",
+          "t": "2026-12-03T18:02:54+00:00",
           "status": "out_of_stock",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -29021,9 +29386,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:55+00:00",
+          "t": "2026-12-03T18:02:54+00:00",
           "status": "out_of_stock",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -29046,9 +29411,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:55+00:00",
+          "t": "2026-12-03T18:02:55+00:00",
           "status": "out_of_stock",
-          "price_cents": 53338
+          "price_cents": 48004
         }
       ]
     },
@@ -29094,6 +29459,11 @@
           "t": "2026-08-05T21:02:54+00:00",
           "status": "out_of_stock",
           "price_cents": 62242
+        },
+        {
+          "t": "2026-12-03T18:02:56+00:00",
+          "status": "out_of_stock",
+          "price_cents": 56018
         }
       ]
     },
@@ -29111,9 +29481,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:55+00:00",
+          "t": "2026-12-03T18:02:54+00:00",
           "status": "out_of_stock",
-          "price_cents": 73306
+          "price_cents": 65975
         }
       ]
     },
@@ -29131,9 +29501,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:00+00:00",
+          "t": "2026-12-03T18:02:57+00:00",
           "status": "out_of_stock",
-          "price_cents": 67581
+          "price_cents": 60823
         }
       ]
     },
@@ -29171,9 +29541,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:02+00:00",
+          "t": "2026-12-03T18:02:58+00:00",
           "status": "out_of_stock",
-          "price_cents": 83638
+          "price_cents": 75274
         }
       ]
     },
@@ -29194,6 +29564,11 @@
           "t": "2026-11-05T23:02:54+00:00",
           "status": "out_of_stock",
           "price_cents": 73725
+        },
+        {
+          "t": "2026-12-03T18:02:58+00:00",
+          "status": "out_of_stock",
+          "price_cents": 66353
         }
       ]
     },
@@ -29211,9 +29586,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:02+00:00",
+          "t": "2026-12-03T18:02:58+00:00",
           "status": "out_of_stock",
-          "price_cents": 76378
+          "price_cents": 68740
         }
       ]
     },
@@ -29299,6 +29674,11 @@
           "t": "2026-11-05T23:02:54+00:00",
           "status": "out_of_stock",
           "price_cents": 73725
+        },
+        {
+          "t": "2026-12-03T18:02:58+00:00",
+          "status": "out_of_stock",
+          "price_cents": 66353
         }
       ]
     },
@@ -29316,9 +29696,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:00+00:00",
+          "t": "2026-12-03T18:02:58+00:00",
           "status": "out_of_stock",
-          "price_cents": 73725
+          "price_cents": 66353
         }
       ]
     },
@@ -29339,6 +29719,11 @@
           "t": "2026-11-24T18:02:54+00:00",
           "status": "out_of_stock",
           "price_cents": 97742
+        },
+        {
+          "t": "2026-12-03T18:02:59+00:00",
+          "status": "out_of_stock",
+          "price_cents": 87968
         }
       ]
     },
@@ -29359,6 +29744,11 @@
           "t": "2026-06-13T17:02:39+00:00",
           "status": "out_of_stock",
           "price_cents": 67581
+        },
+        {
+          "t": "2026-12-03T18:02:57+00:00",
+          "status": "out_of_stock",
+          "price_cents": 60823
         }
       ]
     },
@@ -29389,6 +29779,11 @@
           "t": "2026-10-12T02:02:45+00:00",
           "status": "out_of_stock",
           "price_cents": 84617
+        },
+        {
+          "t": "2026-12-03T18:02:55+00:00",
+          "status": "out_of_stock",
+          "price_cents": 76155
         }
       ]
     },
@@ -29409,6 +29804,11 @@
           "t": "2026-10-24T00:03:08+00:00",
           "status": "out_of_stock",
           "price_cents": 97742
+        },
+        {
+          "t": "2026-12-03T18:02:59+00:00",
+          "status": "out_of_stock",
+          "price_cents": 87968
         }
       ]
     },
@@ -29426,9 +29826,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:03+00:00",
+          "t": "2026-12-03T18:02:59+00:00",
           "status": "out_of_stock",
-          "price_cents": 97742
+          "price_cents": 87968
         }
       ]
     },
@@ -29449,6 +29849,11 @@
           "t": "2026-08-28T02:02:52+00:00",
           "status": "out_of_stock",
           "price_cents": 97742
+        },
+        {
+          "t": "2026-12-03T18:02:59+00:00",
+          "status": "out_of_stock",
+          "price_cents": 87968
         }
       ]
     },
@@ -29484,6 +29889,11 @@
           "t": "2026-11-03T13:03:06+00:00",
           "status": "out_of_stock",
           "price_cents": 86795
+        },
+        {
+          "t": "2026-12-03T18:02:57+00:00",
+          "status": "out_of_stock",
+          "price_cents": 97645
         }
       ]
     },
@@ -29504,6 +29914,11 @@
           "t": "2026-08-21T03:02:41+00:00",
           "status": "out_of_stock",
           "price_cents": 101232
+        },
+        {
+          "t": "2026-12-03T18:02:59+00:00",
+          "status": "out_of_stock",
+          "price_cents": 91109
         }
       ]
     },
@@ -29524,6 +29939,11 @@
           "t": "2026-07-26T22:02:43+00:00",
           "status": "out_of_stock",
           "price_cents": 97742
+        },
+        {
+          "t": "2026-12-03T18:03:00+00:00",
+          "status": "out_of_stock",
+          "price_cents": 87968
         }
       ]
     },
@@ -29541,9 +29961,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:06+00:00",
+          "t": "2026-12-03T18:03:01+00:00",
           "status": "out_of_stock",
-          "price_cents": 137118
+          "price_cents": 123406
         }
       ]
     },
@@ -29564,6 +29984,11 @@
           "t": "2026-07-31T02:02:56+00:00",
           "status": "out_of_stock",
           "price_cents": 120083
+        },
+        {
+          "t": "2026-12-03T18:03:00+00:00",
+          "status": "out_of_stock",
+          "price_cents": 108075
         }
       ]
     },
@@ -29581,9 +30006,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:07+00:00",
+          "t": "2026-12-03T18:03:02+00:00",
           "status": "out_of_stock",
-          "price_cents": 156388
+          "price_cents": 140749
         }
       ]
     },
@@ -29601,9 +30026,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:06+00:00",
+          "t": "2026-12-03T18:03:01+00:00",
           "status": "out_of_stock",
-          "price_cents": 137118
+          "price_cents": 123406
         }
       ]
     },
@@ -29621,9 +30046,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:06+00:00",
+          "t": "2026-12-03T18:03:01+00:00",
           "status": "out_of_stock",
-          "price_cents": 137118
+          "price_cents": 123406
         }
       ]
     },
@@ -29641,9 +30066,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:05+00:00",
+          "t": "2026-12-03T18:03:00+00:00",
           "status": "out_of_stock",
-          "price_cents": 150942
+          "price_cents": 135848
         }
       ]
     },
@@ -29661,9 +30086,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:07+00:00",
+          "t": "2026-12-03T18:03:01+00:00",
           "status": "out_of_stock",
-          "price_cents": 137118
+          "price_cents": 123406
         }
       ]
     },
@@ -29681,9 +30106,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:08+00:00",
+          "t": "2026-12-03T18:03:03+00:00",
           "status": "out_of_stock",
-          "price_cents": 162951
+          "price_cents": 146656
         }
       ]
     },
@@ -29694,6 +30119,11 @@
           "t": "2026-07-09T13:06:33+00:00",
           "status": "out_of_stock",
           "price_cents": 159459
+        },
+        {
+          "t": "2026-12-03T18:03:00+00:00",
+          "status": "out_of_stock",
+          "price_cents": 143513
         }
       ]
     },
@@ -29711,9 +30141,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:05+00:00",
+          "t": "2026-12-03T18:03:01+00:00",
           "status": "out_of_stock",
-          "price_cents": 137118
+          "price_cents": 123406
         }
       ]
     },
@@ -29731,9 +30161,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:07+00:00",
+          "t": "2026-12-03T18:03:02+00:00",
           "status": "in_stock_with_count",
-          "price_cents": 192274
+          "price_cents": 173047
         }
       ]
     },
@@ -29754,6 +30184,11 @@
           "t": "2026-10-07T18:03:29+00:00",
           "status": "out_of_stock",
           "price_cents": 162951
+        },
+        {
+          "t": "2026-12-03T18:03:02+00:00",
+          "status": "out_of_stock",
+          "price_cents": 146656
         }
       ]
     },
@@ -29774,6 +30209,11 @@
           "t": "2026-10-19T08:03:21+00:00",
           "status": "out_of_stock",
           "price_cents": 162951
+        },
+        {
+          "t": "2026-12-03T18:03:03+00:00",
+          "status": "out_of_stock",
+          "price_cents": 146656
         }
       ]
     },
@@ -29794,6 +30234,11 @@
           "t": "2026-10-09T16:03:36+00:00",
           "status": "out_of_stock",
           "price_cents": 162951
+        },
+        {
+          "t": "2026-12-03T18:03:03+00:00",
+          "status": "out_of_stock",
+          "price_cents": 146656
         }
       ]
     },
@@ -29811,9 +30256,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:09+00:00",
+          "t": "2026-12-03T18:03:02+00:00",
           "status": "out_of_stock",
-          "price_cents": 188643
+          "price_cents": 169779
         }
       ]
     },
@@ -29834,6 +30279,11 @@
           "t": "2026-10-14T17:03:18+00:00",
           "status": "out_of_stock",
           "price_cents": 162951
+        },
+        {
+          "t": "2026-12-03T18:03:03+00:00",
+          "status": "out_of_stock",
+          "price_cents": 146656
         }
       ]
     },
@@ -29851,9 +30301,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:29:09+00:00",
+          "t": "2026-12-03T18:03:03+00:00",
           "status": "out_of_stock",
-          "price_cents": 197160
+          "price_cents": 177444
         }
       ]
     },
@@ -29874,6 +30324,11 @@
           "t": "2026-08-24T04:02:55+00:00",
           "status": "out_of_stock",
           "price_cents": 245893
+        },
+        {
+          "t": "2026-12-03T18:03:03+00:00",
+          "status": "out_of_stock",
+          "price_cents": 221304
         }
       ]
     },
@@ -29891,9 +30346,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:56+00:00",
+          "t": "2026-12-03T18:02:12+00:00",
           "status": "out_of_stock",
-          "price_cents": 944199
+          "price_cents": 849779
         }
       ]
     },
@@ -29901,9 +30356,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:55+00:00",
+          "t": "2026-12-03T18:02:12+00:00",
           "status": "out_of_stock",
-          "price_cents": 736704
+          "price_cents": 663034
         }
       ]
     },
@@ -29911,9 +30366,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:56+00:00",
+          "t": "2026-12-03T18:02:12+00:00",
           "status": "out_of_stock",
-          "price_cents": 944199
+          "price_cents": 849779
         }
       ]
     },
@@ -29921,9 +30376,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:27:57+00:00",
+          "t": "2026-12-03T18:02:12+00:00",
           "status": "out_of_stock",
-          "price_cents": 944199
+          "price_cents": 849779
         }
       ]
     },
@@ -29931,9 +30386,9 @@
       "vendor_slug": "csrocketry",
       "events": [
         {
-          "t": "2026-06-03T02:28:24+00:00",
+          "t": "2026-12-03T18:02:32+00:00",
           "status": "out_of_stock",
-          "price_cents": 11169
+          "price_cents": 10052
         }
       ]
     },
