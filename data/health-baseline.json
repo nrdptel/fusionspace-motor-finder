@@ -28,11 +28,11 @@
     ],
     "chronic": false,
     "count": 253.00000000000006,
-    "samples": 4477,
+    "samples": 4478,
     "stock": 0.0,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "amw": {
     "carry_window": [
@@ -63,11 +63,11 @@
     ],
     "chronic": false,
     "count": 255.00000000000006,
-    "samples": 4176,
-    "stock": 77.00004237828234,
+    "samples": 4177,
+    "stock": 77.00003178371176,
     "streak": 0,
-    "unmatched": 4.765575568378226e-109,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "unmatched": 3.574181676283669e-109,
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "balsa_machining": {
     "carry_window": [
@@ -98,11 +98,11 @@
     ],
     "chronic": false,
     "count": 204.0,
-    "samples": 4536,
-    "stock": 2.071271792054177,
+    "samples": 4537,
+    "stock": 2.053453844040633,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "buyrocketmotors": {
     "carry_window": [
@@ -133,11 +133,11 @@
     ],
     "chronic": false,
     "count": 280.9999999999999,
-    "samples": 4446,
-    "stock": 68.0000000100907,
+    "samples": 4447,
+    "stock": 68.00000000756802,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "csrocketry": {
     "carry_window": [
@@ -168,11 +168,11 @@
     ],
     "chronic": false,
     "count": 536.0000000000002,
-    "samples": 4533,
-    "stock": 83.01779322729958,
+    "samples": 4534,
+    "stock": 83.01334492047468,
     "streak": 0,
     "unmatched": 0.9999999999999998,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "erockets": {
     "carry_window": [
@@ -203,11 +203,11 @@
     ],
     "chronic": false,
     "count": 63.999999999999986,
-    "samples": 2715,
+    "samples": 2716,
     "stock": 26.000000000000007,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "loki": {
     "carry_window": [
@@ -238,11 +238,11 @@
     ],
     "chronic": false,
     "count": 50.0,
-    "samples": 4561,
-    "stock": 31.999999773215553,
+    "samples": 4562,
+    "stock": 31.999999829911665,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "moto_joe": {
     "carry_window": [
@@ -273,11 +273,11 @@
     ],
     "chronic": false,
     "count": 527.9999999999998,
-    "samples": 4109,
+    "samples": 4110,
     "stock": 4.000000000000002,
     "streak": 0,
     "unmatched": 1.0,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "newcenturyrocketry": {
     "carry_window": [
@@ -308,11 +308,11 @@
     ],
     "chronic": false,
     "count": 92.00000000000003,
-    "samples": 4117,
-    "stock": 61.99999988663178,
+    "samples": 4118,
+    "stock": 61.999999914973834,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "performancehobbies": {
     "carry_window": [
@@ -343,11 +343,11 @@
     ],
     "chronic": false,
     "count": 597.9999999999998,
-    "samples": 4561,
+    "samples": 4562,
     "stock": 53.000000000000014,
     "streak": 0,
     "unmatched": 2.000000000000001,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   },
   "sirius": {
     "carry_window": [
@@ -374,7 +374,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "chronic": false,
     "count": 305.9999999999999,
@@ -413,10 +413,10 @@
     ],
     "chronic": false,
     "count": 489.0000000000001,
-    "samples": 4372,
-    "stock": 90.31800731951341,
+    "samples": 4373,
+    "stock": 90.23850548963506,
     "streak": 0,
     "unmatched": 1.9999999999999996,
-    "updated_at": "2026-12-03T04:07:57+00:00"
+    "updated_at": "2026-12-03T05:05:11+00:00"
   }
 }
