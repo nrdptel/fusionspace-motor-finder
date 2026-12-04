@@ -25285,10 +25285,10 @@
     "price_high_cents": 133632
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/6gxl-reloads/cesaroni-n1560-white-rocket-motor.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-12-03T18:03:02+00:00",
-    "last_change_at": "2026-12-03T18:03:02+00:00",
+    "last_change_at": "2026-12-04T17:05:43+00:00",
     "last_in_stock_at": "2026-12-03T18:03:02+00:00",
     "last_restock_at": null,
     "restock_count": 0,
