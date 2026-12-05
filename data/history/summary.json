@@ -10376,13 +10376,13 @@
   "https://wildmanrocketry.com/products/j1799n": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-08T18:05:47+00:00",
+    "first_seen_at": "2026-07-01T22:00:29+00:00",
     "last_change_at": "2026-11-29T05:00:38+00:00",
     "last_in_stock_at": "2026-11-28T12:00:36+00:00",
     "last_restock_at": "2026-11-28T12:00:36+00:00",
     "restock_count": 2,
     "price_current_cents": 16699,
-    "price_prev_cents": 14899,
+    "price_prev_cents": null,
     "price_low_cents": 16699,
     "price_high_cents": 16699
   },
