@@ -9464,10 +9464,10 @@
     "price_high_cents": 5889
   },
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1444&virtuemart_category_id=139&Itemid=533": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "special_order",
     "first_seen_at": "2026-06-09T23:00:54+00:00",
-    "last_change_at": "2026-11-01T21:00:51+00:00",
+    "last_change_at": "2026-12-05T06:00:59+00:00",
     "last_in_stock_at": "2026-11-01T21:00:51+00:00",
     "last_restock_at": "2026-11-01T21:00:51+00:00",
     "restock_count": 1,
@@ -9984,10 +9984,10 @@
     "price_high_cents": 6949
   },
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1448&virtuemart_category_id=139&Itemid=533": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "special_order",
     "first_seen_at": "2026-06-09T23:00:54+00:00",
-    "last_change_at": "2026-11-04T16:00:57+00:00",
+    "last_change_at": "2026-12-05T06:00:59+00:00",
     "last_in_stock_at": "2026-11-04T16:00:57+00:00",
     "last_restock_at": "2026-11-04T16:00:57+00:00",
     "restock_count": 2,
@@ -47216,10 +47216,10 @@
     "price_high_cents": 17279
   },
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=249&virtuemart_category_id=6&Itemid=533": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "special_order",
     "first_seen_at": "2026-06-18T21:01:23+00:00",
-    "last_change_at": "2026-06-18T21:01:23+00:00",
+    "last_change_at": "2026-12-05T06:01:27+00:00",
     "last_in_stock_at": "2026-06-18T21:01:23+00:00",
     "last_restock_at": null,
     "restock_count": 0,
