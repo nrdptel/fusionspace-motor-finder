@@ -132,13 +132,13 @@
   "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/100-reloads/aerotech-g54w-14a-white-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-09T15:01:20+00:00",
+    "first_seen_at": "2026-07-29T01:01:04+00:00",
     "last_change_at": "2026-07-29T01:01:04+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 3149,
-    "price_prev_cents": 2799,
+    "price_prev_cents": null,
     "price_low_cents": 3149,
     "price_high_cents": 3149
   },
@@ -16629,13 +16629,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i170g-10a-reload-kit-hazmat-1011.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-09T15:04:21+00:00",
+    "first_seen_at": "2026-07-03T19:29:19+00:00",
     "last_change_at": "2026-07-03T19:29:19+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 7307,
-    "price_prev_cents": 6524,
+    "price_prev_cents": null,
     "price_low_cents": 7307,
     "price_high_cents": 7307
   },
