@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-06T16:05:16+00:00",
+  "updated_at": "2026-12-06T17:07:47+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -19635,11 +19635,6 @@
     "https://wildmanrocketry.com/products/n4000w-ps": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-09T17:07:35+00:00",
-          "status": "out_of_stock",
-          "price_cents": 179999
-        },
         {
           "t": "2026-07-01T23:00:27+00:00",
           "status": "out_of_stock",

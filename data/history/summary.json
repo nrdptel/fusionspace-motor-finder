@@ -13704,13 +13704,13 @@
   "https://wildmanrocketry.com/products/n4000w-ps": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-09T17:07:35+00:00",
+    "first_seen_at": "2026-07-01T23:00:27+00:00",
     "last_change_at": "2026-11-29T05:00:38+00:00",
     "last_in_stock_at": "2026-11-28T12:00:36+00:00",
     "last_restock_at": "2026-11-28T12:00:36+00:00",
     "restock_count": 4,
     "price_current_cents": 201599,
-    "price_prev_cents": 179999,
+    "price_prev_cents": null,
     "price_low_cents": 201599,
     "price_high_cents": 201599
   },
