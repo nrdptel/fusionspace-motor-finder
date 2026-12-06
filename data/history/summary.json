@@ -19463,13 +19463,13 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g69-14a-skidmark-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-09T16:02:28+00:00",
+    "first_seen_at": "2026-12-03T18:02:27+00:00",
     "last_change_at": "2026-12-03T18:02:27+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4397,
-    "price_prev_cents": 4885,
+    "price_prev_cents": null,
     "price_low_cents": 4397,
     "price_high_cents": 4397
   },
