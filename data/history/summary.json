@@ -26520,11 +26520,11 @@
     "price_high_cents": 1900
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9042#D7-RCT": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
-    "first_seen_at": "2026-06-05T17:00:29+00:00",
-    "last_change_at": "2026-06-05T17:00:29+00:00",
-    "last_in_stock_at": "2026-06-05T17:00:29+00:00",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
+    "first_seen_at": "2026-12-07T10:00:40+00:00",
+    "last_change_at": "2026-12-07T10:00:40+00:00",
+    "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 3199,
@@ -27287,11 +27287,11 @@
     "price_high_cents": 3699
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9042#E7-RCT": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
-    "first_seen_at": "2026-06-05T17:00:29+00:00",
-    "last_change_at": "2026-06-05T17:00:29+00:00",
-    "last_in_stock_at": "2026-06-05T17:00:29+00:00",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
+    "first_seen_at": "2026-12-07T10:00:40+00:00",
+    "last_change_at": "2026-12-07T10:00:40+00:00",
+    "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 3699,
