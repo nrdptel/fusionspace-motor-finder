@@ -9022,10 +9022,10 @@
     "price_high_cents": 5299
   },
   "https://wildmanrocketry.com/products/h182r": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-01T21:00:30+00:00",
-    "last_change_at": "2026-11-30T07:00:41+00:00",
+    "last_change_at": "2026-12-07T15:00:46+00:00",
     "last_in_stock_at": "2026-11-30T07:00:41+00:00",
     "last_restock_at": "2026-11-30T07:00:41+00:00",
     "restock_count": 3,
