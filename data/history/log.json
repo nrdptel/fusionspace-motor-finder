@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-08T16:07:36+00:00",
+  "updated_at": "2026-12-08T17:07:34+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -7965,11 +7965,6 @@
     "https://www.buyrocketmotors.com/products/aerotech-g61w-14a-38mm-rms-plus-white-lightning?variant=50855047168297": {
       "vendor_slug": "buyrocketmotors",
       "events": [
-        {
-          "t": "2026-06-11T17:01:19+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3324
-        },
         {
           "t": "2026-09-10T22:00:31+00:00",
           "status": "out_of_stock",
@@ -30029,6 +30024,11 @@
           "t": "2026-11-30T20:00:35+00:00",
           "status": "in_stock",
           "price_cents": 15500
+        },
+        {
+          "t": "2026-12-08T17:00:41+00:00",
+          "status": "out_of_stock",
+          "price_cents": 15500
         }
       ]
     },
@@ -30143,6 +30143,11 @@
         {
           "t": "2026-11-30T20:00:35+00:00",
           "status": "in_stock",
+          "price_cents": 21900
+        },
+        {
+          "t": "2026-12-08T17:00:41+00:00",
+          "status": "out_of_stock",
           "price_cents": 21900
         }
       ]

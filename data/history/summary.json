@@ -6931,13 +6931,13 @@
   "https://www.buyrocketmotors.com/products/aerotech-g61w-14a-38mm-rms-plus-white-lightning?variant=50855047168297": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-11T17:01:19+00:00",
+    "first_seen_at": "2026-09-10T22:00:31+00:00",
     "last_change_at": "2026-09-24T21:00:33+00:00",
     "last_in_stock_at": "2026-09-11T19:00:34+00:00",
     "last_restock_at": "2026-09-11T19:00:34+00:00",
     "restock_count": 1,
     "price_current_cents": 3949,
-    "price_prev_cents": 3324,
+    "price_prev_cents": null,
     "price_low_cents": 3949,
     "price_high_cents": 3949
   },
@@ -25909,10 +25909,10 @@
     "price_high_cents": 11900
   },
   "https://lokiresearch.com/secure/storeDetail.asp?id=31620052424083": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-10-28T23:00:32+00:00",
-    "last_change_at": "2026-11-30T20:00:35+00:00",
+    "last_change_at": "2026-12-08T17:00:41+00:00",
     "last_in_stock_at": "2026-11-30T20:00:35+00:00",
     "last_restock_at": "2026-11-30T20:00:35+00:00",
     "restock_count": 1,
@@ -26039,10 +26039,10 @@
     "price_high_cents": 32800
   },
   "https://lokiresearch.com/secure/storeDetail.asp?id=7820057431698": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-09-01T20:00:28+00:00",
-    "last_change_at": "2026-11-30T20:00:35+00:00",
+    "last_change_at": "2026-12-08T17:00:41+00:00",
     "last_in_stock_at": "2026-11-30T20:00:35+00:00",
     "last_restock_at": "2026-11-30T20:00:35+00:00",
     "restock_count": 1,
