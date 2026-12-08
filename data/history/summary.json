@@ -8517,7 +8517,7 @@
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1422&virtuemart_category_id=135&Itemid=533": {
     "currently_in_stock": false,
     "status_current": "special_order",
-    "first_seen_at": "2026-06-11T19:00:52+00:00",
+    "first_seen_at": "2026-06-17T15:00:53+00:00",
     "last_change_at": "2026-11-09T17:02:11+00:00",
     "last_in_stock_at": "2026-10-21T19:00:51+00:00",
     "last_restock_at": "2026-10-21T19:00:51+00:00",
@@ -8556,9 +8556,9 @@
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1423&virtuemart_category_id=135&Itemid=533": {
     "currently_in_stock": false,
     "status_current": "special_order",
-    "first_seen_at": "2026-06-11T19:00:52+00:00",
+    "first_seen_at": "2026-06-17T15:00:53+00:00",
     "last_change_at": "2026-09-21T08:01:31+00:00",
-    "last_in_stock_at": "2026-06-11T19:00:52+00:00",
+    "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4749,
@@ -8634,9 +8634,9 @@
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1424&virtuemart_category_id=135&Itemid=533": {
     "currently_in_stock": false,
     "status_current": "special_order",
-    "first_seen_at": "2026-06-11T19:00:52+00:00",
+    "first_seen_at": "2026-06-17T15:00:53+00:00",
     "last_change_at": "2026-09-21T08:01:31+00:00",
-    "last_in_stock_at": "2026-06-11T19:00:52+00:00",
+    "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4749,
@@ -26067,7 +26067,7 @@
   "https://lokiresearch.com/secure/storeDetail.asp?id=31620052392598": {
     "currently_in_stock": true,
     "status_current": "in_stock",
-    "first_seen_at": "2026-06-11T19:00:31+00:00",
+    "first_seen_at": "2026-09-01T17:00:25+00:00",
     "last_change_at": "2026-11-30T20:00:35+00:00",
     "last_in_stock_at": "2026-11-30T20:00:35+00:00",
     "last_restock_at": "2026-11-30T20:00:35+00:00",
