@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T14:11:13+00:00",
+  "updated_at": "2026-12-09T15:07:31+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -9015,11 +9015,6 @@
     "https://www.buyrocketmotors.com/products/aerotech-g79w-14a-white-lightning-rms-29-120?variant=50855189479721": {
       "vendor_slug": "buyrocketmotors",
       "events": [
-        {
-          "t": "2026-06-12T15:01:46+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2944
-        },
         {
           "t": "2026-09-10T22:00:31+00:00",
           "status": "out_of_stock",
@@ -190301,11 +190296,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-12T15:04:44+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3899
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 3899
@@ -190321,11 +190311,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-12T15:04:45+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 3899
-        },
-        {
           "t": "2026-06-25T01:34:12+00:00",
           "status": "in_stock",
           "price_cents": 3899
@@ -190340,11 +190325,6 @@
     "https://wildmanrocketry.com/products/g73-7c": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-12T15:04:47+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3899
-        },
         {
           "t": "2026-07-01T21:00:30+00:00",
           "status": "out_of_stock",
