@@ -16146,11 +16146,11 @@
     "price_high_cents": 5219
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h13st-p-ntr-29mm-dms-hazmat-2029.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
-    "first_seen_at": "2026-05-31T04:25:16",
-    "last_change_at": "2026-05-31T04:25:16",
-    "last_in_stock_at": "2026-05-31T04:25:16",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
+    "first_seen_at": "2026-12-09T18:03:47+00:00",
+    "last_change_at": "2026-12-09T18:03:47+00:00",
+    "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 5219,
