@@ -25961,11 +25961,11 @@
     "price_high_cents": 11300
   },
   "https://lokiresearch.com/secure/storeDetail.asp?id=11620069285369": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
-    "first_seen_at": "2026-06-05T12:11:02+00:00",
-    "last_change_at": "2026-06-05T12:11:02+00:00",
-    "last_in_stock_at": "2026-06-05T12:11:02+00:00",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
+    "first_seen_at": "2026-12-09T23:05:40+00:00",
+    "last_change_at": "2026-12-09T23:05:40+00:00",
+    "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 15500,
