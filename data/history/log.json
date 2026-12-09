@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-09T21:09:54+00:00",
+  "updated_at": "2026-12-09T22:12:12+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -29676,8 +29676,8 @@
       "vendor_slug": "loki",
       "events": [
         {
-          "t": "2026-06-05T12:11:02+00:00",
-          "status": "in_stock",
+          "t": "2026-12-09T22:05:15+00:00",
+          "status": "out_of_stock",
           "price_cents": 7700
         }
       ]
@@ -29696,8 +29696,8 @@
       "vendor_slug": "loki",
       "events": [
         {
-          "t": "2026-06-05T12:11:02+00:00",
-          "status": "in_stock",
+          "t": "2026-12-09T22:05:15+00:00",
+          "status": "out_of_stock",
           "price_cents": 6200
         }
       ]
@@ -29761,8 +29761,8 @@
       "vendor_slug": "loki",
       "events": [
         {
-          "t": "2026-06-05T12:11:02+00:00",
-          "status": "in_stock",
+          "t": "2026-12-09T22:05:15+00:00",
+          "status": "out_of_stock",
           "price_cents": 9200
         }
       ]
@@ -29851,8 +29851,8 @@
       "vendor_slug": "loki",
       "events": [
         {
-          "t": "2026-06-05T12:11:02+00:00",
-          "status": "in_stock",
+          "t": "2026-12-09T22:05:15+00:00",
+          "status": "out_of_stock",
           "price_cents": 11900
         }
       ]
@@ -29968,6 +29968,11 @@
         {
           "t": "2026-09-29T16:00:37+00:00",
           "status": "in_stock",
+          "price_cents": 21000
+        },
+        {
+          "t": "2026-12-09T22:05:15+00:00",
+          "status": "out_of_stock",
           "price_cents": 21000
         }
       ]
