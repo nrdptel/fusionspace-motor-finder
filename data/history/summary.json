@@ -5319,7 +5319,7 @@
   "https://www.buyrocketmotors.com/products/aerotech-f32-blue-thunder-24-mm-single-use?variant=50855181812009": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-12T17:00:50+00:00",
+    "first_seen_at": "2026-09-11T19:00:34+00:00",
     "last_change_at": "2026-11-30T13:05:32+00:00",
     "last_in_stock_at": "2026-09-11T20:00:37+00:00",
     "last_restock_at": null,
@@ -5993,10 +5993,10 @@
     "price_high_cents": 4949
   },
   "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-f52-classic-29-mm-single-use-2-pack?variant=50855284474153": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-09-11T18:00:35+00:00",
-    "last_change_at": "2026-09-13T22:00:41+00:00",
+    "last_change_at": "2026-12-09T17:00:41+00:00",
     "last_in_stock_at": "2026-09-13T22:00:41+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -11065,13 +11065,13 @@
   "https://wildmanrocketry.com/products/j570w": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-12T17:07:25+00:00",
+    "first_seen_at": "2026-07-01T22:00:29+00:00",
     "last_change_at": "2026-11-29T05:00:38+00:00",
     "last_in_stock_at": "2026-11-28T12:00:36+00:00",
     "last_restock_at": "2026-11-28T12:00:36+00:00",
     "restock_count": 2,
     "price_current_cents": 12999,
-    "price_prev_cents": 11399,
+    "price_prev_cents": null,
     "price_low_cents": 12999,
     "price_high_cents": 12999
   },
