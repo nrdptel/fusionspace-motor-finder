@@ -3887,11 +3887,11 @@
     "price_high_cents": 1119999
   },
   "https://www.buyrocketmotors.com/products/aerotech-d13-white-lightning-rms-18-20-3-pack?variant=50855198589225": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
-    "first_seen_at": "2026-05-31T02:23:49",
-    "last_change_at": "2026-05-31T02:23:49",
-    "last_in_stock_at": "2026-05-31T02:23:49",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
+    "first_seen_at": "2026-12-09T00:00:34+00:00",
+    "last_change_at": "2026-12-09T00:00:34+00:00",
+    "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 2100,
