@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T16:10:44+00:00",
+  "updated_at": "2026-12-10T17:10:09+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -28935,11 +28935,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/6gxl-reloads/cesaroni-m1545-green3-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-13T17:02:39+00:00",
-          "status": "out_of_stock",
-          "price_cents": 67581
-        },
         {
           "t": "2026-12-03T18:02:57+00:00",
           "status": "out_of_stock",

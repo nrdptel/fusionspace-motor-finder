@@ -24832,13 +24832,13 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/6gxl-reloads/cesaroni-m1545-green3-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-13T17:02:39+00:00",
+    "first_seen_at": "2026-12-03T18:02:57+00:00",
     "last_change_at": "2026-12-03T18:02:57+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 60823,
-    "price_prev_cents": 67581,
+    "price_prev_cents": null,
     "price_low_cents": 60823,
     "price_high_cents": 60823
   },
