@@ -28,11 +28,11 @@
     ],
     "chronic": false,
     "count": 253.00000000000006,
-    "samples": 4649,
+    "samples": 4650,
     "stock": 0.0,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "amw": {
     "carry_window": [
@@ -63,11 +63,11 @@
     ],
     "chronic": false,
     "count": 255.00000000000006,
-    "samples": 4348,
-    "stock": 69.00003178381182,
+    "samples": 4349,
+    "stock": 69.00002383785886,
     "streak": 0,
-    "unmatched": 1.5440190843022114e-130,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "unmatched": 1.1580143132266585e-130,
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "balsa_machining": {
     "carry_window": [
@@ -98,11 +98,11 @@
     ],
     "chronic": false,
     "count": 204.0,
-    "samples": 4708,
+    "samples": 4709,
     "stock": 2.000000000000001,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "buyrocketmotors": {
     "carry_window": [
@@ -133,11 +133,11 @@
     ],
     "chronic": false,
     "count": 280.9999999999999,
-    "samples": 4618,
-    "stock": 61.010097942644926,
+    "samples": 4619,
+    "stock": 61.00757345698369,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "csrocketry": {
     "carry_window": [
@@ -167,12 +167,12 @@
       0
     ],
     "chronic": false,
-    "count": 534.0000002687815,
-    "samples": 4705,
-    "stock": 75.00000007465316,
+    "count": 534.0000002015861,
+    "samples": 4706,
+    "stock": 75.00000005598987,
     "streak": 0,
     "unmatched": 0.9999999999999998,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "erockets": {
     "carry_window": [
@@ -203,11 +203,11 @@
     ],
     "chronic": false,
     "count": 63.999999999999986,
-    "samples": 2886,
-    "stock": 21.13348388785524,
+    "samples": 2887,
+    "stock": 21.10011291589143,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "loki": {
     "carry_window": [
@@ -238,11 +238,11 @@
     ],
     "chronic": false,
     "count": 50.0,
-    "samples": 4733,
-    "stock": 24.267509308040317,
+    "samples": 4734,
+    "stock": 24.200631981030238,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "moto_joe": {
     "carry_window": [
@@ -269,7 +269,7 @@
       0,
       0,
       0,
-      0
+      1
     ],
     "chronic": false,
     "count": 527.9999999999998,
@@ -308,11 +308,11 @@
     ],
     "chronic": false,
     "count": 92.00000000000003,
-    "samples": 4289,
-    "stock": 60.00010045244372,
+    "samples": 4290,
+    "stock": 60.00007533933279,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "performancehobbies": {
     "carry_window": [
@@ -343,17 +343,16 @@
     ],
     "chronic": false,
     "count": 597.9999999999998,
-    "samples": 4732,
-    "stock": 52.99999998341047,
+    "samples": 4733,
+    "stock": 52.99999998755785,
     "streak": 0,
     "unmatched": 2.000000000000001,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   },
   "sirius": {
     "carry_window": [
       0,
       0,
-      0,
       1,
       0,
       0,
@@ -374,7 +373,8 @@
       0,
       0,
       0,
-      0
+      0,
+      1
     ],
     "chronic": false,
     "count": 305.9999999999999,
@@ -413,10 +413,10 @@
     ],
     "chronic": false,
     "count": 489.0000000000001,
-    "samples": 4544,
-    "stock": 87.00000000890077,
+    "samples": 4545,
+    "stock": 87.00000000667558,
     "streak": 0,
     "unmatched": 1.9999999999999996,
-    "updated_at": "2026-12-10T08:10:15+00:00"
+    "updated_at": "2026-12-10T09:31:39+00:00"
   }
 }
