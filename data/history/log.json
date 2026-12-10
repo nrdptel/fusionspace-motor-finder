@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-10T10:07:44+00:00",
+  "updated_at": "2026-12-10T11:07:30+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -166456,8 +166456,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:34+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:50+00:00",
+          "status": "unknown",
           "price_cents": 5500
         }
       ]
@@ -166516,8 +166516,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:35+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:51+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -166526,8 +166526,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:35+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:52+00:00",
+          "status": "unknown",
           "price_cents": 6300
         }
       ]
@@ -166556,8 +166556,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:36+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:52+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -166586,8 +166586,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:36+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:53+00:00",
+          "status": "unknown",
           "price_cents": 3100
         }
       ]
@@ -166626,8 +166626,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:37+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:53+00:00",
+          "status": "unknown",
           "price_cents": 3200
         }
       ]
@@ -166656,8 +166656,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:37+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:54+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -166876,8 +166876,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:34+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:51+00:00",
+          "status": "unknown",
           "price_cents": 6300
         }
       ]
@@ -181376,8 +181376,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:39+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:56+00:00",
+          "status": "unknown",
           "price_cents": 6500
         }
       ]
@@ -181561,8 +181561,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:38+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:54+00:00",
+          "status": "unknown",
           "price_cents": 5000
         }
       ]
@@ -181591,8 +181591,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:38+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:55+00:00",
+          "status": "unknown",
           "price_cents": 4700
         }
       ]
@@ -181636,8 +181636,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:39+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:55+00:00",
+          "status": "unknown",
           "price_cents": 5600
         }
       ]
@@ -181666,8 +181666,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:40+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:56+00:00",
+          "status": "unknown",
           "price_cents": 7000
         }
       ]
@@ -181706,8 +181706,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:40+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:57+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -181741,8 +181741,8 @@
       "vendor_slug": "moto_joe",
       "events": [
         {
-          "t": "2026-06-05T17:01:41+00:00",
-          "status": "out_of_stock",
+          "t": "2026-12-10T11:01:57+00:00",
+          "status": "unknown",
           "price_cents": 5000
         }
       ]
