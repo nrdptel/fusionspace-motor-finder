@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-11T03:07:39+00:00",
+  "updated_at": "2026-12-11T04:07:36+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -24445,11 +24445,6 @@
     "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g60-14a-red-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-14T04:02:19+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4607
-        },
         {
           "t": "2026-12-03T18:02:26+00:00",
           "status": "out_of_stock",

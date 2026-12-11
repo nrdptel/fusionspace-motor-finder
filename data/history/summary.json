@@ -19593,13 +19593,13 @@
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/1g-reloads/cesaroni-g60-14a-red-lightning-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-14T04:02:19+00:00",
+    "first_seen_at": "2026-12-03T18:02:26+00:00",
     "last_change_at": "2026-12-03T18:02:26+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4146,
-    "price_prev_cents": 4607,
+    "price_prev_cents": null,
     "price_low_cents": 4146,
     "price_high_cents": 4146
   },
