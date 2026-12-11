@@ -13195,10 +13195,10 @@
     "price_high_cents": 42299
   },
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1550&virtuemart_category_id=161&Itemid=533": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "special_order",
     "first_seen_at": "2026-09-21T01:01:50+00:00",
-    "last_change_at": "2026-09-21T01:01:50+00:00",
+    "last_change_at": "2026-12-11T20:01:17+00:00",
     "last_in_stock_at": "2026-09-21T01:01:50+00:00",
     "last_restock_at": null,
     "restock_count": 0,
