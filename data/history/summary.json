@@ -15745,13 +15745,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-economax-g74-6w-29mm-single-use-motor-2-pack-lq-1552.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-14T21:01:51+00:00",
+    "first_seen_at": "2026-07-03T19:27:00+00:00",
     "last_change_at": "2026-07-03T19:27:00+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 6174,
-    "price_prev_cents": 5509,
+    "price_prev_cents": null,
     "price_low_cents": 6174,
     "price_high_cents": 6174
   },
