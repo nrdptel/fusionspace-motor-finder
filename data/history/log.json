@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-12T19:07:31+00:00",
+  "updated_at": "2026-12-12T22:54:33+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -10420,11 +10420,6 @@
     "https://www.buyrocketmotors.com/products/aerotech-h210r-14a-redline?variant=50855045398825": {
       "vendor_slug": "buyrocketmotors",
       "events": [
-        {
-          "t": "2026-06-15T21:01:49+00:00",
-          "status": "in_stock",
-          "price_cents": 3989
-        },
         {
           "t": "2026-09-05T00:00:22+00:00",
           "status": "out_of_stock",
