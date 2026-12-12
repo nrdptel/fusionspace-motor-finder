@@ -23946,10 +23946,10 @@
     "price_high_cents": 32931
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-l1410-skidmark-rocket-motor.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-12-03T18:02:53+00:00",
-    "last_change_at": "2026-12-03T18:02:53+00:00",
+    "last_change_at": "2026-12-12T08:02:57+00:00",
     "last_in_stock_at": "2026-12-03T18:02:53+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -24050,10 +24050,10 @@
     "price_high_cents": 42865
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/5g-reloads/cesaroni-l395-mellow-rocket-motor.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-12-03T18:02:53+00:00",
-    "last_change_at": "2026-12-03T18:02:53+00:00",
+    "last_change_at": "2026-12-12T08:02:57+00:00",
     "last_in_stock_at": "2026-12-03T18:02:53+00:00",
     "last_restock_at": null,
     "restock_count": 0,
