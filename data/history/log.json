@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T21:07:49+00:00",
+  "updated_at": "2026-12-13T22:07:34+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -3863,6 +3863,11 @@
         {
           "t": "2026-12-12T03:02:12+00:00",
           "status": "in_stock_with_count",
+          "price_cents": 51799
+        },
+        {
+          "t": "2026-12-13T22:02:00+00:00",
+          "status": "out_of_stock",
           "price_cents": 51799
         }
       ]
@@ -22524,6 +22529,11 @@
           "t": "2026-12-13T18:04:56+00:00",
           "status": "in_stock",
           "price_cents": 10787
+        },
+        {
+          "t": "2026-12-13T22:04:53+00:00",
+          "status": "out_of_stock",
+          "price_cents": 10787
         }
       ]
     },
@@ -22588,6 +22598,11 @@
         {
           "t": "2026-12-13T18:05:00+00:00",
           "status": "in_stock",
+          "price_cents": 13310
+        },
+        {
+          "t": "2026-12-13T22:04:57+00:00",
+          "status": "out_of_stock",
           "price_cents": 13310
         }
       ]
