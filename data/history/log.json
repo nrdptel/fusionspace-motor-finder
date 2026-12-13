@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T16:07:27+00:00",
+  "updated_at": "2026-12-13T17:07:27+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -20579,6 +20579,11 @@
           "t": "2026-07-03T19:27:58+00:00",
           "status": "out_of_stock",
           "price_cents": 2740
+        },
+        {
+          "t": "2026-12-13T17:02:46+00:00",
+          "status": "in_stock",
+          "price_cents": 2740
         }
       ]
     },
@@ -20763,6 +20768,11 @@
         {
           "t": "2026-07-03T19:28:12+00:00",
           "status": "out_of_stock",
+          "price_cents": 2566
+        },
+        {
+          "t": "2026-12-13T17:03:00+00:00",
+          "status": "in_stock",
           "price_cents": 2566
         }
       ]
@@ -21046,8 +21056,8 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-05-31T04:24:59",
-          "status": "out_of_stock",
+          "t": "2026-12-13T17:03:21+00:00",
+          "status": "in_stock",
           "price_cents": 3704
         }
       ]
@@ -21068,6 +21078,11 @@
         {
           "t": "2026-07-03T19:28:32+00:00",
           "status": "out_of_stock",
+          "price_cents": 4179
+        },
+        {
+          "t": "2026-12-13T17:03:23+00:00",
+          "status": "in_stock",
           "price_cents": 4179
         }
       ]
@@ -21338,6 +21353,11 @@
         {
           "t": "2026-07-03T19:28:51+00:00",
           "status": "out_of_stock",
+          "price_cents": 6046
+        },
+        {
+          "t": "2026-12-13T17:03:43+00:00",
+          "status": "in_stock",
           "price_cents": 6046
         }
       ]
@@ -21649,6 +21669,11 @@
           "t": "2026-07-03T19:28:53+00:00",
           "status": "out_of_stock",
           "price_cents": 4769
+        },
+        {
+          "t": "2026-12-13T17:03:45+00:00",
+          "status": "in_stock",
+          "price_cents": 4769
         }
       ]
     },
@@ -21903,6 +21928,11 @@
         {
           "t": "2026-07-03T19:29:23+00:00",
           "status": "out_of_stock",
+          "price_cents": 5785
+        },
+        {
+          "t": "2026-12-13T17:04:14+00:00",
+          "status": "in_stock",
           "price_cents": 5785
         }
       ]
@@ -23448,6 +23478,11 @@
         {
           "t": "2026-07-03T19:31:28+00:00",
           "status": "out_of_stock",
+          "price_cents": 56375
+        },
+        {
+          "t": "2026-12-13T17:06:19+00:00",
+          "status": "in_stock",
           "price_cents": 56375
         }
       ]
