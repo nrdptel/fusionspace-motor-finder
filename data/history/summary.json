@@ -28912,10 +28912,10 @@
     "price_high_cents": 2599
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9079#F40-4W": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-27T18:00:34+00:00",
-    "last_change_at": "2026-09-17T18:00:36+00:00",
+    "last_change_at": "2026-12-13T04:52:49+00:00",
     "last_in_stock_at": "2026-09-17T18:00:36+00:00",
     "last_restock_at": "2026-09-17T18:00:36+00:00",
     "restock_count": 1,
@@ -28925,10 +28925,10 @@
     "price_high_cents": 2599
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9079#F40-7W": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-27T18:00:34+00:00",
-    "last_change_at": "2026-09-17T18:00:36+00:00",
+    "last_change_at": "2026-12-13T04:52:49+00:00",
     "last_in_stock_at": "2026-09-17T18:00:36+00:00",
     "last_restock_at": "2026-09-17T18:00:36+00:00",
     "restock_count": 1,
@@ -28938,10 +28938,10 @@
     "price_high_cents": 2599
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9079#F40-10W": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-27T18:00:34+00:00",
-    "last_change_at": "2026-09-17T18:00:36+00:00",
+    "last_change_at": "2026-12-13T04:52:49+00:00",
     "last_in_stock_at": "2026-09-17T18:00:36+00:00",
     "last_restock_at": "2026-09-17T18:00:36+00:00",
     "restock_count": 1,
@@ -29016,13 +29016,13 @@
     "price_high_cents": 4949
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=42#F42-4T%20Enerjet%20%282%20pack%29": {
-    "currently_in_stock": false,
-    "status_current": "out_of_stock",
+    "currently_in_stock": true,
+    "status_current": "in_stock",
     "first_seen_at": "2026-08-27T17:00:40+00:00",
-    "last_change_at": "2026-08-27T17:00:40+00:00",
-    "last_in_stock_at": null,
-    "last_restock_at": null,
-    "restock_count": 0,
+    "last_change_at": "2026-12-13T04:52:56+00:00",
+    "last_in_stock_at": "2026-12-13T04:52:56+00:00",
+    "last_restock_at": "2026-12-13T04:52:56+00:00",
+    "restock_count": 1,
     "price_current_cents": 4949,
     "price_prev_cents": null,
     "price_low_cents": 4949,
@@ -31135,10 +31135,10 @@
     "price_high_cents": 2949
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9079#G64-4W": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-27T18:00:34+00:00",
-    "last_change_at": "2026-08-27T18:00:34+00:00",
+    "last_change_at": "2026-12-13T04:52:49+00:00",
     "last_in_stock_at": "2026-08-27T18:00:34+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -31148,10 +31148,10 @@
     "price_high_cents": 2949
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9079#G64-7W": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-27T18:00:34+00:00",
-    "last_change_at": "2026-08-27T18:00:34+00:00",
+    "last_change_at": "2026-12-13T04:52:49+00:00",
     "last_in_stock_at": "2026-08-27T18:00:34+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -31161,10 +31161,10 @@
     "price_high_cents": 2949
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9079#G64-10W": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-27T18:00:34+00:00",
-    "last_change_at": "2026-08-27T18:00:34+00:00",
+    "last_change_at": "2026-12-13T04:52:49+00:00",
     "last_in_stock_at": "2026-08-27T18:00:34+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -31616,10 +31616,10 @@
     "price_high_cents": 2949
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9079#G76-4G": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-27T18:00:34+00:00",
-    "last_change_at": "2026-08-27T18:00:34+00:00",
+    "last_change_at": "2026-12-13T04:52:49+00:00",
     "last_in_stock_at": "2026-08-27T18:00:34+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -31629,10 +31629,10 @@
     "price_high_cents": 2949
   },
   "https://performancehobbies.com/secure/store.aspx?groupid=9079#G76-7G": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-08-27T18:00:34+00:00",
-    "last_change_at": "2026-08-27T18:00:34+00:00",
+    "last_change_at": "2026-12-13T04:52:49+00:00",
     "last_in_stock_at": "2026-08-27T18:00:34+00:00",
     "last_restock_at": null,
     "restock_count": 0,
