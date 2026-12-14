@@ -5852,11 +5852,11 @@
   "https://www.buyrocketmotors.com/products/aerotech-f50-blue-thunder-29-mm-single-use?variant=50855188758825": {
     "currently_in_stock": true,
     "status_current": "in_stock",
-    "first_seen_at": "2026-06-17T01:00:58+00:00",
+    "first_seen_at": "2026-09-11T20:00:37+00:00",
     "last_change_at": "2026-09-13T22:00:41+00:00",
     "last_in_stock_at": "2026-09-13T22:00:41+00:00",
-    "last_restock_at": "2026-09-11T20:00:37+00:00",
-    "restock_count": 1,
+    "last_restock_at": null,
+    "restock_count": 0,
     "price_current_cents": 4049,
     "price_prev_cents": 3037,
     "price_low_cents": 4049,
@@ -16484,10 +16484,10 @@
     "price_high_cents": 4769
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h45w-p-38mm-dms-hazmat-1511.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-03T19:29:03+00:00",
-    "last_change_at": "2026-10-05T17:04:22+00:00",
+    "last_change_at": "2026-12-14T01:04:02+00:00",
     "last_in_stock_at": "2026-10-05T17:04:22+00:00",
     "last_restock_at": "2026-10-05T17:04:22+00:00",
     "restock_count": 1,
