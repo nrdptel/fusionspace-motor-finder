@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T01:07:34+00:00",
+  "updated_at": "2026-12-14T02:07:49+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -18691,11 +18691,6 @@
       "vendor_slug": "amw",
       "events": [
         {
-          "t": "2026-06-17T02:01:12+00:00",
-          "status": "special_order",
-          "price_cents": 138300
-        },
-        {
           "t": "2026-09-21T01:01:51+00:00",
           "status": "special_order",
           "price_cents": 140800
@@ -18745,11 +18740,6 @@
     "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1553&virtuemart_category_id=162&Itemid=533": {
       "vendor_slug": "amw",
       "events": [
-        {
-          "t": "2026-06-17T02:01:12+00:00",
-          "status": "special_order",
-          "price_cents": 133700
-        },
         {
           "t": "2026-09-21T01:01:51+00:00",
           "status": "special_order",
@@ -18886,11 +18876,6 @@
       "vendor_slug": "amw",
       "events": [
         {
-          "t": "2026-06-17T02:01:12+00:00",
-          "status": "in_stock_with_count",
-          "price_cents": 126900
-        },
-        {
           "t": "2026-07-27T14:01:18+00:00",
           "status": "special_order",
           "price_cents": 126900
@@ -18955,11 +18940,6 @@
     "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1624&virtuemart_category_id=163&Itemid=533": {
       "vendor_slug": "amw",
       "events": [
-        {
-          "t": "2026-06-17T02:01:13+00:00",
-          "status": "special_order",
-          "price_cents": 206900
-        },
         {
           "t": "2026-09-21T01:01:52+00:00",
           "status": "special_order",
@@ -19491,11 +19471,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-17T02:01:18+00:00",
-          "status": "out_of_stock",
-          "price_cents": 6499
-        },
-        {
           "t": "2026-07-03T19:26:22+00:00",
           "status": "out_of_stock",
           "price_cents": 7279
@@ -19505,11 +19480,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-c3-4t-p-rms-rc-reload-kit-3-pack-1848.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-17T02:01:19+00:00",
-          "status": "out_of_stock",
-          "price_cents": 1899
-        },
         {
           "t": "2026-07-03T19:26:23+00:00",
           "status": "out_of_stock",
@@ -19596,11 +19566,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-17T02:01:26+00:00",
-          "status": "out_of_stock",
-          "price_cents": 8199
-        },
-        {
           "t": "2026-07-03T19:26:30+00:00",
           "status": "out_of_stock",
           "price_cents": 9299
@@ -19610,11 +19575,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-d2-3t-p-rms-rc-reload-kit-3-pack-1851.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-17T02:01:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2299
-        },
         {
           "t": "2026-07-03T19:26:31+00:00",
           "status": "out_of_stock",
@@ -19690,11 +19650,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-d7-rct-rms-rc-reload-kit-3-pack-1852.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-17T02:01:33+00:00",
-          "status": "in_stock",
-          "price_cents": 2899
-        },
         {
           "t": "2026-07-03T19:26:37+00:00",
           "status": "in_stock",
@@ -21310,11 +21265,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h130w-14a-rms-reload-kit-1698.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-17T02:03:40+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4001
-        },
         {
           "t": "2026-07-03T19:28:43+00:00",
           "status": "out_of_stock",
@@ -23405,11 +23355,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-l875dm-ps-75mm-dms-hazmat-1585.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-17T02:06:00+00:00",
-          "status": "in_stock",
-          "price_cents": 75999
-        },
         {
           "t": "2026-07-03T19:31:00+00:00",
           "status": "in_stock",
