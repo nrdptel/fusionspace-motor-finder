@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-14T06:07:31+00:00",
+  "updated_at": "2026-12-14T07:08:39+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -6945,11 +6945,6 @@
     "https://www.buyrocketmotors.com/products/enerjet-by-aerotech-f52-classic-29-mm-single-use-2-pack?variant=50855284539689": {
       "vendor_slug": "buyrocketmotors",
       "events": [
-        {
-          "t": "2026-06-17T07:04:03+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3300
-        },
         {
           "t": "2026-09-11T18:00:35+00:00",
           "status": "out_of_stock",
