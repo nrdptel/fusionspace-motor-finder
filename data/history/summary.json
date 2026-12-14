@@ -8985,13 +8985,13 @@
   "https://wildmanrocketry.com/products/h135w": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-17T00:04:56+00:00",
+    "first_seen_at": "2026-07-01T21:00:30+00:00",
     "last_change_at": "2026-11-29T05:00:38+00:00",
     "last_in_stock_at": "2026-11-28T12:00:36+00:00",
     "last_restock_at": "2026-11-28T12:00:36+00:00",
     "restock_count": 4,
     "price_current_cents": 5299,
-    "price_prev_cents": 4699,
+    "price_prev_cents": null,
     "price_low_cents": 5299,
     "price_high_cents": 5299
   },
@@ -11923,13 +11923,13 @@
   "https://wildmanrocketry.com/products/k540m": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-17T00:06:35+00:00",
+    "first_seen_at": "2026-07-01T22:00:29+00:00",
     "last_change_at": "2026-11-29T05:00:38+00:00",
     "last_in_stock_at": "2026-11-28T12:00:36+00:00",
     "last_restock_at": "2026-11-28T12:00:36+00:00",
     "restock_count": 2,
     "price_current_cents": 18899,
-    "price_prev_cents": 16799,
+    "price_prev_cents": null,
     "price_low_cents": 18899,
     "price_high_cents": 18899
   },

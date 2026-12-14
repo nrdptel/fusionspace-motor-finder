@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-13T23:07:27+00:00",
+  "updated_at": "2026-12-14T00:08:59+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -11116,11 +11116,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-06-17T00:04:56+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4699
-        },
-        {
           "t": "2026-07-01T21:00:30+00:00",
           "status": "out_of_stock",
           "price_cents": 5299
@@ -15945,11 +15940,6 @@
     "https://wildmanrocketry.com/products/k540m": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-06-17T00:06:35+00:00",
-          "status": "out_of_stock",
-          "price_cents": 16799
-        },
         {
           "t": "2026-07-01T22:00:29+00:00",
           "status": "out_of_stock",
