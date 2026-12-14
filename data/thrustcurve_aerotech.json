@@ -2448,7 +2448,7 @@
     "certOrg": "National Association of Rocketry",
     "commonName": "G80",
     "dataFiles": 4,
-    "delayAdjustable": false,
+    "delayAdjustable": true,
     "delays": "6,7,8,9,10,11,12,13,14",
     "designation": "G80T",
     "diameter": 29,
@@ -2466,7 +2466,7 @@
     "totImpulseNs": 136.6,
     "totalWeightG": 127.90000000000002,
     "type": "SU",
-    "updatedOn": "2021-01-19"
+    "updatedOn": "2026-12-14"
   },
   {
     "availability": "regular",
