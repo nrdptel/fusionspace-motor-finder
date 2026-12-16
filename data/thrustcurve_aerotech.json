@@ -651,7 +651,6 @@
     "availability": "OOP",
     "avgThrustN": 6,
     "burnTimeS": 6.67,
-    "caseInfo": "RMS 24/20-40 R/C",
     "certOrg": "National Association of Rocketry",
     "commonName": "E6",
     "dataFiles": 1,
@@ -671,7 +670,7 @@
     "sparky": false,
     "totImpulseNs": 40,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -1732,7 +1731,7 @@
     "commonName": "G101",
     "dataFiles": 1,
     "delayAdjustable": false,
-    "delays": "4,6,8,10,12,14",
+    "delays": "5,8,12",
     "designation": "G101T",
     "diameter": 29,
     "impulseClass": "G",
@@ -1747,7 +1746,7 @@
     "sparky": false,
     "totImpulseNs": 85,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -4791,7 +4790,7 @@
     "commonName": "J350",
     "dataFiles": 2,
     "delayAdjustable": false,
-    "delays": "4,6,8,10,12,14",
+    "delays": "6,10,14",
     "designation": "J350W-OLD",
     "diameter": 38,
     "impulseClass": "J",
@@ -4806,7 +4805,7 @@
     "sparky": false,
     "totImpulseNs": 697.4,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
