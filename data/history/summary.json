@@ -15849,13 +15849,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-g77-4r-single-use-motor-lq-265.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-19T02:03:17+00:00",
+    "first_seen_at": "2026-07-03T19:28:22+00:00",
     "last_change_at": "2026-07-03T19:28:22+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4179,
-    "price_prev_cents": 3704,
+    "price_prev_cents": null,
     "price_low_cents": 4179,
     "price_high_cents": 4179
   },
