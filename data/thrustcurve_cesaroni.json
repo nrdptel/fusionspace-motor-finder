@@ -3250,6 +3250,7 @@
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
+    "maxThrustN": 625.93,
     "motorId": "5f4294d200023100000001fb",
     "propInfo": "White Thunder",
     "propWeightG": 309,
@@ -3258,7 +3259,7 @@
     "totImpulseNs": 634.58,
     "totalWeightG": 598.1999999999999,
     "type": "reload",
-    "updatedOn": "2022-04-29"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -3626,6 +3627,7 @@
     "length": 236,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
+    "maxThrustN": 321.1,
     "motorId": "5f4294d20002310000000100",
     "propInfo": "Smoky Sam",
     "propWeightG": 512,
@@ -3634,7 +3636,7 @@
     "totImpulseNs": 716.5,
     "totalWeightG": 954,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",

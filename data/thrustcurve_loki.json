@@ -160,6 +160,7 @@
     "length": 177,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
+    "maxThrustN": 150,
     "motorId": "5f4294d20002310000000250",
     "nozzleExitDiameter": 16,
     "propInfo": "Spitfire",
@@ -169,7 +170,7 @@
     "totImpulseNs": 200,
     "totalWeightG": 335,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -329,6 +330,7 @@
     "length": 292,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
+    "maxThrustN": 500,
     "motorId": "5f4294d200023100000002ac",
     "nozzleExitDiameter": 19.81,
     "propInfo": "Spitfire",
@@ -338,7 +340,7 @@
     "totImpulseNs": 408.58,
     "totalWeightG": 540,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -529,6 +531,7 @@
     "length": 406,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
+    "maxThrustN": 543.103,
     "motorId": "5f4294d20002310000000259",
     "nozzleExitDiameter": 19.81,
     "propInfo": "Spitfire",
@@ -538,7 +541,7 @@
     "totImpulseNs": 650,
     "totalWeightG": 752,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -1512,6 +1515,7 @@
     "length": 785,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
+    "maxThrustN": 3017.24,
     "motorId": "5f4294d2000231000000024f",
     "nozzleExitDiameter": 46.18,
     "propInfo": "Loki Blue",
@@ -1521,7 +1525,7 @@
     "totImpulseNs": 6502,
     "totalWeightG": 5530,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",

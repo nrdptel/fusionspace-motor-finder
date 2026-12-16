@@ -231,32 +231,6 @@
   },
   {
     "availability": "regular",
-    "avgThrustN": 21.66,
-    "burnTimeS": 0.89,
-    "certOrg": "Tripoli Rocketry Association, Inc.",
-    "commonName": "D22",
-    "dataFiles": 2,
-    "delayAdjustable": false,
-    "delays": "4,6,7,8,10",
-    "designation": "D22W",
-    "diameter": 24,
-    "impulseClass": "D",
-    "length": 86.7,
-    "manufacturer": "AeroTech",
-    "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 27.58,
-    "motorId": "60159ce4b94d0e00040a8402",
-    "propInfo": "White Lightning",
-    "propWeightG": 12,
-    "source_url": "https://www.thrustcurve.org/motors/AeroTech/D22W/",
-    "sparky": false,
-    "totImpulseNs": 19.33,
-    "totalWeightG": 37.5,
-    "type": "SU",
-    "updatedOn": "2025-07-23"
-  },
-  {
-    "availability": "regular",
     "avgThrustN": 20.84,
     "burnTimeS": 0.94,
     "certOrg": "National Association of Rocketry",
@@ -281,32 +255,6 @@
     "totalWeightG": 25,
     "type": "SU",
     "updatedOn": "2019-04-17"
-  },
-  {
-    "availability": "regular",
-    "avgThrustN": 23.5,
-    "burnTimeS": 1.18,
-    "certOrg": "Tripoli Rocketry Association, Inc.",
-    "commonName": "E26",
-    "dataFiles": 2,
-    "delayAdjustable": false,
-    "delays": "4,6,7,8,10",
-    "designation": "E26W",
-    "diameter": 24,
-    "impulseClass": "E",
-    "length": 87.7,
-    "manufacturer": "AeroTech",
-    "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 27.89,
-    "motorId": "60159d7db94d0e00040a8404",
-    "propInfo": "White Lightning",
-    "propWeightG": 18.3,
-    "source_url": "https://www.thrustcurve.org/motors/AeroTech/E26W/",
-    "sparky": false,
-    "totImpulseNs": 27.85,
-    "totalWeightG": 44,
-    "type": "SU",
-    "updatedOn": "2021-01-30"
   },
   {
     "availability": "regular",
@@ -2553,7 +2501,7 @@
     "dataFiles": 2,
     "delayAdjustable": false,
     "delays": "P",
-    "designation": "G11",
+    "designation": "G11ST",
     "diameter": 29,
     "impulseClass": "G",
     "length": 152.4,
@@ -2563,12 +2511,12 @@
     "motorId": "5f4294d20002310000000463",
     "propInfo": "Super Thunder",
     "propWeightG": 82,
-    "source_url": "https://www.thrustcurve.org/motors/AeroTech/G11/",
+    "source_url": "https://www.thrustcurve.org/motors/AeroTech/G11ST/",
     "sparky": false,
     "totImpulseNs": 139,
     "totalWeightG": 153.7,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -3882,6 +3830,7 @@
     "length": 156,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 164.7,
     "motorId": "5f4294d200023100000001eb",
     "nozzleExitDiameter": 11.13,
     "propInfo": "Black Max",
@@ -3891,7 +3840,7 @@
     "totImpulseNs": 361,
     "totalWeightG": 566,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -4103,6 +4052,7 @@
     "length": 156,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 166.9,
     "motorId": "5f4294d200023100000001e7",
     "nozzleExitDiameter": 11.13,
     "propInfo": "White Lightning",
@@ -4112,7 +4062,7 @@
     "totImpulseNs": 412,
     "totalWeightG": 545,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -5096,6 +5046,7 @@
     "length": 230,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 376,
     "motorId": "5f4294d20002310000000106",
     "nozzleExitDiameter": 18.51,
     "nozzleInfo": "Medusa: center + 2 outer open",
@@ -5106,7 +5057,7 @@
     "totImpulseNs": 763.3,
     "totalWeightG": 851.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -5515,6 +5466,7 @@
     "length": 314,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 667,
     "motorId": "5f4294d20002310000000124",
     "nozzleExitDiameter": 20.82,
     "nozzleInfo": "Medusa: center + 3 outer open",
@@ -5525,7 +5477,7 @@
     "totImpulseNs": 1161,
     "totalWeightG": 1084.16,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -6288,6 +6240,7 @@
     "length": 579,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 1303.7,
     "motorId": "5f4294d200023100000001ef",
     "nozzleExitDiameter": 31.75,
     "propInfo": "Black Max",
@@ -6297,7 +6250,7 @@
     "totImpulseNs": 2120,
     "totalWeightG": 2223,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -6825,10 +6778,10 @@
     "propWeightG": 1796,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L339N/",
     "sparky": false,
-    "totImpulseNs": 3042.9,
+    "totImpulseNs": 2792.84,
     "totalWeightG": 3210,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -7015,6 +6968,7 @@
     "length": 665,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 1054.5,
     "motorId": "5f4294d200023100000003c8",
     "nozzleExitDiameter": 47.63,
     "propInfo": "Dark Matter",
@@ -7024,7 +6978,7 @@
     "totImpulseNs": 3868,
     "totalWeightG": 4724,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -7070,6 +7024,7 @@
     "length": 530,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 1649.8,
     "motorId": "5f4294d20002310000000258",
     "nozzleExitDiameter": 47.63,
     "propInfo": "Mojave Green",
@@ -7079,7 +7034,7 @@
     "totImpulseNs": 3949,
     "totalWeightG": 3879,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -7404,6 +7359,7 @@
     "length": 681,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 3101.7,
     "motorId": "5f4294d2000231000000024b",
     "nozzleExitDiameter": 47.63,
     "propInfo": "Mojave Green",
@@ -7413,7 +7369,7 @@
     "totImpulseNs": 5104,
     "totalWeightG": 4783,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -7486,6 +7442,7 @@
     "length": 681,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 1716.5,
     "motorId": "5f4294d2000231000000024c",
     "nozzleExitDiameter": 47.63,
     "propInfo": "Mojave Green",
@@ -7495,7 +7452,7 @@
     "totImpulseNs": 5220,
     "totalWeightG": 4896,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -7983,6 +7940,7 @@
     "length": 598,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 2968.1,
     "motorId": "5f4294d20002310000000213",
     "nozzleExitDiameter": 44.45,
     "propInfo": "Mojave Green",
@@ -7992,7 +7950,7 @@
     "totImpulseNs": 7802,
     "totalWeightG": 6918,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-16"
   },
   {
     "availability": "regular",
@@ -8166,6 +8124,34 @@
   },
   {
     "availability": "regular",
+    "avgThrustN": 2716.9,
+    "burnTimeS": 3.8,
+    "caseInfo": "RMS-75/10240",
+    "certOrg": "Tripoli Rocketry Association, Inc.",
+    "commonName": "N2700",
+    "dataFiles": 3,
+    "delayAdjustable": false,
+    "delays": "P",
+    "designation": "N2700W-PS",
+    "diameter": 75,
+    "impulseClass": "N",
+    "length": 1232.5,
+    "manufacturer": "AeroTech",
+    "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 4624.6,
+    "motorId": "6623cf91f873440002ac6a28",
+    "nozzleExitDiameter": 47.63,
+    "propInfo": "White Lightning",
+    "propWeightG": 5275,
+    "source_url": "https://www.thrustcurve.org/motors/AeroTech/N2700W-PS/",
+    "sparky": false,
+    "totImpulseNs": 10322,
+    "totalWeightG": 9058.199999999999,
+    "type": "reload",
+    "updatedOn": "2026-12-16"
+  },
+  {
+    "availability": "regular",
     "avgThrustN": 3121,
     "burnTimeS": 3.31,
     "certOrg": "Tripoli Rocketry Association, Inc.",
@@ -8217,34 +8203,6 @@
     "totalWeightG": 8988.22,
     "type": "reload",
     "updatedOn": "2021-06-13"
-  },
-  {
-    "availability": "regular",
-    "avgThrustN": 2692.6,
-    "burnTimeS": 3.8,
-    "caseInfo": "RMS-75/10240",
-    "certOrg": "Tripoli Rocketry Association, Inc.",
-    "commonName": "N2700",
-    "dataFiles": 3,
-    "delayAdjustable": false,
-    "delays": "P",
-    "designation": "N2700W-PS",
-    "diameter": 75,
-    "impulseClass": "N",
-    "length": 1232.5,
-    "manufacturer": "AeroTech",
-    "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 5553.5,
-    "motorId": "6623cf91f873440002ac6a28",
-    "nozzleExitDiameter": 47.63,
-    "propInfo": "White Lightning",
-    "propWeightG": 5275,
-    "source_url": "https://www.thrustcurve.org/motors/AeroTech/N2700W-PS/",
-    "sparky": false,
-    "totImpulseNs": 10637,
-    "totalWeightG": 9058.199999999999,
-    "type": "reload",
-    "updatedOn": "2025-04-14"
   },
   {
     "availability": "regular",
