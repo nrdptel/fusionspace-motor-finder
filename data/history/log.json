@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-16T13:07:27+00:00",
+  "updated_at": "2026-12-16T14:07:56+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -21210,11 +21210,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h123w-14a-rms-reload-kit-hazmat-1556.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-19T14:03:31+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3914
-        },
         {
           "t": "2026-07-03T19:28:41+00:00",
           "status": "out_of_stock",
@@ -201761,11 +201756,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2799
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 3149
@@ -201775,11 +201765,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-18-20-d13w-white-lightning-model-rocket-motor-reload-kit-3-pack?variant=49177152553258": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -201796,11 +201781,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2799
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 3149
@@ -201810,11 +201790,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-d15t-blue-thunder-model-rocket-motor-reload-kit-3-pack": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3099
-        },
         {
           "t": "2026-11-11T19:00:35+00:00",
           "status": "out_of_stock",
@@ -201826,11 +201801,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2799
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 3149
@@ -201840,11 +201810,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-18-20-d24t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=49546794795306": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -201860,11 +201825,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-18-20-d24t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=51462096945450": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -201886,11 +201846,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 1999
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2249
@@ -201900,11 +201855,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-e16w-white-lightning-model-rocket-motor-reload-kit?variant=49273895321898": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 1999
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -201916,11 +201866,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4299
@@ -201930,11 +201875,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-e18w-white-lightning-model-rocket-motor-reload-kit-3-pack?variant=49177134367018": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -201946,11 +201886,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3399
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 3849
@@ -201960,11 +201895,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-e20-white-lightning-24mm-single-use-model-rocket-motor-2-pack?variant=50788021371178": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3399
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
@@ -201981,11 +201911,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 1999
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2249
@@ -201995,11 +201920,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-e23t-blue-thunder-model-rocket-motor-reload-kit?variant=49273895944490": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 1999
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202041,11 +201961,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4299
@@ -202055,11 +201970,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-e28t-blue-thunder-model-rocket-motor-reload-kit-3-pack?variant=51462111035690": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
@@ -202076,11 +201986,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3399
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 3849
@@ -202096,11 +202001,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3399
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 3849
@@ -202110,11 +202010,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-f12-5j-black-jack-model-rocket-motor-reload-kit-3-pack": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4299
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202126,11 +202021,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4949
@@ -202141,11 +202031,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4949
@@ -202155,11 +202040,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-f23fj-black-max-model-29mm-single-use-rocket-motor-2-pack?variant=49177034588458": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
@@ -202175,11 +202055,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-f23fj-black-max-model-29mm-single-use-rocket-motor-2-pack?variant=50429365616938": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
@@ -202211,11 +202086,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4299
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4849
@@ -202225,11 +202095,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-40-f24w-white-thunder-model-rocket-motor-reload-kit-3-pack?variant=49177140592938": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4299
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202256,11 +202121,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4949
@@ -202270,11 +202130,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-f27r-redline-model-29mm-single-use-rocket-motor-2-pack?variant=49236815675690": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
@@ -202291,11 +202146,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2549
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2899
@@ -202305,11 +202155,6 @@
     "https://newcenturyrocketry.shop/products/enerjet-by-aerotech-f30fj-classic-rocket-motor?variant=48389131600170": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2549
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202326,11 +202171,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2549
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2899
@@ -202341,11 +202181,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2549
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2899
@@ -202355,11 +202190,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-f32t-blue-thunder-24mm-single-use-model-rocket-motor?variant=51459025174826": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2549
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202376,11 +202206,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2549
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2899
@@ -202390,11 +202215,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f35w-white-lightning-model-rocket-motor-reload-kit-2-pack?variant=49177038029098": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202410,11 +202230,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f35w-white-lightning-model-rocket-motor-reload-kit-2-pack?variant=49273907282218": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202440,11 +202255,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f35w-white-lightning-model-rocket-motor-reload-kit-2-pack?variant=49273907314986": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202501,11 +202311,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-09-15T21:00:40+00:00",
           "status": "in_stock",
           "price_cents": 4399
@@ -202531,11 +202336,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3899
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 4399
@@ -202551,11 +202351,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3899
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4399
@@ -202570,11 +202365,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f51-10nt-new-blue-thunder-model-rocket-motor-reload-kit-2-pack": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202621,11 +202411,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-09-12T19:00:35+00:00",
           "status": "out_of_stock",
           "price_cents": 4399
@@ -202635,11 +202420,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f62-10fj-fast-black-jack-model-rocket-motor-reload-kit-2-pack": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202656,11 +202436,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2599
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 2949
@@ -202675,11 +202450,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-24-60-f63-10r-redline-model-rocket-motor-reload-kit-2-pak": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202696,11 +202466,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4949
@@ -202710,11 +202475,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-f67-6w-white-lightning-rocket-motor?variant=47851989991722": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202731,11 +202491,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4949
@@ -202745,11 +202500,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-100-g104t-14a-blue-thunder-model-rocket-motor-reload-kit": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
@@ -202766,11 +202516,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2599
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 2949
@@ -202786,11 +202531,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2599
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 2949
@@ -202805,11 +202545,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g53fj-black-max-model-rocket-motor-reload-kit?variant=49177164349738": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2599
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202831,11 +202566,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2799
-        },
-        {
           "t": "2026-06-25T12:00:27+00:00",
           "status": "out_of_stock",
           "price_cents": 2799
@@ -202851,11 +202581,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2599
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2949
@@ -202865,11 +202590,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g64w-white-lightning-model-rocket-motor-reload-kit?variant=49177132237098": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2599
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202881,11 +202601,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2599
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2949
@@ -202895,11 +202610,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g76g-mojave-green-model-rocket-motor-reload-kit?variant=49177038618922": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2599
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
@@ -202916,11 +202626,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2599
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 2949
@@ -202930,11 +202635,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-40-120-g76g-mojave-green-model-rocket-motor-reload-kit?variant=49273897451818": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 2599
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -202956,11 +202656,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3099
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 3499
@@ -202976,11 +202671,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4299
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4399
@@ -202990,11 +202680,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-g77r-redline-29mm-single-use-model-rocket-motor?variant=51461994053930": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4299
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
@@ -203010,11 +202695,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-g77r-redline-29mm-single-use-model-rocket-motor?variant=51461994086698": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4299
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -203036,11 +202716,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4299
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4399
@@ -203051,11 +202726,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4299
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4399
@@ -203065,11 +202735,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-g78g-mojave-green-29mm-single-use-model-rocket-motor?variant=51461995921706": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4299
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -203091,11 +202756,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3099
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 3499
@@ -203105,11 +202765,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-180-h128w-14a-white-lightning-model-rocket-motor-reload-kit": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 3499
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -203126,11 +202781,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4599
-        },
-        {
           "t": "2026-07-16T21:00:29+00:00",
           "status": "out_of_stock",
           "price_cents": 5049
@@ -203146,11 +202796,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3499
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 3949
@@ -203160,11 +202805,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-240-h180w-14a-white-lightning-model-rocket-motor-reload-kit": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4199
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -203176,11 +202816,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4199
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
           "price_cents": 4749
@@ -203190,11 +202825,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-240-h220t-14a-blue-thunder-model-rocket-motor-reload-kit-requires-fsd": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4799
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -203206,11 +202836,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3499
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 3949
@@ -203220,11 +202845,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-29-240-h250g-14a-mojave-green-model-rocket-motor-reload-kit-requires-fsd": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 4199
-        },
         {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "in_stock",
@@ -203241,11 +202861,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5199
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 5849
@@ -203255,11 +202870,6 @@
     "https://newcenturyrocketry.shop/products/aerotech-rms-38-360-i180w-14a-white-lightning-model-rocket-motor-reload-kit": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "in_stock",
-          "price_cents": 6299
-        },
         {
           "t": "2026-08-29T20:00:27+00:00",
           "status": "out_of_stock",
@@ -203276,11 +202886,6 @@
       "vendor_slug": "newcenturyrocketry",
       "events": [
         {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5899
-        },
-        {
           "t": "2026-07-16T02:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 6649
@@ -203290,11 +202895,6 @@
     "https://newcenturyrocketry.shop/products/54mm-forward-closure-bulkhead-plug-for-j99n-p-54-852-reload": {
       "vendor_slug": "newcenturyrocketry",
       "events": [
-        {
-          "t": "2026-06-19T14:00:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 2599
-        },
         {
           "t": "2026-07-16T21:00:29+00:00",
           "status": "out_of_stock",
