@@ -8112,10 +8112,10 @@
     "price_high_cents": 5049
   },
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1433&virtuemart_category_id=138&Itemid=533": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "special_order",
     "first_seen_at": "2026-09-20T23:00:54+00:00",
-    "last_change_at": "2026-09-21T00:00:53+00:00",
+    "last_change_at": "2026-12-17T22:00:58+00:00",
     "last_in_stock_at": "2026-09-21T00:00:53+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -8437,10 +8437,10 @@
     "price_high_cents": 5889
   },
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1439&virtuemart_category_id=139&Itemid=533": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "special_order",
     "first_seen_at": "2026-09-20T23:00:55+00:00",
-    "last_change_at": "2026-11-04T16:00:57+00:00",
+    "last_change_at": "2026-12-17T22:00:59+00:00",
     "last_in_stock_at": "2026-11-04T16:00:57+00:00",
     "last_restock_at": "2026-11-04T16:00:57+00:00",
     "restock_count": 2,
@@ -8476,10 +8476,10 @@
     "price_high_cents": 6849
   },
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1440&virtuemart_category_id=139&Itemid=533": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "special_order",
     "first_seen_at": "2026-11-01T21:00:51+00:00",
-    "last_change_at": "2026-11-01T21:00:51+00:00",
+    "last_change_at": "2026-12-17T22:00:59+00:00",
     "last_in_stock_at": "2026-11-01T21:00:51+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -8710,10 +8710,10 @@
     "price_high_cents": 4274
   },
   "https://cart.amwprox.com/index.php?option=com_virtuemart&view=productdetails&virtuemart_product_id=1436&virtuemart_category_id=138&Itemid=533": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "special_order",
     "first_seen_at": "2026-09-20T23:00:54+00:00",
-    "last_change_at": "2026-09-21T00:00:53+00:00",
+    "last_change_at": "2026-12-17T22:00:58+00:00",
     "last_in_stock_at": "2026-09-21T00:00:53+00:00",
     "last_restock_at": null,
     "restock_count": 0,
