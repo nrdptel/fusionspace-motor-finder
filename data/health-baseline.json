@@ -28,11 +28,11 @@
     ],
     "chronic": false,
     "count": 253.00000000000006,
-    "samples": 4833,
+    "samples": 4834,
     "stock": 0.0,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "amw": {
     "carry_window": [
@@ -63,11 +63,11 @@
     ],
     "chronic": false,
     "count": 254.00000000000006,
-    "samples": 4532,
-    "stock": 62.22144870699483,
+    "samples": 4533,
+    "stock": 62.16608653024612,
     "streak": 0,
-    "unmatched": 1.584619981950862e-153,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "unmatched": 1.1884649864631465e-153,
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "balsa_machining": {
     "carry_window": [
@@ -98,11 +98,11 @@
     ],
     "chronic": false,
     "count": 204.0,
-    "samples": 4891,
-    "stock": 1.0000000000042713,
+    "samples": 4892,
+    "stock": 1.0000000000032034,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "buyrocketmotors": {
     "carry_window": [
@@ -133,11 +133,11 @@
     ],
     "chronic": false,
     "count": 280.9999999999999,
-    "samples": 4802,
-    "stock": 59.000000000024,
+    "samples": 4803,
+    "stock": 59.000000000018005,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "csrocketry": {
     "carry_window": [
@@ -168,11 +168,11 @@
     ],
     "chronic": false,
     "count": 534.0000000000002,
-    "samples": 4887,
-    "stock": 89.0000015215798,
+    "samples": 4888,
+    "stock": 89.00000114118485,
     "streak": 0,
     "unmatched": 0.9999999999999998,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "erockets": {
     "carry_window": [
@@ -203,11 +203,11 @@
     ],
     "chronic": false,
     "count": 63.999999999999986,
-    "samples": 3070,
-    "stock": 20.000000000042665,
+    "samples": 3071,
+    "stock": 20.000000000032,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "loki": {
     "carry_window": [
@@ -238,11 +238,11 @@
     ],
     "chronic": false,
     "count": 50.0,
-    "samples": 4917,
-    "stock": 22.000000000004274,
+    "samples": 4918,
+    "stock": 22.000000000003205,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "moto_joe": {
     "carry_window": [
@@ -256,7 +256,6 @@
       0,
       0,
       0,
-      0,
       1,
       0,
       0,
@@ -269,7 +268,8 @@
       0,
       0,
       0,
-      0
+      0,
+      1
     ],
     "chronic": false,
     "count": 527.9999999999998,
@@ -308,11 +308,11 @@
     ],
     "chronic": false,
     "count": 92.00000000000003,
-    "samples": 4473,
-    "stock": 59.00001005658516,
+    "samples": 4474,
+    "stock": 59.00000754243887,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "performancehobbies": {
     "carry_window": [
@@ -343,15 +343,14 @@
     ],
     "chronic": false,
     "count": 597.9999999999998,
-    "samples": 4915,
-    "stock": 46.99999996810844,
+    "samples": 4916,
+    "stock": 46.99999997608133,
     "streak": 0,
     "unmatched": 2.000000000000001,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   },
   "sirius": {
     "carry_window": [
-      1,
       0,
       0,
       0,
@@ -374,7 +373,8 @@
       0,
       0,
       0,
-      0
+      0,
+      1
     ],
     "chronic": false,
     "count": 305.9999999999999,
@@ -412,11 +412,11 @@
       0
     ],
     "chronic": false,
-    "count": 484.00002121310933,
-    "samples": 4728,
-    "stock": 83.00001697048745,
+    "count": 484.000015909832,
+    "samples": 4729,
+    "stock": 83.0000127278656,
     "streak": 0,
     "unmatched": 1.9999999999999996,
-    "updated_at": "2026-12-18T11:10:20+00:00"
+    "updated_at": "2026-12-18T12:04:30+00:00"
   }
 }
