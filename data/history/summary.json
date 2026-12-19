@@ -8164,10 +8164,10 @@
     "price_high_cents": 3949
   },
   "https://www.buyrocketmotors.com/products/aerotech-h130w-14a-white-lightning?variant=50855192035625": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-11-10T03:00:36+00:00",
-    "last_change_at": "2026-11-10T03:00:36+00:00",
+    "last_change_at": "2026-12-19T08:00:43+00:00",
     "last_in_stock_at": "2026-11-10T03:00:36+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -8463,10 +8463,10 @@
     "price_high_cents": 6949
   },
   "https://www.buyrocketmotors.com/products/aerotech-h178dm-14a-metalstorm-dark-matter?variant=50855057391913": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-11-10T03:00:36+00:00",
-    "last_change_at": "2026-11-10T03:00:36+00:00",
+    "last_change_at": "2026-12-19T08:00:43+00:00",
     "last_in_stock_at": "2026-11-10T03:00:36+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -9932,10 +9932,10 @@
     "price_high_cents": 10099
   },
   "https://www.buyrocketmotors.com/products/aerotech-i327dm-14a-metalstorm-dark-matter?variant=50855064633641": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-11-10T03:00:36+00:00",
-    "last_change_at": "2026-11-10T03:00:36+00:00",
+    "last_change_at": "2026-12-19T08:00:43+00:00",
     "last_in_stock_at": "2026-11-10T03:00:36+00:00",
     "last_restock_at": null,
     "restock_count": 0,
