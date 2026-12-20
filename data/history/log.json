@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T20:07:59+00:00",
+  "updated_at": "2026-12-20T21:30:37+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -31774,6 +31774,11 @@
           "t": "2026-12-20T15:01:59+00:00",
           "status": "out_of_stock",
           "price_cents": 1900
+        },
+        {
+          "t": "2026-12-20T21:01:48+00:00",
+          "status": "unknown",
+          "price_cents": 1900
         }
       ]
     },
@@ -32778,6 +32783,11 @@
         {
           "t": "2026-12-20T15:01:59+00:00",
           "status": "out_of_stock",
+          "price_cents": 2300
+        },
+        {
+          "t": "2026-12-20T21:01:48+00:00",
+          "status": "unknown",
           "price_cents": 2300
         }
       ]
@@ -33834,6 +33844,11 @@
           "t": "2026-12-20T15:02:00+00:00",
           "status": "out_of_stock",
           "price_cents": 1900
+        },
+        {
+          "t": "2026-12-20T21:01:49+00:00",
+          "status": "unknown",
+          "price_cents": 1900
         }
       ]
     },
@@ -34848,6 +34863,11 @@
         {
           "t": "2026-12-20T15:02:00+00:00",
           "status": "out_of_stock",
+          "price_cents": 1800
+        },
+        {
+          "t": "2026-12-20T21:01:49+00:00",
+          "status": "unknown",
           "price_cents": 1800
         }
       ]
@@ -35874,6 +35894,11 @@
           "t": "2026-12-20T15:02:01+00:00",
           "status": "out_of_stock",
           "price_cents": 1899
+        },
+        {
+          "t": "2026-12-20T21:01:50+00:00",
+          "status": "unknown",
+          "price_cents": 1899
         }
       ]
     },
@@ -36878,6 +36903,11 @@
         {
           "t": "2026-12-20T15:02:01+00:00",
           "status": "in_stock_with_count",
+          "price_cents": 2300
+        },
+        {
+          "t": "2026-12-20T21:01:50+00:00",
+          "status": "unknown",
           "price_cents": 2300
         }
       ]
@@ -39469,6 +39499,11 @@
           "t": "2026-12-20T15:02:02+00:00",
           "status": "out_of_stock",
           "price_cents": 2900
+        },
+        {
+          "t": "2026-12-20T21:01:51+00:00",
+          "status": "unknown",
+          "price_cents": 2900
         }
       ]
     },
@@ -40484,6 +40519,11 @@
           "t": "2026-12-20T15:02:02+00:00",
           "status": "out_of_stock",
           "price_cents": 2300
+        },
+        {
+          "t": "2026-12-20T21:01:51+00:00",
+          "status": "unknown",
+          "price_cents": 2300
         }
       ]
     },
@@ -41498,6 +41538,11 @@
         {
           "t": "2026-12-20T15:02:03+00:00",
           "status": "out_of_stock",
+          "price_cents": 3500
+        },
+        {
+          "t": "2026-12-20T21:01:52+00:00",
+          "status": "unknown",
           "price_cents": 3500
         }
       ]
@@ -42544,6 +42589,11 @@
           "t": "2026-12-20T15:02:03+00:00",
           "status": "out_of_stock",
           "price_cents": 1199
+        },
+        {
+          "t": "2026-12-20T21:01:52+00:00",
+          "status": "unknown",
+          "price_cents": 1199
         }
       ]
     },
@@ -43548,6 +43598,11 @@
         {
           "t": "2026-12-20T15:02:04+00:00",
           "status": "out_of_stock",
+          "price_cents": 1500
+        },
+        {
+          "t": "2026-12-20T21:01:53+00:00",
+          "status": "unknown",
           "price_cents": 1500
         }
       ]
@@ -44594,6 +44649,11 @@
           "t": "2026-12-20T15:02:04+00:00",
           "status": "out_of_stock",
           "price_cents": 2599
+        },
+        {
+          "t": "2026-12-20T21:01:53+00:00",
+          "status": "unknown",
+          "price_cents": 2599
         }
       ]
     },
@@ -45598,6 +45658,11 @@
         {
           "t": "2026-12-20T15:02:05+00:00",
           "status": "out_of_stock",
+          "price_cents": 2900
+        },
+        {
+          "t": "2026-12-20T21:01:54+00:00",
+          "status": "unknown",
           "price_cents": 2900
         }
       ]
@@ -46644,6 +46709,11 @@
           "t": "2026-12-20T15:02:05+00:00",
           "status": "out_of_stock",
           "price_cents": 2500
+        },
+        {
+          "t": "2026-12-20T21:01:54+00:00",
+          "status": "unknown",
+          "price_cents": 2500
         }
       ]
     },
@@ -47648,6 +47718,11 @@
         {
           "t": "2026-12-20T15:02:06+00:00",
           "status": "out_of_stock",
+          "price_cents": 2500
+        },
+        {
+          "t": "2026-12-20T21:01:55+00:00",
+          "status": "unknown",
           "price_cents": 2500
         }
       ]
@@ -48693,6 +48768,11 @@
         {
           "t": "2026-12-20T15:02:06+00:00",
           "status": "out_of_stock",
+          "price_cents": 1500
+        },
+        {
+          "t": "2026-12-20T21:01:55+00:00",
+          "status": "unknown",
           "price_cents": 1500
         }
       ]
@@ -49814,6 +49894,11 @@
           "t": "2026-12-20T15:02:07+00:00",
           "status": "out_of_stock",
           "price_cents": 2499
+        },
+        {
+          "t": "2026-12-20T21:01:56+00:00",
+          "status": "unknown",
+          "price_cents": 2499
         }
       ]
     },
@@ -50818,6 +50903,11 @@
         {
           "t": "2026-12-20T15:02:07+00:00",
           "status": "out_of_stock",
+          "price_cents": 2499
+        },
+        {
+          "t": "2026-12-20T21:01:56+00:00",
+          "status": "unknown",
           "price_cents": 2499
         }
       ]
@@ -51864,6 +51954,11 @@
           "t": "2026-12-20T15:02:08+00:00",
           "status": "out_of_stock",
           "price_cents": 3500
+        },
+        {
+          "t": "2026-12-20T21:01:57+00:00",
+          "status": "unknown",
+          "price_cents": 3500
         }
       ]
     },
@@ -52878,6 +52973,11 @@
         {
           "t": "2026-12-20T15:02:08+00:00",
           "status": "out_of_stock",
+          "price_cents": 2300
+        },
+        {
+          "t": "2026-12-20T21:01:57+00:00",
+          "status": "unknown",
           "price_cents": 2300
         }
       ]
@@ -53903,6 +54003,11 @@
         {
           "t": "2026-12-20T15:02:09+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:01:58+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -65194,6 +65299,11 @@
           "t": "2026-12-20T15:02:09+00:00",
           "status": "out_of_stock",
           "price_cents": 2999
+        },
+        {
+          "t": "2026-12-20T21:01:58+00:00",
+          "status": "unknown",
+          "price_cents": 2999
         }
       ]
     },
@@ -66198,6 +66308,11 @@
         {
           "t": "2026-12-20T15:02:10+00:00",
           "status": "out_of_stock",
+          "price_cents": 3300
+        },
+        {
+          "t": "2026-12-20T21:01:59+00:00",
+          "status": "unknown",
           "price_cents": 3300
         }
       ]
@@ -67214,6 +67329,11 @@
           "t": "2026-12-20T15:02:10+00:00",
           "status": "out_of_stock",
           "price_cents": 2500
+        },
+        {
+          "t": "2026-12-20T21:01:59+00:00",
+          "status": "unknown",
+          "price_cents": 2500
         }
       ]
     },
@@ -68229,6 +68349,11 @@
           "t": "2026-12-20T15:02:11+00:00",
           "status": "out_of_stock",
           "price_cents": 2500
+        },
+        {
+          "t": "2026-12-20T21:02:00+00:00",
+          "status": "unknown",
+          "price_cents": 2500
         }
       ]
     },
@@ -68275,11 +68400,6 @@
     "https://performancehobbies.com/secure/store.aspx?groupid=42#F20-7W%20Enerjet%20%282%20pack%29": {
       "vendor_slug": "performancehobbies",
       "events": [
-        {
-          "t": "2026-06-23T21:00:38+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-08-27T17:00:40+00:00",
           "status": "out_of_stock",
@@ -69289,6 +69409,11 @@
           "t": "2026-12-20T15:02:11+00:00",
           "status": "out_of_stock",
           "price_cents": 3600
+        },
+        {
+          "t": "2026-12-20T21:02:00+00:00",
+          "status": "unknown",
+          "price_cents": 3600
         }
       ]
     },
@@ -70293,6 +70418,11 @@
         {
           "t": "2026-12-20T15:02:12+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-12-20T21:02:01+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -71339,6 +71469,11 @@
           "t": "2026-12-20T15:02:12+00:00",
           "status": "out_of_stock",
           "price_cents": 1599
+        },
+        {
+          "t": "2026-12-20T21:02:01+00:00",
+          "status": "unknown",
+          "price_cents": 1599
         }
       ]
     },
@@ -72343,6 +72478,11 @@
         {
           "t": "2026-12-20T15:02:13+00:00",
           "status": "out_of_stock",
+          "price_cents": 1800
+        },
+        {
+          "t": "2026-12-20T21:02:02+00:00",
+          "status": "unknown",
           "price_cents": 1800
         }
       ]
@@ -73358,6 +73498,11 @@
         {
           "t": "2026-12-20T15:02:14+00:00",
           "status": "out_of_stock",
+          "price_cents": 2600
+        },
+        {
+          "t": "2026-12-20T21:02:03+00:00",
+          "status": "unknown",
           "price_cents": 2600
         }
       ]
@@ -74394,6 +74539,11 @@
           "t": "2026-12-20T15:02:13+00:00",
           "status": "out_of_stock",
           "price_cents": 3600
+        },
+        {
+          "t": "2026-12-20T21:02:02+00:00",
+          "status": "unknown",
+          "price_cents": 3600
         }
       ]
     },
@@ -75398,6 +75548,11 @@
         {
           "t": "2026-12-20T15:02:14+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-12-20T21:02:03+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -76444,6 +76599,11 @@
           "t": "2026-12-20T15:02:15+00:00",
           "status": "out_of_stock",
           "price_cents": 4300
+        },
+        {
+          "t": "2026-12-20T21:02:04+00:00",
+          "status": "unknown",
+          "price_cents": 4300
         }
       ]
     },
@@ -77448,6 +77608,11 @@
         {
           "t": "2026-12-20T15:02:15+00:00",
           "status": "out_of_stock",
+          "price_cents": 4300
+        },
+        {
+          "t": "2026-12-20T21:02:04+00:00",
+          "status": "unknown",
           "price_cents": 4300
         }
       ]
@@ -78514,6 +78679,11 @@
           "t": "2026-12-20T15:02:16+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:05+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -79519,6 +79689,11 @@
           "t": "2026-12-20T15:02:16+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:05+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -80523,6 +80698,11 @@
         {
           "t": "2026-12-20T15:02:17+00:00",
           "status": "out_of_stock",
+          "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:06+00:00",
+          "status": "unknown",
           "price_cents": 2800
         }
       ]
@@ -81574,6 +81754,11 @@
           "t": "2026-12-20T15:02:17+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:06+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -82578,6 +82763,11 @@
         {
           "t": "2026-12-20T15:02:18+00:00",
           "status": "out_of_stock",
+          "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:07+00:00",
+          "status": "unknown",
           "price_cents": 2800
         }
       ]
@@ -83624,6 +83814,11 @@
           "t": "2026-12-20T15:02:18+00:00",
           "status": "out_of_stock",
           "price_cents": 3600
+        },
+        {
+          "t": "2026-12-20T21:02:07+00:00",
+          "status": "unknown",
+          "price_cents": 3600
         }
       ]
     },
@@ -84628,6 +84823,11 @@
         {
           "t": "2026-12-20T15:02:19+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-12-20T21:02:08+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -85694,6 +85894,11 @@
           "t": "2026-12-20T15:02:19+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:08+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -86699,6 +86904,11 @@
           "t": "2026-12-20T15:02:20+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:09+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -87703,6 +87913,11 @@
         {
           "t": "2026-12-20T15:02:20+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:09+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -88779,6 +88994,11 @@
           "t": "2026-12-20T15:02:21+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:10+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -89784,6 +90004,11 @@
           "t": "2026-12-20T15:02:21+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:10+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -90788,6 +91013,11 @@
         {
           "t": "2026-12-20T15:02:22+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:11+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -91864,6 +92094,11 @@
           "t": "2026-12-20T15:02:22+00:00",
           "status": "in_stock_with_count",
           "price_cents": 3800
+        },
+        {
+          "t": "2026-12-20T21:02:11+00:00",
+          "status": "unknown",
+          "price_cents": 3800
         }
       ]
     },
@@ -92869,6 +93104,11 @@
           "t": "2026-12-20T15:02:23+00:00",
           "status": "out_of_stock",
           "price_cents": 3800
+        },
+        {
+          "t": "2026-12-20T21:02:12+00:00",
+          "status": "unknown",
+          "price_cents": 3800
         }
       ]
     },
@@ -93873,6 +94113,11 @@
         {
           "t": "2026-12-20T15:02:23+00:00",
           "status": "out_of_stock",
+          "price_cents": 3800
+        },
+        {
+          "t": "2026-12-20T21:02:12+00:00",
+          "status": "unknown",
           "price_cents": 3800
         }
       ]
@@ -94898,6 +95143,11 @@
         {
           "t": "2026-12-20T15:02:24+00:00",
           "status": "out_of_stock",
+          "price_cents": 1900
+        },
+        {
+          "t": "2026-12-20T21:02:13+00:00",
+          "status": "unknown",
           "price_cents": 1900
         }
       ]
@@ -95944,6 +96194,11 @@
           "t": "2026-12-20T15:02:24+00:00",
           "status": "out_of_stock",
           "price_cents": 4300
+        },
+        {
+          "t": "2026-12-20T21:02:13+00:00",
+          "status": "unknown",
+          "price_cents": 4300
         }
       ]
     },
@@ -96948,6 +97203,11 @@
         {
           "t": "2026-12-20T15:02:25+00:00",
           "status": "out_of_stock",
+          "price_cents": 4300
+        },
+        {
+          "t": "2026-12-20T21:02:14+00:00",
+          "status": "unknown",
           "price_cents": 4300
         }
       ]
@@ -98044,6 +98304,11 @@
           "t": "2026-12-20T15:02:25+00:00",
           "status": "out_of_stock",
           "price_cents": 1800
+        },
+        {
+          "t": "2026-12-20T21:02:14+00:00",
+          "status": "unknown",
+          "price_cents": 1800
         }
       ]
     },
@@ -99049,6 +99314,11 @@
           "t": "2026-12-20T15:02:26+00:00",
           "status": "out_of_stock",
           "price_cents": 1599
+        },
+        {
+          "t": "2026-12-20T21:02:15+00:00",
+          "status": "unknown",
+          "price_cents": 1599
         }
       ]
     },
@@ -100053,6 +100323,11 @@
         {
           "t": "2026-12-20T15:02:26+00:00",
           "status": "out_of_stock",
+          "price_cents": 1800
+        },
+        {
+          "t": "2026-12-20T21:02:15+00:00",
+          "status": "unknown",
           "price_cents": 1800
         }
       ]
@@ -101104,6 +101379,11 @@
           "t": "2026-12-20T15:02:27+00:00",
           "status": "out_of_stock",
           "price_cents": 3600
+        },
+        {
+          "t": "2026-12-20T21:02:16+00:00",
+          "status": "unknown",
+          "price_cents": 3600
         }
       ]
     },
@@ -102108,6 +102388,11 @@
         {
           "t": "2026-12-20T15:02:27+00:00",
           "status": "out_of_stock",
+          "price_cents": 4500
+        },
+        {
+          "t": "2026-12-20T21:02:16+00:00",
+          "status": "unknown",
           "price_cents": 4500
         }
       ]
@@ -103154,6 +103439,11 @@
           "t": "2026-12-20T15:02:28+00:00",
           "status": "out_of_stock",
           "price_cents": 2900
+        },
+        {
+          "t": "2026-12-20T21:02:17+00:00",
+          "status": "unknown",
+          "price_cents": 2900
         }
       ]
     },
@@ -104158,6 +104448,11 @@
         {
           "t": "2026-12-20T15:02:28+00:00",
           "status": "out_of_stock",
+          "price_cents": 2900
+        },
+        {
+          "t": "2026-12-20T21:02:17+00:00",
+          "status": "unknown",
           "price_cents": 2900
         }
       ]
@@ -105229,6 +105524,11 @@
           "t": "2026-12-20T15:02:29+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:18+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -106234,6 +106534,11 @@
           "t": "2026-12-20T15:02:29+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:18+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -107238,6 +107543,11 @@
         {
           "t": "2026-12-20T15:02:30+00:00",
           "status": "out_of_stock",
+          "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:19+00:00",
+          "status": "unknown",
           "price_cents": 2800
         }
       ]
@@ -108404,6 +108714,11 @@
           "t": "2026-12-20T15:02:30+00:00",
           "status": "out_of_stock",
           "price_cents": 1800
+        },
+        {
+          "t": "2026-12-20T21:02:19+00:00",
+          "status": "unknown",
+          "price_cents": 1800
         }
       ]
     },
@@ -109409,6 +109724,11 @@
           "t": "2026-12-20T15:02:31+00:00",
           "status": "out_of_stock",
           "price_cents": 1599
+        },
+        {
+          "t": "2026-12-20T21:02:20+00:00",
+          "status": "unknown",
+          "price_cents": 1599
         }
       ]
     },
@@ -110413,6 +110733,11 @@
         {
           "t": "2026-12-20T15:02:31+00:00",
           "status": "out_of_stock",
+          "price_cents": 1800
+        },
+        {
+          "t": "2026-12-20T21:02:20+00:00",
+          "status": "unknown",
           "price_cents": 1800
         }
       ]
@@ -111464,6 +111789,11 @@
           "t": "2026-12-20T15:02:32+00:00",
           "status": "out_of_stock",
           "price_cents": 1900
+        },
+        {
+          "t": "2026-12-20T21:02:21+00:00",
+          "status": "unknown",
+          "price_cents": 1900
         }
       ]
     },
@@ -111605,11 +111935,6 @@
     "https://performancehobbies.com/secure/store.aspx?groupid=42#F67-6W%20Enerjet%20%282%20pack%29": {
       "vendor_slug": "performancehobbies",
       "events": [
-        {
-          "t": "2026-06-23T21:00:38+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-08-27T16:00:35+00:00",
           "status": "out_of_stock",
@@ -133939,6 +134264,11 @@
           "t": "2026-12-20T15:02:32+00:00",
           "status": "out_of_stock",
           "price_cents": 1799
+        },
+        {
+          "t": "2026-12-20T21:02:21+00:00",
+          "status": "unknown",
+          "price_cents": 1799
         }
       ]
     },
@@ -134953,6 +135283,11 @@
         {
           "t": "2026-12-20T15:02:33+00:00",
           "status": "out_of_stock",
+          "price_cents": 2900
+        },
+        {
+          "t": "2026-12-20T21:02:22+00:00",
+          "status": "unknown",
           "price_cents": 2900
         }
       ]
@@ -135993,6 +136328,11 @@
         {
           "t": "2026-12-20T15:02:33+00:00",
           "status": "out_of_stock",
+          "price_cents": 2499
+        },
+        {
+          "t": "2026-12-20T21:02:22+00:00",
+          "status": "unknown",
           "price_cents": 2499
         }
       ]
@@ -137059,6 +137399,11 @@
           "t": "2026-12-20T15:02:35+00:00",
           "status": "out_of_stock",
           "price_cents": 2300
+        },
+        {
+          "t": "2026-12-20T21:02:24+00:00",
+          "status": "unknown",
+          "price_cents": 2300
         }
       ]
     },
@@ -138083,6 +138428,11 @@
         {
           "t": "2026-12-20T15:02:35+00:00",
           "status": "out_of_stock",
+          "price_cents": 2399
+        },
+        {
+          "t": "2026-12-20T21:02:24+00:00",
+          "status": "unknown",
           "price_cents": 2399
         }
       ]
@@ -139114,6 +139464,11 @@
           "t": "2026-12-20T15:02:36+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-12-20T21:02:25+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -140118,6 +140473,11 @@
         {
           "t": "2026-12-20T15:02:36+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-12-20T21:02:25+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -141184,6 +141544,11 @@
           "t": "2026-12-20T15:02:37+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-12-20T21:02:26+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -142189,6 +142554,11 @@
           "t": "2026-12-20T15:02:37+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-12-20T21:02:26+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -143193,6 +143563,11 @@
         {
           "t": "2026-12-20T15:02:38+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-12-20T21:02:27+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -144279,6 +144654,11 @@
           "t": "2026-12-20T15:02:38+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:27+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -145284,6 +145664,11 @@
           "t": "2026-12-20T15:02:39+00:00",
           "status": "out_of_stock",
           "price_cents": 1699
+        },
+        {
+          "t": "2026-12-20T21:02:28+00:00",
+          "status": "unknown",
+          "price_cents": 1699
         }
       ]
     },
@@ -146288,6 +146673,11 @@
         {
           "t": "2026-12-20T15:02:39+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:28+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -147324,6 +147714,11 @@
           "t": "2026-12-20T15:02:40+00:00",
           "status": "in_stock_with_count",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:29+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -148358,6 +148753,11 @@
         {
           "t": "2026-12-20T15:02:40+00:00",
           "status": "out_of_stock",
+          "price_cents": 2600
+        },
+        {
+          "t": "2026-12-20T21:02:29+00:00",
+          "status": "unknown",
           "price_cents": 2600
         }
       ]
@@ -149439,6 +149839,11 @@
           "t": "2026-12-20T15:02:41+00:00",
           "status": "out_of_stock",
           "price_cents": 2600
+        },
+        {
+          "t": "2026-12-20T21:02:30+00:00",
+          "status": "unknown",
+          "price_cents": 2600
         }
       ]
     },
@@ -150444,6 +150849,11 @@
           "t": "2026-12-20T15:02:41+00:00",
           "status": "out_of_stock",
           "price_cents": 2600
+        },
+        {
+          "t": "2026-12-20T21:02:30+00:00",
+          "status": "unknown",
+          "price_cents": 2600
         }
       ]
     },
@@ -151448,6 +151858,11 @@
         {
           "t": "2026-12-20T15:02:42+00:00",
           "status": "out_of_stock",
+          "price_cents": 2600
+        },
+        {
+          "t": "2026-12-20T21:02:31+00:00",
+          "status": "unknown",
           "price_cents": 2600
         }
       ]
@@ -152494,6 +152909,11 @@
           "t": "2026-12-20T15:02:42+00:00",
           "status": "out_of_stock",
           "price_cents": 2600
+        },
+        {
+          "t": "2026-12-20T21:02:31+00:00",
+          "status": "unknown",
+          "price_cents": 2600
         }
       ]
     },
@@ -153519,6 +153939,11 @@
           "t": "2026-12-20T15:02:43+00:00",
           "status": "out_of_stock",
           "price_cents": 2800
+        },
+        {
+          "t": "2026-12-20T21:02:32+00:00",
+          "status": "unknown",
+          "price_cents": 2800
         }
       ]
     },
@@ -153605,11 +154030,6 @@
     "https://performancehobbies.com/secure/store.aspx?groupid=42#G74-4W%20Enerjet%20%282-Pack%29": {
       "vendor_slug": "performancehobbies",
       "events": [
-        {
-          "t": "2026-06-23T21:00:38+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5799
-        },
         {
           "t": "2026-08-27T16:00:35+00:00",
           "status": "out_of_stock",
@@ -154649,6 +155069,11 @@
           "t": "2026-12-20T15:02:43+00:00",
           "status": "out_of_stock",
           "price_cents": 3200
+        },
+        {
+          "t": "2026-12-20T21:02:32+00:00",
+          "status": "unknown",
+          "price_cents": 3200
         }
       ]
     },
@@ -155653,6 +156078,11 @@
         {
           "t": "2026-12-20T15:02:44+00:00",
           "status": "out_of_stock",
+          "price_cents": 3200
+        },
+        {
+          "t": "2026-12-20T21:02:33+00:00",
+          "status": "unknown",
           "price_cents": 3200
         }
       ]
@@ -156679,6 +157109,11 @@
           "t": "2026-12-20T15:02:45+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-12-20T21:02:34+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -157704,6 +158139,11 @@
           "t": "2026-12-20T15:02:44+00:00",
           "status": "out_of_stock",
           "price_cents": 3000
+        },
+        {
+          "t": "2026-12-20T21:02:33+00:00",
+          "status": "unknown",
+          "price_cents": 3000
         }
       ]
     },
@@ -158708,6 +159148,11 @@
         {
           "t": "2026-12-20T15:02:45+00:00",
           "status": "out_of_stock",
+          "price_cents": 3000
+        },
+        {
+          "t": "2026-12-20T21:02:34+00:00",
+          "status": "unknown",
           "price_cents": 3000
         }
       ]
@@ -159784,6 +160229,11 @@
           "t": "2026-12-20T15:02:46+00:00",
           "status": "out_of_stock",
           "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:35+00:00",
+          "status": "unknown",
+          "price_cents": 2000
         }
       ]
     },
@@ -160788,6 +161238,11 @@
         {
           "t": "2026-12-20T15:02:46+00:00",
           "status": "out_of_stock",
+          "price_cents": 2000
+        },
+        {
+          "t": "2026-12-20T21:02:35+00:00",
+          "status": "unknown",
           "price_cents": 2000
         }
       ]
@@ -164713,6 +165168,11 @@
         {
           "t": "2026-12-20T15:02:34+00:00",
           "status": "out_of_stock",
+          "price_cents": 1999
+        },
+        {
+          "t": "2026-12-20T21:02:23+00:00",
+          "status": "unknown",
           "price_cents": 1999
         }
       ]
@@ -218063,6 +218523,11 @@
         {
           "t": "2026-12-20T15:01:58+00:00",
           "status": "out_of_stock",
+          "price_cents": 69300
+        },
+        {
+          "t": "2026-12-20T21:01:47+00:00",
+          "status": "unknown",
           "price_cents": 69300
         }
       ]
