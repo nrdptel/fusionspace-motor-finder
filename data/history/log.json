@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-20T17:08:31+00:00",
+  "updated_at": "2026-12-20T18:07:42+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -4200,11 +4200,6 @@
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/98mm/98/7680-reloads/aerotech-m2400-blue-thunder-rocket-motor.html": {
       "vendor_slug": "csrocketry",
       "events": [
-        {
-          "t": "2026-06-23T18:02:07+00:00",
-          "status": "out_of_stock",
-          "price_cents": 64199
-        },
         {
           "t": "2026-07-29T01:01:56+00:00",
           "status": "out_of_stock",
