@@ -2420,13 +2420,13 @@
   "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/38mm/38/600-reloads/aerotech-i435t-14a-blue-thunder-rocket-motor.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-24T03:01:31+00:00",
+    "first_seen_at": "2026-07-29T01:01:31+00:00",
     "last_change_at": "2026-10-28T08:01:52+00:00",
     "last_in_stock_at": "2026-10-15T16:01:41+00:00",
     "last_restock_at": "2026-10-15T16:01:41+00:00",
     "restock_count": 1,
     "price_current_cents": 9299,
-    "price_prev_cents": 8299,
+    "price_prev_cents": null,
     "price_low_cents": 9299,
     "price_high_cents": 9299
   },
@@ -16159,10 +16159,10 @@
     "price_high_cents": 5219
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h148r-14a-reload-kit-hazmat-1721.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-03T19:28:47+00:00",
-    "last_change_at": "2026-12-13T18:03:48+00:00",
+    "last_change_at": "2026-12-21T03:04:48+00:00",
     "last_in_stock_at": "2026-12-13T18:03:48+00:00",
     "last_restock_at": "2026-12-13T18:03:48+00:00",
     "restock_count": 2,
