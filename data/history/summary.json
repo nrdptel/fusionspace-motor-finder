@@ -15340,10 +15340,10 @@
     "price_high_cents": 2469
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-f52-8t-reload-kit-lq-296.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-03T19:27:46+00:00",
-    "last_change_at": "2026-07-03T19:27:46+00:00",
+    "last_change_at": "2026-12-21T19:02:59+00:00",
     "last_in_stock_at": "2026-07-03T19:27:46+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -23868,10 +23868,10 @@
     "price_high_cents": 32931
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-75/3g-reloads/cesaroni-l800-classic-rocket-motor.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-12-03T18:02:50+00:00",
-    "last_change_at": "2026-12-03T18:02:50+00:00",
+    "last_change_at": "2026-12-21T19:03:11+00:00",
     "last_in_stock_at": "2026-12-03T18:02:50+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -24128,10 +24128,10 @@
     "price_high_cents": 51982
   },
   "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-98/4g-reloads/cesaroni-m795-classic-moonburner-rocket-motor.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock_with_count",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-12-03T18:03:00+00:00",
-    "last_change_at": "2026-12-03T18:03:00+00:00",
+    "last_change_at": "2026-12-21T19:03:20+00:00",
     "last_in_stock_at": "2026-12-03T18:03:00+00:00",
     "last_restock_at": null,
     "restock_count": 0,
