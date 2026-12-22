@@ -15160,13 +15160,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-f40-7w-reload-kit-lq-187.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-25T21:02:27+00:00",
+    "first_seen_at": "2026-07-03T19:27:34+00:00",
     "last_change_at": "2026-07-03T19:27:34+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 2469,
-    "price_prev_cents": 2184,
+    "price_prev_cents": null,
     "price_low_cents": 2469,
     "price_high_cents": 2469
   },
