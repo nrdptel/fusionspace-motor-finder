@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-23T15:05:19+00:00",
+  "updated_at": "2026-12-23T16:09:40+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -9268,6 +9268,11 @@
         {
           "t": "2026-11-30T01:01:09+00:00",
           "status": "in_stock",
+          "price_cents": 3949
+        },
+        {
+          "t": "2026-12-23T16:02:49+00:00",
+          "status": "out_of_stock",
           "price_cents": 3949
         }
       ]
@@ -20826,11 +20831,6 @@
       "vendor_slug": "sirius",
       "events": [
         {
-          "t": "2026-06-26T16:03:44+00:00",
-          "status": "out_of_stock",
-          "price_cents": 3653
-        },
-        {
           "t": "2026-07-03T19:28:57+00:00",
           "status": "out_of_stock",
           "price_cents": 4132
@@ -21000,11 +21000,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h550st-14a-rms-reload-kit-hazmat-1587.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-26T16:03:51+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5393
-        },
         {
           "t": "2026-07-03T19:29:05+00:00",
           "status": "out_of_stock",
@@ -21640,11 +21635,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i435t-14a-reload-kit-hazmat-1723.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-06-26T16:04:28+00:00",
-          "status": "out_of_stock",
-          "price_cents": 7220
-        },
         {
           "t": "2026-07-03T19:29:41+00:00",
           "status": "out_of_stock",

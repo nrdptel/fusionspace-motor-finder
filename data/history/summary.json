@@ -8125,10 +8125,10 @@
     "price_high_cents": 5049
   },
   "https://wildmanrocketry.com/products/h128w": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-01T21:00:30+00:00",
-    "last_change_at": "2026-11-30T01:01:09+00:00",
+    "last_change_at": "2026-12-23T16:02:49+00:00",
     "last_in_stock_at": "2026-11-30T01:01:09+00:00",
     "last_restock_at": "2026-11-30T01:01:09+00:00",
     "restock_count": 3,
@@ -16265,13 +16265,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h220t-14a-reload-kit-1836.html": {
     "currently_in_stock": true,
     "status_current": "in_stock",
-    "first_seen_at": "2026-06-26T16:03:44+00:00",
+    "first_seen_at": "2026-07-03T19:28:57+00:00",
     "last_change_at": "2026-12-13T18:03:58+00:00",
     "last_in_stock_at": "2026-12-13T18:03:58+00:00",
     "last_restock_at": "2026-12-13T18:03:58+00:00",
     "restock_count": 2,
     "price_current_cents": 4132,
-    "price_prev_cents": 3653,
+    "price_prev_cents": null,
     "price_low_cents": 4132,
     "price_high_cents": 4132
   },
@@ -16356,13 +16356,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h550st-14a-rms-reload-kit-hazmat-1587.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-26T16:03:51+00:00",
+    "first_seen_at": "2026-07-03T19:29:05+00:00",
     "last_change_at": "2026-07-03T19:29:05+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 6872,
-    "price_prev_cents": 5393,
+    "price_prev_cents": null,
     "price_low_cents": 6872,
     "price_high_cents": 6872
   },
@@ -16889,13 +16889,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i435t-14a-reload-kit-hazmat-1723.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-26T16:04:28+00:00",
+    "first_seen_at": "2026-07-03T19:29:41+00:00",
     "last_change_at": "2026-07-03T19:29:41+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 8090,
-    "price_prev_cents": 7220,
+    "price_prev_cents": null,
     "price_low_cents": 8090,
     "price_high_cents": 8090
   },
