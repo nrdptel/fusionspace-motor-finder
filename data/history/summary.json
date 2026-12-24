@@ -16525,13 +16525,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i280dm-14a-38mm-dms-hazmat-1407.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-27T01:01:17+00:00",
+    "first_seen_at": "2026-07-03T19:29:31+00:00",
     "last_change_at": "2026-07-03T19:29:31+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 11699,
-    "price_prev_cents": 8729,
+    "price_prev_cents": null,
     "price_low_cents": 11699,
     "price_high_cents": 11699
   },
@@ -16551,13 +16551,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i65w-p-54mm-dms-hazmat-1513.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-27T01:01:33+00:00",
+    "first_seen_at": "2026-07-03T19:29:47+00:00",
     "last_change_at": "2026-07-03T19:29:47+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 11699,
-    "price_prev_cents": 10439,
+    "price_prev_cents": null,
     "price_low_cents": 11699,
     "price_high_cents": 11699
   },
@@ -16668,13 +16668,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i195j-10a-reload-kit-hazmat-1842.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-06-27T01:01:08+00:00",
+    "first_seen_at": "2026-07-03T19:29:22+00:00",
     "last_change_at": "2026-07-03T19:29:22+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 8090,
-    "price_prev_cents": 7220,
+    "price_prev_cents": null,
     "price_low_cents": 8090,
     "price_high_cents": 8090
   },
