@@ -5799,7 +5799,7 @@
     "manufacturerAbbrev": "AeroTech",
     "maxThrustN": 299.73,
     "motorId": "5f7d2b90606b5d00041d9ab1",
-    "nozzleExitDiameter": 20.62,
+    "nozzleExitDiameter": 15.88,
     "propInfo": "White Lightning/Warp 9",
     "propWeightG": 840,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/K76WN-P/",
@@ -5807,7 +5807,7 @@
     "totImpulseNs": 1349.83,
     "totalWeightG": 1277.9,
     "type": "SU",
-    "updatedOn": "2020-10-07"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
