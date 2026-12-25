@@ -26,7 +26,7 @@
     "totImpulseNs": 110,
     "totalWeightG": 240,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -55,7 +55,7 @@
     "totImpulseNs": 119,
     "totalWeightG": 242,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -84,7 +84,7 @@
     "totImpulseNs": 121,
     "totalWeightG": 240,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -113,7 +113,7 @@
     "totImpulseNs": 122.52,
     "totalWeightG": 255,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -141,7 +141,7 @@
     "totImpulseNs": 134,
     "totalWeightG": 250,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -170,7 +170,7 @@
     "totImpulseNs": 200,
     "totalWeightG": 335,
     "type": "reload",
-    "updatedOn": "2026-12-16"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -199,7 +199,7 @@
     "totImpulseNs": 234.37,
     "totalWeightG": 335,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -228,7 +228,7 @@
     "totImpulseNs": 239.25,
     "totalWeightG": 336,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -257,7 +257,7 @@
     "totImpulseNs": 240,
     "totalWeightG": 342,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -286,7 +286,7 @@
     "totImpulseNs": 260.12,
     "totalWeightG": 335,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "OOP",
@@ -340,7 +340,7 @@
     "totImpulseNs": 408.58,
     "totalWeightG": 540,
     "type": "reload",
-    "updatedOn": "2026-12-16"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -368,7 +368,7 @@
     "totImpulseNs": 487.8,
     "totalWeightG": 588,
     "type": "reload",
-    "updatedOn": "2026-08-13"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -397,7 +397,7 @@
     "totImpulseNs": 489.76,
     "totalWeightG": 540,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -426,7 +426,7 @@
     "totImpulseNs": 493.2,
     "totalWeightG": 543,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -454,7 +454,7 @@
     "totImpulseNs": 505.04,
     "totalWeightG": 553.1,
     "type": "reload",
-    "updatedOn": "2024-04-22"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -483,7 +483,7 @@
     "totImpulseNs": 522,
     "totalWeightG": 560,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -512,7 +512,7 @@
     "totImpulseNs": 532.55,
     "totalWeightG": 540,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -541,7 +541,7 @@
     "totImpulseNs": 650,
     "totalWeightG": 752,
     "type": "reload",
-    "updatedOn": "2026-12-16"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -569,7 +569,7 @@
     "totImpulseNs": 709.1,
     "totalWeightG": 755.6,
     "type": "reload",
-    "updatedOn": "2019-04-28"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "OOP",
@@ -598,7 +598,7 @@
     "totImpulseNs": 720.88,
     "totalWeightG": 752,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -626,7 +626,7 @@
     "totImpulseNs": 732.9,
     "totalWeightG": 766,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -655,7 +655,7 @@
     "totImpulseNs": 741,
     "totalWeightG": 745,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -684,7 +684,7 @@
     "totImpulseNs": 751.91,
     "totalWeightG": 752,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -712,7 +712,7 @@
     "totImpulseNs": 931,
     "totalWeightG": 1260,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -740,7 +740,7 @@
     "totImpulseNs": 942,
     "totalWeightG": 1143,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -768,7 +768,7 @@
     "totImpulseNs": 1108,
     "totalWeightG": 1210,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -796,7 +796,7 @@
     "totImpulseNs": 1112.5,
     "totalWeightG": 1240,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -824,7 +824,7 @@
     "totImpulseNs": 1146.3,
     "totalWeightG": 1250,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -852,7 +852,7 @@
     "totImpulseNs": 1208,
     "totalWeightG": 1315,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -880,7 +880,7 @@
     "totImpulseNs": 1220,
     "totalWeightG": 1143,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -908,7 +908,7 @@
     "totImpulseNs": 1267,
     "totalWeightG": 1172,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -936,7 +936,7 @@
     "totImpulseNs": 1269.8,
     "totalWeightG": 1204.2,
     "type": "reload",
-    "updatedOn": "2024-07-08"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -965,7 +965,7 @@
     "totImpulseNs": 1285,
     "totalWeightG": 1172,
     "type": "reload",
-    "updatedOn": "2021-07-24"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -993,7 +993,7 @@
     "totImpulseNs": 1519,
     "totalWeightG": 1236,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1021,7 +1021,7 @@
     "totImpulseNs": 1607.7,
     "totalWeightG": 1791,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1049,7 +1049,7 @@
     "totImpulseNs": 1616,
     "totalWeightG": 2400,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1077,7 +1077,7 @@
     "totImpulseNs": 1946.45,
     "totalWeightG": 1746,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1105,7 +1105,7 @@
     "totImpulseNs": 1983,
     "totalWeightG": 1973,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1133,7 +1133,7 @@
     "totImpulseNs": 2287,
     "totalWeightG": 2400,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1161,7 +1161,7 @@
     "totImpulseNs": 2527,
     "totalWeightG": 2540,
     "type": "reload",
-    "updatedOn": "2020-09-03"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1189,7 +1189,7 @@
     "totImpulseNs": 2850.6,
     "totalWeightG": 2540,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1217,7 +1217,7 @@
     "totImpulseNs": 3006,
     "totalWeightG": 3500,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1245,7 +1245,7 @@
     "totImpulseNs": 3200,
     "totalWeightG": 3538,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1273,7 +1273,7 @@
     "totImpulseNs": 3587.18,
     "totalWeightG": 3538,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1301,7 +1301,7 @@
     "totImpulseNs": 3707,
     "totalWeightG": 2962,
     "type": "reload",
-    "updatedOn": "2026-12-11"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1329,7 +1329,7 @@
     "totImpulseNs": 3881.95,
     "totalWeightG": 3538,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1357,7 +1357,7 @@
     "totImpulseNs": 3889,
     "totalWeightG": 3748,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1385,7 +1385,7 @@
     "totImpulseNs": 4802,
     "totalWeightG": 4056,
     "type": "reload",
-    "updatedOn": "2026-12-11"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1413,7 +1413,7 @@
     "totImpulseNs": 5122.6,
     "totalWeightG": 5368,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1433,7 +1433,7 @@
     "manufacturerAbbrev": "Loki",
     "maxThrustN": 2270,
     "motorId": "5f4294d2000231000000044c",
-    "nozzleExitDiameter": 39.67,
+    "nozzleExitDiameter": 39.68,
     "propInfo": "Loki Red",
     "propWeightG": 2600,
     "source_url": "https://www.thrustcurve.org/motors/Loki/M1378LR/",
@@ -1441,7 +1441,7 @@
     "totImpulseNs": 5363,
     "totalWeightG": 4331,
     "type": "reload",
-    "updatedOn": "2026-12-11"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1469,7 +1469,7 @@
     "totImpulseNs": 5477,
     "totalWeightG": 5530,
     "type": "reload",
-    "updatedOn": "2019-11-22"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1497,7 +1497,7 @@
     "totImpulseNs": 6303,
     "totalWeightG": 5533.83,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1525,7 +1525,7 @@
     "totImpulseNs": 6502,
     "totalWeightG": 5530,
     "type": "reload",
-    "updatedOn": "2026-12-16"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1553,7 +1553,7 @@
     "totImpulseNs": 6535,
     "totalWeightG": 5630,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1581,7 +1581,7 @@
     "totImpulseNs": 7296,
     "totalWeightG": 7189,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1609,7 +1609,7 @@
     "totImpulseNs": 8838,
     "totalWeightG": 7160,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1637,7 +1637,7 @@
     "totImpulseNs": 9395,
     "totalWeightG": 7597,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -1664,7 +1664,7 @@
     "totImpulseNs": 12500,
     "totalWeightG": 11600,
     "type": "reload",
-    "updatedOn": "2021-07-04"
+    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
