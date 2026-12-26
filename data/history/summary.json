@@ -47892,10 +47892,10 @@
     "price_high_cents": 2899
   },
   "https://newcenturyrocketry.shop/products/aerotech-f32t-blue-thunder-24mm-single-use-model-rocket-motor?variant=51074890465578": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-16T02:00:38+00:00",
-    "last_change_at": "2026-07-16T02:00:38+00:00",
+    "last_change_at": "2026-12-26T16:00:41+00:00",
     "last_in_stock_at": "2026-07-16T02:00:38+00:00",
     "last_restock_at": null,
     "restock_count": 0,
@@ -48698,10 +48698,10 @@
     "price_high_cents": 2299
   },
   "https://www.erockets.biz/aerotech-29mm-composite-model-rocket-motor-rms-e23-5t-1pk-aer-52305-required-to-pay-for-ups-ground-shipping/": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-22T02:42:44+00:00",
-    "last_change_at": "2026-07-22T02:42:44+00:00",
+    "last_change_at": "2026-12-26T16:00:46+00:00",
     "last_in_stock_at": "2026-07-22T02:42:44+00:00",
     "last_restock_at": null,
     "restock_count": 0,
