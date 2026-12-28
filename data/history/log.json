@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T20:07:48+00:00",
+  "updated_at": "2026-12-28T21:05:28+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -4446,8 +4446,8 @@
       "vendor_slug": "buyrocketmotors",
       "events": [
         {
-          "t": "2026-05-31T02:23:49",
-          "status": "in_stock",
+          "t": "2026-12-28T21:00:50+00:00",
+          "status": "out_of_stock",
           "price_cents": 2100
         }
       ]
@@ -7811,11 +7811,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 6499
-        },
-        {
           "t": "2026-10-27T18:00:36+00:00",
           "status": "out_of_stock",
           "price_cents": 6499
@@ -7830,11 +7825,6 @@
     "https://wildmanrocketry.com/products/g74-6w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 6499
-        },
         {
           "t": "2026-07-22T21:05:06+00:00",
           "status": "in_stock",
@@ -8021,11 +8011,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 2949
-        },
-        {
           "t": "2026-09-14T21:00:49+00:00",
           "status": "out_of_stock",
           "price_cents": 2949
@@ -8056,11 +8041,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 2949
-        },
-        {
           "t": "2026-09-14T21:00:49+00:00",
           "status": "out_of_stock",
           "price_cents": 2949
@@ -8090,11 +8070,6 @@
     "https://wildmanrocketry.com/products/g76-7g": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 2949
-        },
         {
           "t": "2026-09-14T21:00:49+00:00",
           "status": "out_of_stock",
@@ -8221,11 +8196,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-12-01T00:00:43+00:00",
           "status": "out_of_stock",
           "price_cents": 4399
@@ -8235,11 +8205,6 @@
     "https://wildmanrocketry.com/products/g77-7r": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
@@ -8265,11 +8230,6 @@
     "https://wildmanrocketry.com/products/g77r": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-09-12T19:00:37+00:00",
           "status": "out_of_stock",
@@ -8366,11 +8326,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-12-01T00:00:43+00:00",
           "status": "out_of_stock",
           "price_cents": 4399
@@ -8380,11 +8335,6 @@
     "https://wildmanrocketry.com/products/g78-7g": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-12-01T00:00:43+00:00",
           "status": "out_of_stock",
@@ -8465,11 +8415,6 @@
     "https://wildmanrocketry.com/products/g79w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 3499
-        },
         {
           "t": "2026-09-12T19:00:37+00:00",
           "status": "out_of_stock",
@@ -8586,11 +8531,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-11-14T00:00:32+00:00",
           "status": "in_stock",
           "price_cents": 4399
@@ -8600,11 +8540,6 @@
     "https://wildmanrocketry.com/products/g80-13t": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-08-31T14:00:27+00:00",
           "status": "out_of_stock",
@@ -8620,11 +8555,6 @@
     "https://wildmanrocketry.com/products/g80-7t": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-07-08T19:27:43+00:00",
           "status": "in_stock",
@@ -8645,11 +8575,6 @@
     "https://wildmanrocketry.com/products/g80t": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
         {
           "t": "2026-11-09T21:00:33+00:00",
           "status": "in_stock",
@@ -8851,11 +8776,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 6199
-        },
-        {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
           "price_cents": 6199
@@ -8971,11 +8891,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 5049
-        },
-        {
           "t": "2026-09-03T00:00:27+00:00",
           "status": "out_of_stock",
           "price_cents": 5049
@@ -9060,11 +8975,6 @@
     "https://wildmanrocketry.com/products/h128w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 3949
-        },
         {
           "t": "2026-10-23T15:00:44+00:00",
           "status": "out_of_stock",
@@ -9241,11 +9151,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 5049
-        },
-        {
           "t": "2026-09-29T21:00:40+00:00",
           "status": "out_of_stock",
           "price_cents": 5049
@@ -9356,11 +9261,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 3949
-        },
-        {
           "t": "2026-10-23T21:00:40+00:00",
           "status": "out_of_stock",
           "price_cents": 3949
@@ -9445,11 +9345,6 @@
     "https://wildmanrocketry.com/products/h169ws": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5299
-        },
         {
           "t": "2026-11-09T21:00:33+00:00",
           "status": "in_stock",
@@ -9541,11 +9436,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 6949
-        },
-        {
           "t": "2026-09-14T20:00:43+00:00",
           "status": "out_of_stock",
           "price_cents": 6949
@@ -9626,11 +9516,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 6949
-        },
-        {
           "t": "2026-09-10T19:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 6949
@@ -9675,11 +9560,6 @@
     "https://wildmanrocketry.com/products/h180w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 4749
-        },
         {
           "t": "2026-11-26T05:00:34+00:00",
           "status": "out_of_stock",
@@ -9760,11 +9640,6 @@
     "https://wildmanrocketry.com/products/h210r": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 4749
-        },
         {
           "t": "2026-11-05T17:00:40+00:00",
           "status": "out_of_stock",
@@ -9886,11 +9761,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 4749
-        },
-        {
           "t": "2026-11-05T17:00:40+00:00",
           "status": "out_of_stock",
           "price_cents": 4749
@@ -9950,11 +9820,6 @@
     "https://wildmanrocketry.com/products/h238t": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 3949
-        },
         {
           "t": "2026-07-06T15:37:38+00:00",
           "status": "out_of_stock",
@@ -10025,11 +9890,6 @@
     "https://wildmanrocketry.com/products/h242t": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "in_stock",
-          "price_cents": 5049
-        },
         {
           "t": "2026-09-25T02:00:38+00:00",
           "status": "out_of_stock",
@@ -10381,11 +10241,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5299
-        },
-        {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
           "price_cents": 5299
@@ -10430,11 +10285,6 @@
     "https://wildmanrocketry.com/products/h135w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5299
-        },
         {
           "t": "2026-07-22T21:05:06+00:00",
           "status": "in_stock",
@@ -10510,11 +10360,6 @@
     "https://wildmanrocketry.com/products/h182r": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5299
-        },
         {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
@@ -10595,11 +10440,6 @@
     "https://wildmanrocketry.com/products/h195nt": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 5299
-        },
         {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
@@ -195399,6 +195239,11 @@
           "t": "2026-11-11T03:00:45+00:00",
           "status": "out_of_stock",
           "price_cents": 4399
+        },
+        {
+          "t": "2026-12-28T21:01:00+00:00",
+          "status": "in_stock",
+          "price_cents": 4399
         }
       ]
     },
@@ -262686,11 +262531,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T21:00:30+00:00",
-          "status": "out_of_stock",
-          "price_cents": 4399
-        },
-        {
           "t": "2026-07-22T21:05:06+00:00",
           "status": "in_stock",
           "price_cents": 4399
@@ -265339,6 +265179,26 @@
           "t": "2026-12-07T07:00:38+00:00",
           "status": "out_of_stock",
           "price_cents": 4000
+        }
+      ]
+    },
+    "https://performancehobbies.com/secure/store.aspx?groupid=42#G73-7C": {
+      "vendor_slug": "performancehobbies",
+      "events": [
+        {
+          "t": "2026-12-28T21:01:00+00:00",
+          "status": "in_stock",
+          "price_cents": 4399
+        }
+      ]
+    },
+    "https://performancehobbies.com/secure/store.aspx?groupid=42#G73-11C": {
+      "vendor_slug": "performancehobbies",
+      "events": [
+        {
+          "t": "2026-12-28T21:01:00+00:00",
+          "status": "in_stock",
+          "price_cents": 4399
         }
       ]
     }
