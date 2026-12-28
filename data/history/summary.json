@@ -16068,10 +16068,10 @@
     "price_high_cents": 3131
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h100w-14a-38mm-dms-hazmat-1649.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-03T19:28:38+00:00",
-    "last_change_at": "2026-12-21T21:03:43+00:00",
+    "last_change_at": "2026-12-28T07:03:43+00:00",
     "last_in_stock_at": "2026-12-21T21:03:43+00:00",
     "last_restock_at": "2026-12-21T21:03:43+00:00",
     "restock_count": 2,
@@ -16458,10 +16458,10 @@
     "price_high_cents": 4769
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h182r-14a-29mm-dms-hazmat-1509.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-03T19:28:53+00:00",
-    "last_change_at": "2026-12-13T17:03:45+00:00",
+    "last_change_at": "2026-12-28T07:03:58+00:00",
     "last_in_stock_at": "2026-12-13T17:03:45+00:00",
     "last_restock_at": "2026-12-13T17:03:45+00:00",
     "restock_count": 1,
@@ -16614,10 +16614,10 @@
     "price_high_cents": 7133
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i161w-14a-rms-reload-kit-hazmat-1415.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-03T19:29:18+00:00",
-    "last_change_at": "2026-12-13T18:04:18+00:00",
+    "last_change_at": "2026-12-28T07:04:22+00:00",
     "last_in_stock_at": "2026-12-13T18:04:18+00:00",
     "last_restock_at": "2026-12-13T18:04:18+00:00",
     "restock_count": 2,
@@ -16770,10 +16770,10 @@
     "price_high_cents": 6046
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i284w-14a-rms-reload-kit-hazmat-1557.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-03T19:29:32+00:00",
-    "last_change_at": "2026-12-13T18:04:32+00:00",
+    "last_change_at": "2026-12-28T07:04:36+00:00",
     "last_in_stock_at": "2026-12-13T18:04:32+00:00",
     "last_restock_at": "2026-12-13T18:04:32+00:00",
     "restock_count": 1,
@@ -16783,10 +16783,10 @@
     "price_high_cents": 8090
   },
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i285r-14a-reload-kit-hazmat-1722.html": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-07-01T23:04:19+00:00",
-    "last_change_at": "2026-12-13T18:04:33+00:00",
+    "last_change_at": "2026-12-28T07:04:37+00:00",
     "last_in_stock_at": "2026-12-13T18:04:33+00:00",
     "last_restock_at": "2026-12-13T18:04:33+00:00",
     "restock_count": 1,
@@ -27029,13 +27029,13 @@
   "https://aerotech-rocketry.com/products/enerjet-by-aerotech-e24-10c-2-motor-pack-52410": {
     "currently_in_stock": false,
     "status_current": "special_order",
-    "first_seen_at": "2026-07-01T07:00:24+00:00",
+    "first_seen_at": "2026-08-10T18:59:12+00:00",
     "last_change_at": "2026-08-10T18:59:12+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4749,
-    "price_prev_cents": 4799,
+    "price_prev_cents": null,
     "price_low_cents": 4749,
     "price_high_cents": 4749
   },
@@ -27809,26 +27809,26 @@
   "https://aerotech-rocketry.com/products/product_05d79de9-43ec-98bf-cc4b-cd1bb8ab5ead": {
     "currently_in_stock": false,
     "status_current": "special_order",
-    "first_seen_at": "2026-07-01T07:00:24+00:00",
+    "first_seen_at": "2026-08-18T00:00:24+00:00",
     "last_change_at": "2026-08-18T00:00:24+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4949,
-    "price_prev_cents": 4999,
+    "price_prev_cents": null,
     "price_low_cents": 4949,
     "price_high_cents": 4949
   },
   "https://aerotech-rocketry.com/products/product_0f6d71fc-1c02-3f46-a2a5-ddaacbe6fe05": {
     "currently_in_stock": false,
     "status_current": "special_order",
-    "first_seen_at": "2026-07-01T07:00:24+00:00",
+    "first_seen_at": "2026-08-31T21:00:27+00:00",
     "last_change_at": "2026-08-31T21:00:27+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4949,
-    "price_prev_cents": 4999,
+    "price_prev_cents": null,
     "price_low_cents": 4949,
     "price_high_cents": 4949
   },
@@ -29681,13 +29681,13 @@
   "https://aerotech-rocketry.com/products/product_f7178012-1b22-3773-361d-065b13d4d2f4": {
     "currently_in_stock": false,
     "status_current": "special_order",
-    "first_seen_at": "2026-07-01T07:00:24+00:00",
+    "first_seen_at": "2026-08-31T21:00:27+00:00",
     "last_change_at": "2026-08-31T21:00:27+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 4949,
-    "price_prev_cents": 4999,
+    "price_prev_cents": null,
     "price_low_cents": 4949,
     "price_high_cents": 4949
   },
