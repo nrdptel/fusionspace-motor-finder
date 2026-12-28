@@ -1,6 +1,6 @@
 {
   "version": 1,
-  "updated_at": "2026-12-28T22:07:57+00:00",
+  "updated_at": "2026-12-28T23:07:33+00:00",
   "listings": {
     "https://www.csrocketry.com/rocket-motors/aerotech-rocketry/motors/29mm/29/40-120-reloads/aerotech-e16-4w-white-lightning-rocket-motor.html": {
       "vendor_slug": "csrocketry",
@@ -16771,11 +16771,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 71999
-        },
-        {
           "t": "2026-07-10T00:00:37+00:00",
           "status": "in_stock",
           "price_cents": 71999
@@ -16830,11 +16825,6 @@
     "https://wildmanrocketry.com/products/m2500t": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 96399
-        },
         {
           "t": "2026-08-24T23:00:27+00:00",
           "status": "in_stock",
@@ -16901,11 +16891,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 77699
-        },
-        {
           "t": "2026-08-19T17:00:29+00:00",
           "status": "in_stock",
           "price_cents": 77699
@@ -16951,11 +16936,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 100599
-        },
-        {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
           "price_cents": 100599
@@ -16990,11 +16970,6 @@
     "https://wildmanrocketry.com/products/m650w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 53199
-        },
         {
           "t": "2026-07-22T21:05:06+00:00",
           "status": "in_stock",
@@ -17055,11 +17030,6 @@
     "https://wildmanrocketry.com/products/m685w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 64799
-        },
         {
           "t": "2026-11-09T22:00:35+00:00",
           "status": "in_stock",
@@ -17131,11 +17101,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 140899
-        },
-        {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
           "price_cents": 140899
@@ -17170,11 +17135,6 @@
     "https://wildmanrocketry.com/products/n2000w": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 136199
-        },
         {
           "t": "2026-08-24T23:00:27+00:00",
           "status": "in_stock",
@@ -17281,11 +17241,6 @@
       "vendor_slug": "wildman",
       "events": [
         {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 167999
-        },
-        {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
           "price_cents": 167999
@@ -17310,11 +17265,6 @@
     "https://wildmanrocketry.com/products/n3300r": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 129299
-        },
         {
           "t": "2026-11-26T00:00:37+00:00",
           "status": "in_stock",
@@ -17355,11 +17305,6 @@
     "https://wildmanrocketry.com/products/n4000w-ps": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "out_of_stock",
-          "price_cents": 201599
-        },
         {
           "t": "2026-08-24T23:00:27+00:00",
           "status": "in_stock",
@@ -17415,11 +17360,6 @@
     "https://wildmanrocketry.com/products/o5280x": {
       "vendor_slug": "wildman",
       "events": [
-        {
-          "t": "2026-07-01T23:00:27+00:00",
-          "status": "in_stock",
-          "price_cents": 335999
-        },
         {
           "t": "2026-09-17T15:00:40+00:00",
           "status": "out_of_stock",
@@ -20645,11 +20585,6 @@
     "https://www.siriusrocketry.biz/ishop/aerotech-high-power-i285r-14a-reload-kit-hazmat-1722.html": {
       "vendor_slug": "sirius",
       "events": [
-        {
-          "t": "2026-07-01T23:04:19+00:00",
-          "status": "out_of_stock",
-          "price_cents": 6698
-        },
         {
           "t": "2026-07-03T19:29:33+00:00",
           "status": "out_of_stock",
