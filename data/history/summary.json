@@ -17175,13 +17175,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-j460t-l-reload-kit-hazmat-432.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-07-02T19:31:42+00:00",
+    "first_seen_at": "2026-07-03T19:30:05+00:00",
     "last_change_at": "2026-12-14T05:05:20+00:00",
     "last_in_stock_at": "2026-12-13T18:05:05+00:00",
     "last_restock_at": "2026-12-13T18:05:05+00:00",
     "restock_count": 2,
     "price_current_cents": 10787,
-    "price_prev_cents": 8699,
+    "price_prev_cents": null,
     "price_low_cents": 10787,
     "price_high_cents": 10787
   },
@@ -49684,5 +49684,18 @@
     "price_prev_cents": null,
     "price_low_cents": 4399,
     "price_high_cents": 4399
+  },
+  "https://www.siriusrocketry.biz/ishop/aerotech-high-power-n2700w-ps-reload-kit-hazmat-1344.html": {
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
+    "first_seen_at": "2026-12-29T20:06:39+00:00",
+    "last_change_at": "2026-12-29T20:06:39+00:00",
+    "last_in_stock_at": null,
+    "last_restock_at": null,
+    "restock_count": 0,
+    "price_current_cents": 87399,
+    "price_prev_cents": null,
+    "price_low_cents": 87399,
+    "price_high_cents": 87399
   }
 }
