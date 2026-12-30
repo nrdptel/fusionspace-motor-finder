@@ -120,9 +120,9 @@
     "source_url": "https://www.thrustcurve.org/motors/Loki/G80-LW/",
     "sparky": false,
     "totImpulseNs": 122.52,
-    "totalWeightG": 255,
+    "totalWeightG": 275,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -237,13 +237,13 @@
     "nozzleExitDiameter": 16,
     "nozzleThroatDiameter": 6.35,
     "propInfo": "Loki White",
-    "propWeightG": 126,
+    "propWeightG": 120,
     "source_url": "https://www.thrustcurve.org/motors/Loki/H144-LW/",
     "sparky": false,
     "totImpulseNs": 239.25,
     "totalWeightG": 336,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -444,13 +444,13 @@
     "nozzleExitDiameter": 19.81,
     "nozzleThroatDiameter": 7.54,
     "propInfo": "Loki White",
-    "propWeightG": 252,
+    "propWeightG": 240,
     "source_url": "https://www.thrustcurve.org/motors/Loki/I405-LW/",
     "sparky": false,
     "totImpulseNs": 493.2,
     "totalWeightG": 543,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -807,13 +807,13 @@
     "nozzleExitDiameter": 25.4,
     "nozzleThroatDiameter": 9.53,
     "propInfo": "Loki White",
-    "propWeightG": 643,
+    "propWeightG": 570,
     "source_url": "https://www.thrustcurve.org/motors/Loki/J820-LW/",
     "sparky": false,
     "totImpulseNs": 1108,
     "totalWeightG": 1210,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -836,13 +836,13 @@
     "nozzleExitDiameter": 25.4,
     "nozzleThroatDiameter": 9.53,
     "propInfo": "Loki White",
-    "propWeightG": 625,
+    "propWeightG": 590,
     "source_url": "https://www.thrustcurve.org/motors/Loki/J525-LW/",
     "sparky": false,
     "totImpulseNs": 1112.5,
     "totalWeightG": 1240,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -865,13 +865,13 @@
     "nozzleExitDiameter": 25.4,
     "nozzleThroatDiameter": 9.53,
     "propInfo": "Loki White",
-    "propWeightG": 654,
+    "propWeightG": 590,
     "source_url": "https://www.thrustcurve.org/motors/Loki/J175-LW/",
     "sparky": false,
     "totImpulseNs": 1146.3,
     "totalWeightG": 1250,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -1103,13 +1103,13 @@
     "nozzleExitDiameter": 31.75,
     "nozzleThroatDiameter": 11.51,
     "propInfo": "Spitfire",
-    "propWeightG": 1400,
+    "propWeightG": 950,
     "source_url": "https://www.thrustcurve.org/motors/Loki/K690-SF/",
     "sparky": true,
     "totImpulseNs": 1616,
-    "totalWeightG": 2400,
+    "totalWeightG": 1800,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",

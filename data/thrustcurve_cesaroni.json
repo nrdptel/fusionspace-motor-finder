@@ -47,13 +47,13 @@
     "maxThrustN": 99.9,
     "motorId": "5f4294d200023100000003b8",
     "propInfo": "Vmax",
-    "propWeightG": 104,
+    "propWeightG": 10.4,
     "source_url": "https://www.thrustcurve.org/motors/Cesaroni/25E75-17A/",
     "sparky": false,
     "totImpulseNs": 24.8,
     "totalWeightG": 52,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -1675,7 +1675,7 @@
     "caseInfo": "Pro29-4G",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H118",
-    "dataFiles": 3,
+    "dataFiles": 2,
     "delayAdjustable": true,
     "delays": "3,5,7,9,12",
     "designation": "216H118-12A",
@@ -3504,7 +3504,7 @@
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
-    "maxThrustN": 238.3,
+    "maxThrustN": 301.9,
     "motorId": "5f4294d2000231000000039c",
     "propInfo": "Green3",
     "propWeightG": 376,
@@ -3513,7 +3513,7 @@
     "totImpulseNs": 650.3,
     "totalWeightG": 654.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -8116,7 +8116,7 @@
     "certDate": "2002-10-17",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "O5100",
-    "dataFiles": 4,
+    "dataFiles": 2,
     "delayAdjustable": false,
     "delays": "P",
     "designation": "29990O5100-P",

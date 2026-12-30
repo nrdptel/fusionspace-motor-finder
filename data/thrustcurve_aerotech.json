@@ -951,7 +951,7 @@
   {
     "availability": "regular",
     "avgThrustN": 62,
-    "burnTimeS": 1.13,
+    "burnTimeS": 0.8,
     "caseInfo": "RMS-29/60",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "F62",
@@ -964,7 +964,7 @@
     "length": 89,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 56.5,
+    "maxThrustN": 76,
     "motorId": "5f4294d2000231000000004d",
     "nozzleExitDiameter": 6.35,
     "nozzleThroatDiameter": 3.18,
@@ -975,7 +975,7 @@
     "totImpulseNs": 51,
     "totalWeightG": 109,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -1311,7 +1311,7 @@
     "length": 111.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 64.33,
+    "maxThrustN": 74.57,
     "motorId": "5f5e57811e865c0004c955d8",
     "propInfo": "Classic",
     "propWeightG": 30,
@@ -1320,7 +1320,7 @@
     "totImpulseNs": 66.2,
     "totalWeightG": 81.4,
     "type": "SU",
-    "updatedOn": "2021-07-03"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -2189,7 +2189,7 @@
     "certDate": "2008-07-23",
     "certOrg": "National Association of Rocketry",
     "commonName": "G78",
-    "dataFiles": 4,
+    "dataFiles": 3,
     "delayAdjustable": false,
     "delays": "4,6,7,8,10",
     "designation": "G78G/L",
@@ -2966,6 +2966,37 @@
   },
   {
     "availability": "regular",
+    "avgThrustN": 211.79,
+    "burnTimeS": 0.99,
+    "caseInfo": "RMS-29/240",
+    "certDate": "2001-05-07",
+    "certOrg": "National Association of Rocketry",
+    "commonName": "H210",
+    "dataFiles": 2,
+    "delayAdjustable": true,
+    "delays": "6,8,10,12,14",
+    "designation": "H210R",
+    "diameter": 29,
+    "impulseClass": "H",
+    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/H210.pdf",
+    "length": 238,
+    "manufacturer": "AeroTech",
+    "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 264.92,
+    "motorId": "5f4294d2000231000000008c",
+    "nozzleExitDiameter": 11.13,
+    "nozzleThroatDiameter": 5.41,
+    "propInfo": "Redline",
+    "propWeightG": 110.8,
+    "source_url": "https://www.thrustcurve.org/motors/AeroTech/H210R/",
+    "sparky": false,
+    "totImpulseNs": 209.67,
+    "totalWeightG": 246.4,
+    "type": "reload",
+    "updatedOn": "2026-12-30"
+  },
+  {
+    "availability": "regular",
     "avgThrustN": 130,
     "burnTimeS": 1.65,
     "caseInfo": "RMS-38/240",
@@ -3008,7 +3039,7 @@
     "length": 213.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 43.51,
+    "maxThrustN": 50.42,
     "motorId": "5f5e58171e865c0004c955f8",
     "nozzleExitDiameter": 6.35,
     "nozzleThroatDiameter": 3.4,
@@ -3019,7 +3050,7 @@
     "totImpulseNs": 211.19,
     "totalWeightG": 203.4,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "OOP",
@@ -3047,37 +3078,6 @@
     "totalWeightG": 224,
     "type": "SU",
     "updatedOn": "2019-04-17"
-  },
-  {
-    "availability": "regular",
-    "avgThrustN": 215.41,
-    "burnTimeS": 1,
-    "caseInfo": "RMS-29/240",
-    "certDate": "1996-07-07",
-    "certOrg": "National Association of Rocketry",
-    "commonName": "H210",
-    "dataFiles": 2,
-    "delayAdjustable": true,
-    "delays": "6,8,10,12,14",
-    "designation": "H210R",
-    "diameter": 29,
-    "impulseClass": "H",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/H210.pdf",
-    "length": 238,
-    "manufacturer": "AeroTech",
-    "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 275.73,
-    "motorId": "5f4294d2000231000000008c",
-    "nozzleExitDiameter": 11.13,
-    "nozzleThroatDiameter": 5.41,
-    "propInfo": "Redline",
-    "propWeightG": 106.39999999999999,
-    "source_url": "https://www.thrustcurve.org/motors/AeroTech/H210R/",
-    "sparky": false,
-    "totImpulseNs": 215.41,
-    "totalWeightG": 246.4,
-    "type": "reload",
-    "updatedOn": "2026-12-25"
   },
   {
     "availability": "regular",
@@ -3982,7 +3982,7 @@
     "avgThrustN": 245,
     "burnTimeS": 1.4,
     "caseInfo": "RMS-38/360",
-    "certOrg": "Unknown",
+    "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I245",
     "dataFiles": 2,
     "delayAdjustable": true,
@@ -4003,7 +4003,7 @@
     "totImpulseNs": 351,
     "totalWeightG": 365,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -5258,7 +5258,7 @@
     "updatedOn": "2026-12-25"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 615.06,
     "burnTimeS": 1.2,
     "caseInfo": "RMS-54/852",
@@ -5284,7 +5284,7 @@
     "totImpulseNs": 745.45,
     "totalWeightG": 801.6999999999999,
     "type": "reload",
-    "updatedOn": "2021-10-19"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -5470,7 +5470,7 @@
     "certDate": "2006-05-30",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J1299",
-    "dataFiles": 3,
+    "dataFiles": 2,
     "delayAdjustable": false,
     "delays": "P",
     "designation": "J1299N",
@@ -6204,7 +6204,7 @@
     "designation": "K62N",
     "diameter": 54,
     "impulseClass": "K",
-    "length": 274,
+    "length": 374.3,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
     "maxThrustN": 258.7,
@@ -6218,7 +6218,7 @@
     "totImpulseNs": 1438.5,
     "totalWeightG": 1277,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2026-12-30"
   },
   {
     "availability": "regular",
@@ -7693,7 +7693,7 @@
     "caseInfo": "RMS-98/5120",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "L1500",
-    "dataFiles": 3,
+    "dataFiles": 2,
     "delayAdjustable": false,
     "delays": "P",
     "designation": "L1500T",
@@ -8746,7 +8746,7 @@
     "certDate": "2008-08-25",
     "certOrg": "National Association of Rocketry",
     "commonName": "N1000",
-    "dataFiles": 2,
+    "dataFiles": 1,
     "delayAdjustable": false,
     "delays": "P",
     "designation": "N1000W",
