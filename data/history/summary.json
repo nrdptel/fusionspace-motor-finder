@@ -16330,13 +16330,13 @@
   "https://www.siriusrocketry.biz/ishop/aerotech-high-power-h283st-14a-38mm-dms-hazmat-1872.html": {
     "currently_in_stock": false,
     "status_current": "out_of_stock",
-    "first_seen_at": "2026-07-03T19:03:59+00:00",
+    "first_seen_at": "2026-07-03T19:29:02+00:00",
     "last_change_at": "2026-07-03T19:29:02+00:00",
     "last_in_stock_at": null,
     "last_restock_at": null,
     "restock_count": 0,
     "price_current_cents": 5579,
-    "price_prev_cents": 4949,
+    "price_prev_cents": null,
     "price_low_cents": 5579,
     "price_high_cents": 5579
   },
@@ -25857,10 +25857,10 @@
     "price_high_cents": 18900
   },
   "https://lokiresearch.com/secure/storeDetail.asp?id=799020355121128": {
-    "currently_in_stock": true,
-    "status_current": "in_stock",
+    "currently_in_stock": false,
+    "status_current": "out_of_stock",
     "first_seen_at": "2026-11-30T20:00:35+00:00",
-    "last_change_at": "2026-12-29T05:02:48+00:00",
+    "last_change_at": "2026-12-30T19:00:40+00:00",
     "last_in_stock_at": "2026-12-29T05:02:48+00:00",
     "last_restock_at": "2026-12-29T05:02:48+00:00",
     "restock_count": 1,
