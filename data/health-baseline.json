@@ -28,11 +28,11 @@
     ],
     "chronic": false,
     "count": 253.00000000000006,
-    "samples": 5139,
+    "samples": 5140,
     "stock": 0.0,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "amw": {
     "carry_window": [
@@ -63,11 +63,11 @@
     ],
     "chronic": false,
     "count": 249.00000000000006,
-    "samples": 4838,
+    "samples": 4839,
     "stock": 60.000000000000014,
     "streak": 0,
-    "unmatched": 9.304043364811078e-192,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "unmatched": 6.978032523608308e-192,
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "balsa_machining": {
     "carry_window": [
@@ -98,11 +98,11 @@
     ],
     "chronic": false,
     "count": 204.0,
-    "samples": 5197,
+    "samples": 5198,
     "stock": 1.0000000000000004,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "buyrocketmotors": {
     "carry_window": [
@@ -133,18 +133,17 @@
     ],
     "chronic": false,
     "count": 280.9999999999999,
-    "samples": 5108,
-    "stock": 54.00000007559481,
+    "samples": 5109,
+    "stock": 54.00000005669611,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "csrocketry": {
     "carry_window": [
       0,
       0,
       0,
-      0,
       1,
       0,
       0,
@@ -163,16 +162,17 @@
       0,
       0,
       1,
+      0,
       0,
       0
     ],
     "chronic": false,
     "count": 534.0000000000002,
-    "samples": 5160,
-    "stock": 79.00000000011397,
+    "samples": 5161,
+    "stock": 79.00000000008548,
     "streak": 0,
     "unmatched": 0.9999999999999998,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "erockets": {
     "carry_window": [
@@ -195,19 +195,19 @@
       0,
       0,
       0,
-      0,
       1,
+      0,
       0,
       0,
       0
     ],
     "chronic": false,
     "count": 63.999999999999986,
-    "samples": 3375,
-    "stock": 28.994348758733008,
+    "samples": 3376,
+    "stock": 28.995761569049755,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "loki": {
     "carry_window": [
@@ -238,15 +238,14 @@
     ],
     "chronic": false,
     "count": 50.0,
-    "samples": 5223,
-    "stock": 28.042234380936563,
+    "samples": 5224,
+    "stock": 28.031675785702422,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "moto_joe": {
     "carry_window": [
-      0,
       1,
       0,
       0,
@@ -269,15 +268,16 @@
       0,
       1,
       1,
+      0,
       0
     ],
     "chronic": true,
     "count": 527.9999999999998,
-    "samples": 4703,
+    "samples": 4704,
     "stock": 4.000000000000002,
     "streak": 0,
     "unmatched": 1.0,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "newcenturyrocketry": {
     "carry_window": [
@@ -308,11 +308,11 @@
     ],
     "chronic": false,
     "count": 92.00000000000003,
-    "samples": 4779,
+    "samples": 4780,
     "stock": 56.000000000000014,
     "streak": 0,
     "unmatched": 0.0,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "performancehobbies": {
     "carry_window": [
@@ -343,15 +343,14 @@
     ],
     "chronic": false,
     "count": 597.9999999999998,
-    "samples": 5221,
-    "stock": 41.00010711905209,
+    "samples": 5222,
+    "stock": 41.00008033928907,
     "streak": 0,
     "unmatched": 2.000000000000001,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "sirius": {
     "carry_window": [
-      0,
       1,
       0,
       0,
@@ -374,15 +373,16 @@
       0,
       1,
       1,
-      1
+      1,
+      0
     ],
     "chronic": true,
-    "count": 290.0214056805877,
-    "samples": 4274,
-    "stock": 101.999556182118,
+    "count": 290.0160542604408,
+    "samples": 4275,
+    "stock": 101.9996671365885,
     "streak": 0,
-    "unmatched": 0.001337855036737778,
-    "updated_at": "2026-12-31T02:07:21+00:00"
+    "unmatched": 0.0010033912775533334,
+    "updated_at": "2026-12-31T06:07:22+00:00"
   },
   "wildman": {
     "carry_window": [
@@ -413,10 +413,10 @@
     ],
     "chronic": false,
     "count": 484.0000000000001,
-    "samples": 5034,
-    "stock": 77.02378904780689,
+    "samples": 5035,
+    "stock": 77.01784178585517,
     "streak": 0,
     "unmatched": 1.9999999999999996,
-    "updated_at": "2026-12-31T05:05:17+00:00"
+    "updated_at": "2026-12-31T06:07:22+00:00"
   }
 }
