@@ -2114,7 +2114,7 @@
     "caseInfo": "Pro38-2G",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H110",
-    "dataFiles": 2,
+    "dataFiles": 3,
     "delayAdjustable": true,
     "delays": "5,7,9,11,14",
     "designation": "269H110-14A",
