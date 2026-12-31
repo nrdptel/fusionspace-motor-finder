@@ -1311,7 +1311,7 @@
     "length": 111.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 74.57,
+    "maxThrustN": 64.33,
     "motorId": "5f5e57811e865c0004c955d8",
     "propInfo": "Classic",
     "propWeightG": 30,
@@ -1320,7 +1320,7 @@
     "totImpulseNs": 66.2,
     "totalWeightG": 81.4,
     "type": "SU",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2026-12-31"
   },
   {
     "availability": "regular",
@@ -3039,7 +3039,7 @@
     "length": 213.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 50.42,
+    "maxThrustN": 43.51,
     "motorId": "5f5e58171e865c0004c955f8",
     "nozzleExitDiameter": 6.35,
     "nozzleThroatDiameter": 3.4,
@@ -3050,7 +3050,7 @@
     "totImpulseNs": 211.19,
     "totalWeightG": 203.4,
     "type": "SU",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2026-12-31"
   },
   {
     "availability": "OOP",
