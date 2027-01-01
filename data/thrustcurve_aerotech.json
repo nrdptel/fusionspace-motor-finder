@@ -1139,13 +1139,13 @@
     "maxThrustN": 61.3,
     "motorId": "5f4294d20002310000000251",
     "propInfo": "Blue Thunder",
-    "propWeightG": 31,
+    "propWeightG": 30,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/F32T/",
     "sparky": false,
     "totImpulseNs": 56.9,
     "totalWeightG": 64,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1745,13 +1745,13 @@
     "maxThrustN": 173.9,
     "motorId": "5f4294d20002310000000247",
     "propInfo": "8222ALF",
-    "propWeightG": 44,
+    "propWeightG": 38.6,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/G142/",
     "sparky": false,
     "totImpulseNs": 84.3,
     "totalWeightG": 98,
     "type": "SU",
-    "updatedOn": "2024-11-22"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1999,13 +1999,13 @@
     "maxThrustN": 100.5,
     "motorId": "5f4294d20002310000000246",
     "propInfo": "Redline",
-    "propWeightG": 64,
+    "propWeightG": 59.1,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/G77R%2FL/",
     "sparky": false,
     "totImpulseNs": 102.86,
     "totalWeightG": 122.5,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2087,13 +2087,13 @@
     "nozzleExitDiameter": 7.95,
     "nozzleThroatDiameter": 3.96,
     "propInfo": "Redline",
-    "propWeightG": 64,
+    "propWeightG": 56.9,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/G71R/",
     "sparky": false,
     "totImpulseNs": 107,
     "totalWeightG": 147,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2115,13 +2115,13 @@
     "maxThrustN": 93.9,
     "motorId": "5f4294d20002310000000245",
     "propInfo": "White Lightning",
-    "propWeightG": 65,
+    "propWeightG": 60.1,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/G79W%2FL/",
     "sparky": false,
     "totImpulseNs": 108.3,
     "totalWeightG": 124,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3247,13 +3247,13 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 5.59,
     "propInfo": "White Lightning",
-    "propWeightG": 82,
+    "propWeightG": 121,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/HP-H135W/",
     "sparky": false,
     "totImpulseNs": 225.84,
     "totalWeightG": 212,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4145,13 +4145,13 @@
     "nozzleExitDiameter": 7.95,
     "nozzleThroatDiameter": 3.58,
     "propInfo": "Warp 9",
-    "propWeightG": 205,
+    "propWeightG": 190.8,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I49N/",
     "sparky": false,
     "totImpulseNs": 383,
     "totalWeightG": 398,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4500,13 +4500,13 @@
     "nozzleExitDiameter": 7.95,
     "nozzleThroatDiameter": 3.96,
     "propInfo": "White Lightning/Warp 9",
-    "propWeightG": 272,
+    "propWeightG": 251.7,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I59WN/",
     "sparky": false,
     "totImpulseNs": 486,
     "totalWeightG": 487,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5520,8 +5520,8 @@
   },
   {
     "availability": "regular",
-    "avgThrustN": 92.4,
-    "burnTimeS": 10.2,
+    "avgThrustN": 86.94,
+    "burnTimeS": 10.773,
     "caseInfo": "RMS-54/852",
     "certDate": "2009-10-17",
     "certOrg": "Tripoli Rocketry Association, Inc.",
@@ -5535,18 +5535,18 @@
     "length": 231,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 151.95,
+    "maxThrustN": 127.24,
     "motorId": "5f4294d20002310000000309",
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 4.57,
     "propInfo": "Warp 9",
-    "propWeightG": 556,
+    "propWeightG": 479.7,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J99N/",
     "sparky": false,
-    "totImpulseNs": 945.2,
-    "totalWeightG": 899,
+    "totImpulseNs": 935.24,
+    "totalWeightG": 893.5,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6035,13 +6035,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 10.26,
     "propInfo": "Classic",
-    "propWeightG": 493,
+    "propWeightG": 650,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/K400C/",
     "sparky": false,
     "totImpulseNs": 1304,
     "totalWeightG": 1194,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6709,13 +6709,13 @@
     "nozzleExitDiameter": 31.75,
     "nozzleThroatDiameter": 15.88,
     "propInfo": "White Lightning/Warp 9",
-    "propWeightG": 1456,
+    "propWeightG": 1361,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/K455NW-17/",
     "sparky": false,
     "totImpulseNs": 2327.9,
     "totalWeightG": 2285.8,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7296,13 +7296,13 @@
     "nozzleExitDiameter": 47.63,
     "nozzleThroatDiameter": 17.4,
     "propInfo": "Super White Lightning",
-    "propWeightG": 1964,
+    "propWeightG": 1827,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L1256WS/",
     "sparky": false,
     "totImpulseNs": 3784.98,
     "totalWeightG": 3755.7,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8496,13 +8496,13 @@
     "nozzleInfo": "Medusa: center + 4 outer open",
     "nozzleThroatDiameter": 16.71,
     "propInfo": "White Lightning",
-    "propWeightG": 5540,
+    "propWeightG": 5300,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M750W/",
     "sparky": false,
     "totImpulseNs": 9325,
     "totalWeightG": 8776,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8761,13 +8761,13 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 19.84,
     "propInfo": "White Lightning",
-    "propWeightG": 8293,
+    "propWeightG": 7925,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/N1000W/",
     "sparky": false,
     "totImpulseNs": 14126,
     "totalWeightG": 12771,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
