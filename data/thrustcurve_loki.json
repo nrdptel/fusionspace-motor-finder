@@ -319,6 +319,7 @@
     "designation": "H500-LW",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/38mm_H500_instructions.pdf",
     "length": 295,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -330,7 +331,7 @@
     "totImpulseNs": 317,
     "totalWeightG": 460,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -375,6 +376,7 @@
     "designation": "I110-LW",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/38mm%20White%20I110%20Moonburner.pdf",
     "length": 298,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -389,7 +391,7 @@
     "totImpulseNs": 487.8,
     "totalWeightG": 588,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -466,6 +468,7 @@
     "designation": "I426LB",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://www.lokiresearch.com/secure/storeDetail.asp?id=418202411515868",
     "length": 306.8,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -480,7 +483,7 @@
     "totImpulseNs": 505.04,
     "totalWeightG": 553.1,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -590,6 +593,7 @@
     "designation": "J474-CT",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/38mm%20Cocktail%20Aug%202019.pdf",
     "length": 416.9,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -604,7 +608,7 @@
     "totImpulseNs": 709.1,
     "totalWeightG": 755.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -651,6 +655,7 @@
     "designation": "J-326-LR",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/38mm%20Red%20Aug%202019.pdf",
     "length": 417,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -665,7 +670,7 @@
     "totImpulseNs": 732.9,
     "totalWeightG": 766,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -741,6 +746,7 @@
     "designation": "J350-SF",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20Spitfire.pdf",
     "length": 327,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -755,7 +761,7 @@
     "totImpulseNs": 931,
     "totalWeightG": 1260,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -770,6 +776,7 @@
     "designation": "J650-SF",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/38mm%20Spitfire%201200%20case.pdf",
     "length": 625,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -784,7 +791,7 @@
     "totImpulseNs": 942,
     "totalWeightG": 1143,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -799,6 +806,7 @@
     "designation": "J820-LW",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20White%201200.pdf",
     "length": 330,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -813,7 +821,7 @@
     "totImpulseNs": 1108,
     "totalWeightG": 1210,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -828,6 +836,7 @@
     "designation": "J525-LW",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20White%201200.pdf",
     "length": 330,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -842,7 +851,7 @@
     "totImpulseNs": 1112.5,
     "totalWeightG": 1240,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -857,6 +866,7 @@
     "designation": "J175-LW",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20White%201200.pdf",
     "length": 330,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -871,7 +881,7 @@
     "totImpulseNs": 1146.3,
     "totalWeightG": 1250,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -887,6 +897,7 @@
     "designation": "J300LR",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20Red.pdf",
     "length": 327,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -901,7 +912,7 @@
     "totImpulseNs": 1208,
     "totalWeightG": 1315,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -916,6 +927,7 @@
     "designation": "J1000-LW",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/38mm%20White%201200%20case.pdf",
     "length": 625,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -930,7 +942,7 @@
     "totImpulseNs": 1220,
     "totalWeightG": 1143,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -946,6 +958,7 @@
     "designation": "J1026CT",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/38mm%20Red%20Blue%20Cocktail%201200%20case.pdf",
     "length": 625.5,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -960,7 +973,7 @@
     "totImpulseNs": 1267,
     "totalWeightG": 1172,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1037,6 +1050,7 @@
     "designation": "K627LR",
     "diameter": 38,
     "impulseClass": "K",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/38mm%20Red%201200%20case.pdf",
     "length": 625.48,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1051,7 +1065,7 @@
     "totImpulseNs": 1519,
     "totalWeightG": 1236,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1066,6 +1080,7 @@
     "designation": "K250-LW",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20White%202000%20case.pdf",
     "length": 499,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1080,7 +1095,7 @@
     "totImpulseNs": 1607.7,
     "totalWeightG": 1791,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1095,6 +1110,7 @@
     "designation": "K690-SF",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20Spitfire.pdf",
     "length": 498,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1109,7 +1125,7 @@
     "totImpulseNs": 1616,
     "totalWeightG": 1800,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1124,6 +1140,7 @@
     "designation": "K960-LW",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20White%202000%20case.pdf",
     "length": 499,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1138,7 +1155,7 @@
     "totImpulseNs": 1946.45,
     "totalWeightG": 1746,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1154,6 +1171,7 @@
     "designation": "K527LR",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20Red.pdf",
     "length": 492,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1168,7 +1186,7 @@
     "totImpulseNs": 1983,
     "totalWeightG": 1973,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1183,6 +1201,7 @@
     "designation": "K830-SF",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20Spitfire.pdf",
     "length": 726,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1197,7 +1216,7 @@
     "totImpulseNs": 2287,
     "totalWeightG": 2400,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1212,6 +1231,7 @@
     "designation": "K350-LW",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm_K350_L1400_instructions.pdf",
     "length": 736,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1226,7 +1246,7 @@
     "totImpulseNs": 2527,
     "totalWeightG": 2540,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1241,6 +1261,7 @@
     "designation": "L1400-LW",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm_K350_L1400_instructions.pdf",
     "length": 736,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1255,7 +1276,7 @@
     "totImpulseNs": 2850.6,
     "totalWeightG": 2540,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1270,6 +1291,7 @@
     "designation": "L780-SF",
     "diameter": 76,
     "impulseClass": "L",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Spitfire.pdf",
     "length": 498,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1284,7 +1306,7 @@
     "totImpulseNs": 3006,
     "totalWeightG": 3500,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1299,6 +1321,7 @@
     "designation": "L480-LR",
     "diameter": 76,
     "impulseClass": "L",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Red.pdf",
     "length": 498,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1313,7 +1336,7 @@
     "totImpulseNs": 3200,
     "totalWeightG": 3538,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1328,6 +1351,7 @@
     "designation": "L930-LW",
     "diameter": 76,
     "impulseClass": "L",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20White.pdf",
     "length": 499,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1342,7 +1366,7 @@
     "totImpulseNs": 3587.18,
     "totalWeightG": 3538,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1358,6 +1382,7 @@
     "designation": "L1040LR",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20Red%202800.pdf",
     "length": 736,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1372,7 +1397,7 @@
     "totImpulseNs": 3707,
     "totalWeightG": 2962,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1388,6 +1413,7 @@
     "designation": "L1482-LB",
     "diameter": 76,
     "impulseClass": "L",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Blue.pdf",
     "length": 497,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1402,7 +1428,7 @@
     "totImpulseNs": 3881.95,
     "totalWeightG": 3538,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1418,6 +1444,7 @@
     "designation": "L840CT",
     "diameter": 76,
     "impulseClass": "L",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Red%20Blue%20Cocktail.pdf",
     "length": 498,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1432,7 +1459,7 @@
     "totImpulseNs": 3889,
     "totalWeightG": 3748,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1448,6 +1475,7 @@
     "designation": "L2050LW",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20White%204000%20L2050.pdf",
     "length": 1113.8,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1462,7 +1490,7 @@
     "totImpulseNs": 4802,
     "totalWeightG": 4056,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1477,6 +1505,7 @@
     "designation": "M1200-SF",
     "diameter": 76,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Spitfire.pdf",
     "length": 785,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1491,7 +1520,7 @@
     "totImpulseNs": 5122.6,
     "totalWeightG": 5368,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1507,6 +1536,7 @@
     "designation": "M1378LR",
     "diameter": 54,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/54mm%20Red%204000.pdf",
     "length": 1108,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1521,7 +1551,7 @@
     "totImpulseNs": 5363,
     "totalWeightG": 4331,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1536,6 +1566,7 @@
     "designation": "M900-LR",
     "diameter": 76,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Red.pdf",
     "length": 785,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1550,7 +1581,7 @@
     "totImpulseNs": 5477,
     "totalWeightG": 5530,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1565,6 +1596,7 @@
     "designation": "M1882-LW",
     "diameter": 76,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20White.pdf",
     "length": 787,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1579,7 +1611,7 @@
     "totImpulseNs": 6303,
     "totalWeightG": 5533.83,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1594,6 +1626,7 @@
     "designation": "M2550-LB",
     "diameter": 76,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Blue.pdf",
     "length": 785,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1608,7 +1641,7 @@
     "totImpulseNs": 6502,
     "totalWeightG": 5530,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1624,6 +1657,7 @@
     "designation": "M1650LC",
     "diameter": 76,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Red%20Blue%20Cocktail.pdf",
     "length": 784,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1638,7 +1672,7 @@
     "totImpulseNs": 6535,
     "totalWeightG": 5630,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1654,6 +1688,7 @@
     "designation": "M1969SF",
     "diameter": 76,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20M1969%20Spitfire.pdf",
     "length": 1038,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1668,7 +1703,7 @@
     "totImpulseNs": 7296,
     "totalWeightG": 7189,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1683,6 +1718,7 @@
     "designation": "M3000-LW",
     "diameter": 76,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20White%20M3k.pdf",
     "length": 1038,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1697,7 +1733,7 @@
     "totImpulseNs": 8838,
     "totalWeightG": 7160,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1713,6 +1749,7 @@
     "designation": "M3464LB",
     "diameter": 76,
     "impulseClass": "M",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/76mm%20Blue%208000%20case.pdf",
     "length": 1038,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1727,7 +1764,7 @@
     "totImpulseNs": 9395,
     "totalWeightG": 7597,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1742,6 +1779,7 @@
     "designation": "N3800-LW",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://www.lokiresearch.com/images/Documents/98mm_N3800_instructions.pdf",
     "length": 1016,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1755,7 +1793,7 @@
     "totImpulseNs": 12500,
     "totalWeightG": 11600,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1771,6 +1809,7 @@
     "designation": "N5500LW",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://www.lokiresearch.com/secure/storeDetail.asp?id=4420245464133",
     "length": 1382.7,
     "manufacturer": "Loki Research",
     "manufacturerAbbrev": "Loki",
@@ -1783,6 +1822,6 @@
     "totImpulseNs": 19137,
     "totalWeightG": 14855,
     "type": "reload",
-    "updatedOn": "2024-04-22"
+    "updatedOn": "2027-01-01"
   }
 ]

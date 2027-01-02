@@ -13,6 +13,7 @@
     "designation": "24E22-13A",
     "diameter": 24,
     "impulseClass": "E",
+    "infoUrl": "https://pro38.com/products/p24-1g/24e22-13a/",
     "length": 69,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -25,10 +26,10 @@
     "totImpulseNs": 24.2,
     "totalWeightG": 56.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 74.3,
     "burnTimeS": 0.33,
     "caseInfo": "Pro24-1G",
@@ -53,7 +54,7 @@
     "totImpulseNs": 24.8,
     "totalWeightG": 52,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -69,6 +70,7 @@
     "designation": "26E31-15A",
     "diameter": 24,
     "impulseClass": "E",
+    "infoUrl": "https://pro38.com/products/p24-1g/26e31-15a/",
     "length": 69,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -81,7 +83,7 @@
     "totImpulseNs": 26.1,
     "totalWeightG": 52,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -97,19 +99,20 @@
     "designation": "41F36-11A",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p29-1g/41f36-11a/",
     "length": 98,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
     "maxThrustN": 72.7,
     "motorId": "5f4294d200023100000002b8",
     "propInfo": "Smoky Sam",
-    "propWeightG": 69,
+    "propWeightG": 29.5,
     "source_url": "https://www.thrustcurve.org/motors/Cesaroni/41F36-11A/",
     "sparky": false,
     "totImpulseNs": 41.2,
     "totalWeightG": 104,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -125,6 +128,7 @@
     "designation": "50F51-13A",
     "diameter": 24,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p24-2g/50f51-13a/",
     "length": 101,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -137,13 +141,14 @@
     "totImpulseNs": 49.9,
     "totalWeightG": 73,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 36.4,
     "burnTimeS": 1.42,
     "caseInfo": "Pro29-1G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "F36",
     "dataFiles": 2,
@@ -152,6 +157,7 @@
     "designation": "51F36-14A",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p29-1g/51f36-14a/",
     "length": 98,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -164,7 +170,7 @@
     "totImpulseNs": 51.5,
     "totalWeightG": 101,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -180,6 +186,7 @@
     "designation": "53F32-12A",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p29-1g/53f32-12a/",
     "length": 98,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -192,7 +199,7 @@
     "totImpulseNs": 52.8,
     "totalWeightG": 107,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -208,6 +215,7 @@
     "designation": "53F70-14A",
     "diameter": 24,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p24-2g/53f70-14a/",
     "length": 101,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -220,7 +228,7 @@
     "totImpulseNs": 52.9,
     "totalWeightG": 73,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -236,6 +244,7 @@
     "designation": "55F29-12A",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p29-1g/55f29-12a/",
     "length": 98,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -248,7 +257,7 @@
     "totImpulseNs": 54.8,
     "totalWeightG": 105.8,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -264,23 +273,24 @@
     "designation": "56F31-12A",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p29-1g/56f31-12a/",
     "length": 98,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
     "maxThrustN": 65,
     "motorId": "5f4294d20002310000000411",
     "propInfo": "Classic",
-    "propWeightG": 70,
+    "propWeightG": 25.7,
     "source_url": "https://www.thrustcurve.org/motors/Cesaroni/56F31-12A/",
     "sparky": false,
     "totImpulseNs": 55.5,
     "totalWeightG": 102,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP56F120-14A",
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 123.4,
     "burnTimeS": 0.45,
     "caseInfo": "Pro29-1G",
@@ -305,7 +315,7 @@
     "totImpulseNs": 56,
     "totalWeightG": 106.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -321,6 +331,7 @@
     "designation": "57F59-12A",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p29-1g/57f59-12a/",
     "length": 98,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -333,7 +344,7 @@
     "totImpulseNs": 57,
     "totalWeightG": 99,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP60F50-13A",
@@ -350,6 +361,7 @@
     "designation": "60F50-13A",
     "diameter": 24,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p24-3g/60f50-13a/",
     "length": 133,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -362,7 +374,7 @@
     "totImpulseNs": 59.7,
     "totalWeightG": 93.9,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -378,6 +390,7 @@
     "designation": "68F79-13A",
     "diameter": 24,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p24-3g/68f79-13a/",
     "length": 133,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -390,11 +403,11 @@
     "totImpulseNs": 67.8,
     "totalWeightG": 107.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP68F240-15A",
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 236.2,
     "burnTimeS": 0.29,
     "caseInfo": "Pro24-3G",
@@ -419,7 +432,7 @@
     "totImpulseNs": 68.3,
     "totalWeightG": 91.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -435,6 +448,7 @@
     "designation": "73F30-6A",
     "diameter": 24,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p24-3g/73f30-6a/",
     "length": 133,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -447,7 +461,7 @@
     "totImpulseNs": 73.1,
     "totalWeightG": 102.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP75F85-15A",
@@ -464,6 +478,7 @@
     "designation": "74F85-15A",
     "diameter": 24,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p24-3g/74f85-15a/",
     "length": 133,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -476,7 +491,7 @@
     "totImpulseNs": 73.6,
     "totalWeightG": 96,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -492,6 +507,7 @@
     "designation": "75F51-12A",
     "diameter": 24,
     "impulseClass": "F",
+    "infoUrl": "https://pro38.com/products/p24-3g/75f51-12a/",
     "length": 133,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -504,7 +520,7 @@
     "totImpulseNs": 75,
     "totalWeightG": 95,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP84G88-11A",
@@ -521,6 +537,7 @@
     "designation": "84G88-11A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-2g/84g88-11a/",
     "length": 142,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -533,7 +550,7 @@
     "totImpulseNs": 84.3,
     "totalWeightG": 152,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP93G80-14A",
@@ -550,6 +567,7 @@
     "designation": "93G80-14A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-2g/93g80-14a/",
     "length": 142,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -562,7 +580,7 @@
     "totImpulseNs": 92.9,
     "totalWeightG": 143.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP107G83-14A",
@@ -570,6 +588,7 @@
     "avgThrustN": 83.1,
     "burnTimeS": 1.29,
     "caseInfo": "Pro29-2G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "G83",
     "dataFiles": 2,
@@ -578,6 +597,7 @@
     "designation": "107G83-14A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-2g/107g83-14a/",
     "length": 142,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -590,13 +610,14 @@
     "totImpulseNs": 107.4,
     "totalWeightG": 145,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 57.2,
     "burnTimeS": 1.89,
     "caseInfo": "Pro29-2G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "G57",
     "dataFiles": 2,
@@ -605,6 +626,7 @@
     "designation": "108G57-12A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-2g/108g57-12a/",
     "length": 142,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -617,7 +639,7 @@
     "totImpulseNs": 107.8,
     "totalWeightG": 146,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP108G68-13A",
@@ -634,6 +656,7 @@
     "designation": "108G68-13A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-2g/108g68-13a/",
     "length": 142,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -646,11 +669,11 @@
     "totImpulseNs": 107.8,
     "totalWeightG": 155.9,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP110G250-14A",
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 243.7,
     "burnTimeS": 0.45,
     "caseInfo": "Pro29-2G",
@@ -675,7 +698,7 @@
     "totImpulseNs": 110,
     "totalWeightG": 141.3,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP114G100-14A",
@@ -692,6 +715,7 @@
     "designation": "114G100-14A",
     "diameter": 24,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p24-6g/114g100-14a/",
     "length": 228,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -704,7 +728,7 @@
     "totImpulseNs": 114.5,
     "totalWeightG": 159,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP116G126-13A",
@@ -721,6 +745,7 @@
     "designation": "116G126-13A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-2g/116g126-13a/",
     "length": 142,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -733,7 +758,7 @@
     "totImpulseNs": 116,
     "totalWeightG": 145,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP117G69-14A",
@@ -750,6 +775,7 @@
     "designation": "117G69-14A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/117g69-14a/",
     "length": 127,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -762,7 +788,7 @@
     "totImpulseNs": 121.1,
     "totalWeightG": 197,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP125G131-14A",
@@ -779,6 +805,7 @@
     "designation": "125G131-14A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-3g/125g131-14a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -791,7 +818,7 @@
     "totImpulseNs": 125.2,
     "totalWeightG": 200,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -807,6 +834,7 @@
     "designation": "127G46-11A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/127g46-11a/",
     "length": 127,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -819,11 +847,11 @@
     "totImpulseNs": 127.3,
     "totalWeightG": 197,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP128G185-12A",
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 183.3,
     "burnTimeS": 0.69,
     "caseInfo": "Pro38-1G",
@@ -836,6 +864,7 @@
     "designation": "128G185-12A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/128g185-12a/",
     "length": 127,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -848,7 +877,7 @@
     "totImpulseNs": 128,
     "totalWeightG": 188.4,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP129G79-13A",
@@ -865,6 +894,7 @@
     "designation": "129G79-13A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/129g79-13a/",
     "length": 125,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -877,7 +907,7 @@
     "totImpulseNs": 129,
     "totalWeightG": 226,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP131G84-10A",
@@ -894,6 +924,7 @@
     "designation": "131G84-10A",
     "diameter": 24,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p24-6g/131g84-10a/",
     "length": 228,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -906,7 +937,7 @@
     "totImpulseNs": 131,
     "totalWeightG": 172,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP134G60-14A",
@@ -923,6 +954,7 @@
     "designation": "134G60-14A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/134g60-14a/",
     "length": 127,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -935,7 +967,7 @@
     "totImpulseNs": 134.2,
     "totalWeightG": 206,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP137G58-13A",
@@ -952,6 +984,7 @@
     "designation": "137G58-13A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/137g58-13a/",
     "length": 127,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -964,7 +997,7 @@
     "totImpulseNs": 136.8,
     "totalWeightG": 212.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP137G127-14A",
@@ -981,6 +1014,7 @@
     "designation": "137G127-14A",
     "diameter": 24,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p24-6g/137g127-14a/",
     "length": 228,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -993,7 +1027,7 @@
     "totImpulseNs": 137.3,
     "totalWeightG": 166,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP138G106-14A",
@@ -1001,6 +1035,7 @@
     "avgThrustN": 106,
     "burnTimeS": 1.31,
     "caseInfo": "Pro29-3G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "G106",
     "dataFiles": 2,
@@ -1009,6 +1044,7 @@
     "designation": "138G106-14A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-3g/138g106-14a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1021,7 +1057,7 @@
     "totImpulseNs": 138.3,
     "totalWeightG": 187,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP139G107-12A",
@@ -1029,6 +1065,7 @@
     "avgThrustN": 106.9,
     "burnTimeS": 1.3,
     "caseInfo": "Pro24-6G",
+    "certDate": "2010-04-20",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "G107",
     "dataFiles": 2,
@@ -1037,6 +1074,7 @@
     "designation": "139G107-12A",
     "diameter": 24,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p24-6g/139g107-12a/",
     "length": 228,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1049,7 +1087,7 @@
     "totImpulseNs": 139.1,
     "totalWeightG": 169.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP140G145-15A",
@@ -1066,6 +1104,7 @@
     "designation": "140G145-15A",
     "diameter": 24,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p24-6g/140g145-15a/",
     "length": 228,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1078,7 +1117,7 @@
     "totImpulseNs": 139.7,
     "totalWeightG": 161.9,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP141G115-12A",
@@ -1095,6 +1134,7 @@
     "designation": "141G115-13A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/141g115-13a/",
     "length": 127,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1107,7 +1147,7 @@
     "totImpulseNs": 140.6,
     "totalWeightG": 195,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP141G78-15A",
@@ -1124,6 +1164,7 @@
     "designation": "141G78-15A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/141g78-15a/",
     "length": 126,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1136,7 +1177,7 @@
     "totImpulseNs": 140.91,
     "totalWeightG": 197,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP142G117-11A",
@@ -1153,6 +1194,7 @@
     "designation": "142G117-11A",
     "diameter": 24,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p24-6g/142g117-11a/",
     "length": 228,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1165,7 +1207,7 @@
     "totImpulseNs": 142.3,
     "totalWeightG": 172.5,
     "type": "reload",
-    "updatedOn": "2022-08-24"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP143G150-13A",
@@ -1182,6 +1224,7 @@
     "designation": "143G150-13A",
     "diameter": 24,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p24-6g/143g150-13a/",
     "length": 228,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1194,7 +1237,7 @@
     "totImpulseNs": 142.5,
     "totalWeightG": 159.9,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1210,6 +1253,7 @@
     "designation": "143G33-9A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-3g/143g33-9a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1222,7 +1266,7 @@
     "totImpulseNs": 143.1,
     "totalWeightG": 197,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP144G65-8A",
@@ -1239,6 +1283,7 @@
     "designation": "144G65-8A",
     "diameter": 24,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p24-6g/144g65-8a/",
     "length": 228,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1251,7 +1296,7 @@
     "totImpulseNs": 144.3,
     "totalWeightG": 174,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP150G50-15A",
@@ -1259,6 +1304,7 @@
     "avgThrustN": 52.5,
     "burnTimeS": 2.87,
     "caseInfo": "Pro38-1G",
+    "certDate": "2009-06-26",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "G50",
     "dataFiles": 2,
@@ -1267,6 +1313,7 @@
     "designation": "150G50-15A",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/product/150g50-15a/",
     "length": 127,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1279,7 +1326,7 @@
     "totImpulseNs": 150,
     "totalWeightG": 218,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP159G118-15A",
@@ -1287,6 +1334,7 @@
     "avgThrustN": 117.8,
     "burnTimeS": 1.35,
     "caseInfo": "Pro29-3G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "G118",
     "dataFiles": 2,
@@ -1295,6 +1343,7 @@
     "designation": "159G118-15A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-3g/159g118-15a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1307,7 +1356,7 @@
     "totImpulseNs": 159.1,
     "totalWeightG": 188,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP159G54-12A",
@@ -1315,6 +1364,7 @@
     "avgThrustN": 53.6,
     "burnTimeS": 2.97,
     "caseInfo": "Pro29-3G",
+    "certDate": "2010-01-07",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "G54",
     "dataFiles": 2,
@@ -1323,6 +1373,7 @@
     "designation": "159G54-12A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-3g/159g54-12a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1333,9 +1384,9 @@
     "source_url": "https://www.thrustcurve.org/motors/Cesaroni/159G54-12A/",
     "sparky": false,
     "totImpulseNs": 159.1,
-    "totalWeightG": 192.8,
+    "totalWeightG": 198.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HP159G125-14A",
@@ -1343,6 +1394,7 @@
     "avgThrustN": 125.3,
     "burnTimeS": 1.27,
     "caseInfo": "Pro29-3G",
+    "certDate": "2009-07-24",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "G125",
     "dataFiles": 2,
@@ -1351,6 +1403,7 @@
     "designation": "159G125-14A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://pro38.com/products/p29-3g/159g125-14a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1363,13 +1416,14 @@
     "totImpulseNs": 159.6,
     "totalWeightG": 194.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 133.1,
     "burnTimeS": 1.23,
     "caseInfo": "Pro29-3G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H133",
     "dataFiles": 2,
@@ -1378,6 +1432,7 @@
     "designation": "163H133-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-3g/163h133-14a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1390,13 +1445,14 @@
     "totImpulseNs": 163.3,
     "totalWeightG": 190,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 90.3,
     "burnTimeS": 1.82,
     "caseInfo": "Pro29-3G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H90",
     "dataFiles": 2,
@@ -1405,6 +1461,7 @@
     "designation": "164H90-12A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-3g/164h90-12a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1415,9 +1472,9 @@
     "source_url": "https://www.thrustcurve.org/motors/Cesaroni/164H90-12A/",
     "sparky": false,
     "totImpulseNs": 164.2,
-    "totalWeightG": 163,
+    "totalWeightG": 190,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1433,6 +1490,7 @@
     "designation": "166H175-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-4g/166h175-14a/",
     "length": 231,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1445,7 +1503,7 @@
     "totImpulseNs": 166,
     "totalWeightG": 247,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1461,6 +1519,7 @@
     "designation": "166H163-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-3g/166h163-14a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1473,10 +1532,10 @@
     "totImpulseNs": 166.3,
     "totalWeightG": 187,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 409,
     "burnTimeS": 0.41,
     "caseInfo": "Pro29-3G",
@@ -1501,7 +1560,7 @@
     "totImpulseNs": 167.7,
     "totalWeightG": 182.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1517,6 +1576,7 @@
     "designation": "168H54-10A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-3g/168h54-10a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1529,13 +1589,14 @@
     "totImpulseNs": 167.7,
     "totalWeightG": 209,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 86.7,
     "burnTimeS": 1.94,
     "caseInfo": "Pro29-3G",
+    "certDate": "2009-06-26",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H87",
     "dataFiles": 2,
@@ -1544,6 +1605,7 @@
     "designation": "168H87-12A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-3g/168h87-12a/",
     "length": 187,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1556,13 +1618,14 @@
     "totImpulseNs": 167.9,
     "totalWeightG": 205,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 123,
     "burnTimeS": 1.44,
     "caseInfo": "Pro29-4G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H123",
     "dataFiles": 2,
@@ -1571,6 +1634,7 @@
     "designation": "176H123-12A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-4g/176h123-12a/",
     "length": 231,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1583,7 +1647,7 @@
     "totImpulseNs": 176.5,
     "totalWeightG": 228,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1599,6 +1663,7 @@
     "designation": "186H42-10A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-4g/186h42-10a/",
     "length": 231,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1611,7 +1676,7 @@
     "totImpulseNs": 186,
     "totalWeightG": 242,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1627,6 +1692,7 @@
     "designation": "206H237-13A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-5g/206h237-13a/",
     "length": 276,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1639,13 +1705,14 @@
     "totImpulseNs": 206.2,
     "totalWeightG": 294,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 150.8,
     "burnTimeS": 1.38,
     "caseInfo": "Pro29-4G",
+    "certDate": "2009-08-12",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H151",
     "dataFiles": 2,
@@ -1654,6 +1721,7 @@
     "designation": "207H151-15A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-4g/207h151-15a/",
     "length": 231,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1666,13 +1734,14 @@
     "totImpulseNs": 207.2,
     "totalWeightG": 238,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 118.4,
     "burnTimeS": 1.83,
     "caseInfo": "Pro29-4G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H118",
     "dataFiles": 2,
@@ -1681,6 +1750,7 @@
     "designation": "216H118-12A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-4g/216h118-12a/",
     "length": 231,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1693,7 +1763,7 @@
     "totImpulseNs": 216.2,
     "totalWeightG": 232,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1709,6 +1779,7 @@
     "designation": "217H135-12A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-4g/217h135-12a/",
     "length": 231,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1721,13 +1792,14 @@
     "totImpulseNs": 216.7,
     "totalWeightG": 251.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 171.3,
     "burnTimeS": 1.27,
     "caseInfo": "Pro29-4G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H170",
     "dataFiles": 2,
@@ -1736,6 +1808,7 @@
     "designation": "217H170-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-4g/217h170-14a/",
     "length": 231,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1748,13 +1821,14 @@
     "totImpulseNs": 217.1,
     "totalWeightG": 232,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 159,
     "burnTimeS": 1.4,
     "caseInfo": "Pro29-5G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H160",
     "dataFiles": 1,
@@ -1763,6 +1837,7 @@
     "designation": "220H160-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-5g/220h160-14a/",
     "length": 276,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1775,7 +1850,7 @@
     "totImpulseNs": 220.5,
     "totalWeightG": 272,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1791,6 +1866,7 @@
     "designation": "229H255-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-4g/229h255-14a/",
     "length": 231,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1803,7 +1879,7 @@
     "totImpulseNs": 229.3,
     "totalWeightG": 232,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1819,6 +1895,7 @@
     "designation": "232H123-14A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/232h123-14a/",
     "length": 186,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1831,7 +1908,7 @@
     "totImpulseNs": 232.4,
     "totalWeightG": 297,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1847,6 +1924,7 @@
     "designation": "234H53-12A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-5g/234h53-12a/",
     "length": 276,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1859,7 +1937,7 @@
     "totImpulseNs": 234.2,
     "totalWeightG": 286,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1875,6 +1953,7 @@
     "designation": "247H143-13A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/247h143-13a/",
     "length": 185,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1887,7 +1966,7 @@
     "totImpulseNs": 247,
     "totalWeightG": 347,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1903,6 +1982,7 @@
     "designation": "253H295-13A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6g/253h295-13a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1915,10 +1995,10 @@
     "totImpulseNs": 252.7,
     "totalWeightG": 342,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 396,
     "burnTimeS": 0.64,
     "caseInfo": "Pro38-2G",
@@ -1931,6 +2011,7 @@
     "designation": "255H400-13A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/255h400-13a/",
     "length": 186,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1943,13 +2024,14 @@
     "totImpulseNs": 255,
     "totalWeightG": 283.6,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 179.6,
     "burnTimeS": 1.44,
     "caseInfo": "Pro29-6G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H180",
     "dataFiles": 2,
@@ -1958,6 +2040,7 @@
     "designation": "258H180-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6g/258h180-14a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -1970,7 +2053,7 @@
     "totImpulseNs": 258,
     "totalWeightG": 314,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -2003,6 +2086,7 @@
     "avgThrustN": 194.3,
     "burnTimeS": 1.34,
     "caseInfo": "Pro29-5G",
+    "certDate": "2009-08-12",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H194",
     "dataFiles": 2,
@@ -2011,6 +2095,7 @@
     "designation": "260H194-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-5g/260h194-14a/",
     "length": 276,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2023,7 +2108,7 @@
     "totImpulseNs": 260.3,
     "totalWeightG": 284,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2039,6 +2124,7 @@
     "designation": "261H120-14A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/261h120-14a/",
     "length": 186,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2051,13 +2137,14 @@
     "totImpulseNs": 260.7,
     "totalWeightG": 295,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 201.7,
     "burnTimeS": 1.29,
     "caseInfo": "Pro29-5G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H200",
     "dataFiles": 2,
@@ -2066,6 +2153,7 @@
     "designation": "261H200-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-5g/261h200-14a/",
     "length": 276,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2078,13 +2166,14 @@
     "totImpulseNs": 260.8,
     "totalWeightG": 274,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 141.8,
     "burnTimeS": 1.89,
     "caseInfo": "Pro29-5G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H140",
     "dataFiles": 2,
@@ -2093,6 +2182,7 @@
     "designation": "268H140-11A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-5g/268h140-11a/",
     "length": 276,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2105,13 +2195,14 @@
     "totImpulseNs": 268,
     "totalWeightG": 277,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 109.3,
     "burnTimeS": 2.47,
     "caseInfo": "Pro38-2G",
+    "certDate": "2010-04-17",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H110",
     "dataFiles": 3,
@@ -2120,6 +2211,7 @@
     "designation": "269H110-14A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/269h110-14a/",
     "length": 186,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2132,7 +2224,7 @@
     "totImpulseNs": 269.1,
     "totalWeightG": 325.3,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2148,6 +2240,7 @@
     "designation": "273H225-14A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/273h225-14a/",
     "length": 186,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2176,6 +2269,7 @@
     "designation": "276H152-15A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/276h152-15a/",
     "length": 185,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2188,7 +2282,7 @@
     "totImpulseNs": 275.93,
     "totalWeightG": 298,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2204,6 +2298,7 @@
     "designation": "282H399-12A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6g/282h399-12a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2216,7 +2311,7 @@
     "totImpulseNs": 282.2,
     "totalWeightG": 294,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2232,6 +2327,7 @@
     "designation": "266H125-12A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/266h125-12a/",
     "length": 186,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2244,13 +2340,14 @@
     "totImpulseNs": 285.6,
     "totalWeightG": 293,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 101.7,
     "burnTimeS": 2.82,
     "caseInfo": "Pro38-2G",
+    "certDate": "2009-06-26",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H100",
     "dataFiles": 2,
@@ -2259,6 +2356,7 @@
     "designation": "286H100-15A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/286h100-15a/",
     "length": 186,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2271,13 +2369,14 @@
     "totImpulseNs": 286.4,
     "totalWeightG": 327,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 340.6,
     "burnTimeS": 0.84,
     "caseInfo": "Pro29-6GXL",
+    "certDate": "2009-06-26",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H340",
     "dataFiles": 2,
@@ -2286,6 +2385,7 @@
     "designation": "287H340-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6gxl/287h340-14a/",
     "length": 365,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2298,13 +2398,14 @@
     "totImpulseNs": 287.3,
     "totalWeightG": 391,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 158.9,
     "burnTimeS": 1.88,
     "caseInfo": "Pro29-6G",
+    "certDate": "2010-01-07",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H159",
     "dataFiles": 2,
@@ -2313,6 +2414,7 @@
     "designation": "298H159-15A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6g/298h159-15a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2325,13 +2427,14 @@
     "totImpulseNs": 298.2,
     "totalWeightG": 342.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 225.6,
     "burnTimeS": 1.35,
     "caseInfo": "Pro29-6GXL",
+    "certDate": "2009-06-26",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H226",
     "dataFiles": 2,
@@ -2340,6 +2443,7 @@
     "designation": "305H226-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6gxl/305h226-14a/",
     "length": 365,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2352,13 +2456,14 @@
     "totImpulseNs": 305,
     "totalWeightG": 360,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 233.5,
     "burnTimeS": 1.33,
     "caseInfo": "Pro29-6G",
+    "certDate": "2009-07-24",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H233",
     "dataFiles": 2,
@@ -2367,6 +2472,7 @@
     "designation": "311H233-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6g/311h233-14a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2379,13 +2485,14 @@
     "totImpulseNs": 311.5,
     "totalWeightG": 327.6,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 161.5,
     "burnTimeS": 1.93,
     "caseInfo": "Pro29-6G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H160",
     "dataFiles": 2,
@@ -2394,6 +2501,7 @@
     "designation": "312H160-12A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6g/312h160-12a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2406,13 +2514,14 @@
     "totImpulseNs": 311.7,
     "totalWeightG": 319,
     "type": "reload",
-    "updatedOn": "2022-07-21"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 254.2,
     "burnTimeS": 1.24,
     "caseInfo": "Pro29-6G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "H255",
     "dataFiles": 2,
@@ -2421,6 +2530,7 @@
     "designation": "315H255-14A",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/products/p29-6g/315h255-14a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2433,10 +2543,10 @@
     "totImpulseNs": 315.4,
     "totalWeightG": 318,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 565,
     "burnTimeS": 0.566017699115044,
     "caseInfo": "Pro38-3G",
@@ -2448,6 +2558,7 @@
     "designation": "320H565-14A",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://pro38.com/product/320h565-14a/",
     "length": 244,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2458,7 +2569,7 @@
     "sparky": false,
     "totImpulseNs": 319.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2494,6 +2605,7 @@
     "avgThrustN": 204.2,
     "burnTimeS": 1.7,
     "caseInfo": "Pro29-6G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "I204",
     "dataFiles": 2,
@@ -2502,6 +2614,7 @@
     "designation": "348I204-13A",
     "diameter": 29,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p29-6g/348i204-13a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2514,7 +2627,7 @@
     "totImpulseNs": 347.7,
     "totalWeightG": 349,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2530,6 +2643,7 @@
     "designation": "364I212-14A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/364i212-14a/",
     "length": 244,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2542,10 +2656,10 @@
     "totImpulseNs": 364,
     "totalWeightG": 475,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 566,
     "burnTimeS": 0.65,
     "caseInfo": "Pro38-3G",
@@ -2558,6 +2672,7 @@
     "designation": "370I566-15A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/370i566-15a/",
     "length": 245,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2570,7 +2685,7 @@
     "totImpulseNs": 370,
     "totalWeightG": 384.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -2612,6 +2727,7 @@
     "designation": "381I224-15A",
     "diameter": 29,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p29-6gxl/381i224-15a/",
     "length": 365,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2624,7 +2740,7 @@
     "totImpulseNs": 381.5,
     "totalWeightG": 370,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2640,6 +2756,7 @@
     "designation": "382I243-13A",
     "diameter": 29,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p29-6gxl/382i243-13a/",
     "length": 365,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2652,7 +2769,7 @@
     "totImpulseNs": 381.7,
     "totalWeightG": 398.6,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2668,6 +2785,7 @@
     "designation": "382I170-14A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/382i170-14a/",
     "length": 245,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2680,7 +2798,7 @@
     "totImpulseNs": 382,
     "totalWeightG": 392,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2696,6 +2814,7 @@
     "designation": "395I55-9A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/395i55-9a/",
     "length": 245,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2708,7 +2827,7 @@
     "totImpulseNs": 394.6,
     "totalWeightG": 437,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2724,6 +2843,7 @@
     "designation": "396I140-14A",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p54-1g/396i140-14a/",
     "length": 143,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2752,6 +2872,7 @@
     "designation": "396I195-16A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/396i195-16a/",
     "length": 245,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2780,6 +2901,7 @@
     "designation": "408I345-15A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/408i345-15a/",
     "length": 245,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2792,7 +2914,7 @@
     "totImpulseNs": 407.58,
     "totalWeightG": 395,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2808,6 +2930,7 @@
     "designation": "411I175-14A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/411i175-14a/",
     "length": 245,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2820,7 +2943,7 @@
     "totImpulseNs": 411.4,
     "totalWeightG": 437.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2836,6 +2959,7 @@
     "designation": "413I236-17A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/413i236-17a/",
     "length": 243,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2848,10 +2972,10 @@
     "totImpulseNs": 413,
     "totalWeightG": 400,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 805.3,
     "burnTimeS": 0.52,
     "caseInfo": "Pro38-4G",
@@ -2864,6 +2988,7 @@
     "designation": "419I800-15A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/419i800-15a/",
     "length": 303,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2876,7 +3001,7 @@
     "totImpulseNs": 419.2,
     "totalWeightG": 457,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2892,6 +3017,7 @@
     "designation": "434I223-14A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/434i223-14a/",
     "length": 302,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2904,7 +3030,7 @@
     "totImpulseNs": 434.05,
     "totalWeightG": 494,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2920,6 +3046,7 @@
     "designation": "465I150-11A",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p54-1g/465i150-11a/",
     "length": 153,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2932,10 +3059,10 @@
     "totImpulseNs": 465.12,
     "totalWeightG": 570,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 442.7,
     "burnTimeS": 1.07,
     "caseInfo": "Pro54-1G",
@@ -2960,7 +3087,7 @@
     "totImpulseNs": 474.9,
     "totalWeightG": 575,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2976,6 +3103,7 @@
     "designation": "486I287-15A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/486i287-15a/",
     "length": 302,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -2988,7 +3116,7 @@
     "totImpulseNs": 486,
     "totalWeightG": 605,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3004,6 +3132,7 @@
     "designation": "491I218-14A",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p54-1g/491i218-14a/",
     "length": 153,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3016,7 +3145,7 @@
     "totImpulseNs": 491.19,
     "totalWeightG": 580,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3032,6 +3161,7 @@
     "designation": "502I120-15A",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p54-1g/502i120-15a/",
     "length": 143,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3044,7 +3174,7 @@
     "totImpulseNs": 501.8,
     "totalWeightG": 623.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3059,6 +3189,7 @@
     "designation": "512I285-15A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/512i285-15a/",
     "length": 302,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3071,7 +3202,7 @@
     "totImpulseNs": 510.1,
     "totalWeightG": 505.90000000000003,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3087,6 +3218,7 @@
     "designation": "517I255-16A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/517i255-16a/",
     "length": 303,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3099,7 +3231,7 @@
     "totImpulseNs": 517.3,
     "totalWeightG": 516,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3115,6 +3247,7 @@
     "designation": "518I165-17A",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p54-1g/518i165-17a/",
     "length": 69,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3143,6 +3276,7 @@
     "designation": "538I303-16A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/538i303-16a/",
     "length": 302,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3155,7 +3289,7 @@
     "totImpulseNs": 537.62,
     "totalWeightG": 500,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3171,6 +3305,7 @@
     "designation": "540I470-15A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/540i470-15a/",
     "length": 303,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3183,7 +3318,7 @@
     "totImpulseNs": 540.1,
     "totalWeightG": 495,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3199,6 +3334,7 @@
     "designation": "548I242-15A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/548i242-15a/",
     "length": 303,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3211,7 +3347,7 @@
     "totImpulseNs": 548.2,
     "totalWeightG": 549.9,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -3253,6 +3389,7 @@
     "designation": "567I125-10A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/567i125-10a/",
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3265,7 +3402,7 @@
     "totImpulseNs": 566.6,
     "totalWeightG": 647,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3281,6 +3418,7 @@
     "designation": "601I350-16A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/601i350-16a/",
     "length": 360,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3293,7 +3431,7 @@
     "totImpulseNs": 601,
     "totalWeightG": 782,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3309,6 +3447,7 @@
     "designation": "614I100-17A",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/products/p54-2g/614i100-17a/",
     "length": 236,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3321,7 +3460,7 @@
     "totImpulseNs": 613.6,
     "totalWeightG": 807,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -3361,7 +3500,7 @@
     "designation": "634I540-16A",
     "diameter": 38,
     "impulseClass": "I",
-    "infoUrl": "https://www.csrocketry.com/rocket-motors/cesaroni/motors/pro-38/5g-reloads/cesaroni-i540-16a-white-thunder-rocket-motor.html",
+    "infoUrl": "https://pro38.com/product/634i540-16a/",
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3374,13 +3513,14 @@
     "totImpulseNs": 634.58,
     "totalWeightG": 598.1999999999999,
     "type": "reload",
-    "updatedOn": "2026-12-16"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 216.1,
     "burnTimeS": 2.94,
     "caseInfo": "Pro38-5G",
+    "certDate": "2009-06-26",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "I216",
     "dataFiles": 2,
@@ -3389,6 +3529,7 @@
     "designation": "636I216-14A",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://pro38.com/product/636i216-14a/",
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3401,7 +3542,7 @@
     "totImpulseNs": 636.1,
     "totalWeightG": 601,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3417,6 +3558,7 @@
     "designation": "644J94-P",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/644j94-p/",
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3429,7 +3571,7 @@
     "totImpulseNs": 644,
     "totalWeightG": 660,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3445,6 +3587,7 @@
     "designation": "648J285-15A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/648j285-15a/",
     "length": 360,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3457,7 +3600,7 @@
     "totImpulseNs": 648,
     "totalWeightG": 595,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3473,6 +3616,7 @@
     "designation": "649J335-15A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/649j335-15a/",
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3485,7 +3629,7 @@
     "totImpulseNs": 649.2,
     "totalWeightG": 627,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3501,6 +3645,7 @@
     "designation": "650J270-13A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/650j270-13a/",
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3513,7 +3658,7 @@
     "totImpulseNs": 650.3,
     "totalWeightG": 654.8,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3529,19 +3674,20 @@
     "designation": "654J316-17A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/654j316-17a/",
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
     "maxThrustN": 448.7,
     "motorId": "5f4294d200023100000003d4",
     "propInfo": "Pink",
-    "propWeightG": 256.3,
+    "propWeightG": 337.9,
     "source_url": "https://www.thrustcurve.org/motors/Cesaroni/654J316-17A/",
     "sparky": false,
     "totImpulseNs": 654.3,
     "totalWeightG": 607.1,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3557,6 +3703,7 @@
     "designation": "658J357-17A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/658j357-17a/",
     "length": 260,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3569,7 +3716,7 @@
     "totImpulseNs": 657.62,
     "totalWeightG": 601,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3585,6 +3732,7 @@
     "designation": "660J381-15A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/660j381-15a/",
     "length": 419,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3597,7 +3745,7 @@
     "totImpulseNs": 659.86,
     "totalWeightG": 688,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3613,6 +3761,7 @@
     "designation": "683J250-15A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-2g/683j250-15a/",
     "length": 237,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3625,7 +3774,7 @@
     "totImpulseNs": 682.82,
     "totalWeightG": 830,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3641,6 +3790,7 @@
     "designation": "684J290-15A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/684j290-15a/",
     "length": 367,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3653,7 +3803,7 @@
     "totImpulseNs": 683.6,
     "totalWeightG": 659.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -3695,6 +3845,7 @@
     "designation": "699J145-19A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-2g/699j145-19a/",
     "length": 236,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3707,7 +3858,7 @@
     "totImpulseNs": 699.1,
     "totalWeightG": 837,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3723,6 +3874,7 @@
     "designation": "700J400-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/700j400-16a/",
     "length": 419,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3735,13 +3887,14 @@
     "totImpulseNs": 700,
     "totalWeightG": 702,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 280,
     "burnTimeS": 2.55892857142857,
     "caseInfo": "Pro54-2G",
+    "certDate": "2003-07-06",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "J280",
     "dataFiles": 2,
@@ -3750,6 +3903,7 @@
     "designation": "716J280-16A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-2g/716j280-16a/",
     "length": 236,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3762,10 +3916,10 @@
     "totImpulseNs": 716.5,
     "totalWeightG": 954,
     "type": "reload",
-    "updatedOn": "2026-12-16"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1056.9,
     "burnTimeS": 0.7,
     "caseInfo": "Pro54-2G",
@@ -3790,7 +3944,7 @@
     "totImpulseNs": 746.6,
     "totalWeightG": 772,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3806,6 +3960,7 @@
     "designation": "765J330-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/765j330-16a/",
     "length": 419,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3818,7 +3973,7 @@
     "totImpulseNs": 765,
     "totalWeightG": 702,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3834,6 +3989,7 @@
     "designation": "774J410-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/774j410-16a/",
     "length": 421,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3846,7 +4002,7 @@
     "totImpulseNs": 773.8,
     "totalWeightG": 735,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3862,6 +4018,7 @@
     "designation": "784J425-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/784j425-16a/",
     "length": 419,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3874,7 +4031,7 @@
     "totImpulseNs": 783.88,
     "totalWeightG": 700,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3890,6 +4047,7 @@
     "designation": "806J240-16A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-2g/806j240-16a/",
     "length": 236,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3902,7 +4060,7 @@
     "totImpulseNs": 806,
     "totalWeightG": 875,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3918,6 +4076,7 @@
     "designation": "819J354-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/819j354-16a/",
     "length": 421,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3930,7 +4089,7 @@
     "totImpulseNs": 818.7,
     "totalWeightG": 778.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3946,6 +4105,7 @@
     "designation": "821J430-18A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-2g/821j430-18a/",
     "length": 236,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -3958,7 +4118,7 @@
     "totImpulseNs": 821.1,
     "totalWeightG": 799.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -4000,6 +4160,7 @@
     "designation": "836J210-16A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-2g/836j210-16a/",
     "length": 236,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4012,7 +4173,7 @@
     "totImpulseNs": 836,
     "totalWeightG": 842,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4028,6 +4189,7 @@
     "designation": "838J293-13A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-2g/838j293-13a/",
     "length": 237,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4040,7 +4202,7 @@
     "totImpulseNs": 837.87,
     "totalWeightG": 840,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4056,6 +4218,7 @@
     "designation": "848J520-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/848j520-16a/",
     "length": 510,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4068,7 +4231,7 @@
     "totImpulseNs": 848.43,
     "totalWeightG": 850,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4084,6 +4247,7 @@
     "designation": "867J244-14A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-2g/867j244-14a/",
     "length": 236,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4096,7 +4260,7 @@
     "totImpulseNs": 867.2,
     "totalWeightG": 911,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4112,19 +4276,20 @@
     "designation": "896J580-17A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/896j580-17a/",
     "length": 510,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
     "maxThrustN": 691.5,
     "motorId": "5f4294d200023100000002dc",
     "propInfo": "Smoky Sam",
-    "propWeightG": 588,
+    "propWeightG": 688,
     "source_url": "https://www.thrustcurve.org/motors/Cesaroni/896J580-17A/",
     "sparky": false,
     "totImpulseNs": 896.37,
     "totalWeightG": 1044,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4140,6 +4305,7 @@
     "designation": "949J150-P",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/949j150-p/",
     "length": 500,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4152,7 +4318,7 @@
     "totImpulseNs": 949.2,
     "totalWeightG": 951,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4168,6 +4334,7 @@
     "designation": "970J394-13A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/970j394-13a/",
     "length": 500,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4180,7 +4347,7 @@
     "totImpulseNs": 970.4,
     "totalWeightG": 938.9,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4196,6 +4363,7 @@
     "designation": "985J595-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/985j595-16a/",
     "length": 510,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4208,7 +4376,7 @@
     "totImpulseNs": 985,
     "totalWeightG": 866,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4224,6 +4392,7 @@
     "designation": "999J600-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/999j600-16a/",
     "length": 510,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4236,13 +4405,14 @@
     "totImpulseNs": 998.62,
     "totalWeightG": 906,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 419.9,
     "burnTimeS": 2.4,
     "caseInfo": "Pro38-6GXL",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "J420",
     "dataFiles": 2,
@@ -4251,6 +4421,7 @@
     "designation": "1008J420-15A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/1008j420-15a/",
     "length": 500,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4263,7 +4434,7 @@
     "totImpulseNs": 1007.8,
     "totalWeightG": 874,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4279,6 +4450,7 @@
     "designation": "1013J453-16A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/1013j453-16a/",
     "length": 500,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4291,7 +4463,7 @@
     "totImpulseNs": 1012.6,
     "totalWeightG": 964.3000000000001,
     "type": "reload",
-    "updatedOn": "2021-02-26"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4307,6 +4479,7 @@
     "designation": "1016J360-15A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-3g/1016j360-15a/",
     "length": 321,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4319,7 +4492,7 @@
     "totImpulseNs": 1015.94,
     "totalWeightG": 1104,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4335,6 +4508,7 @@
     "designation": "1043J380-16A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-3g/1043j380-16a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4347,10 +4521,10 @@
     "totImpulseNs": 1043,
     "totalWeightG": 1293.3,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1519.8,
     "burnTimeS": 0.71,
     "caseInfo": "Pro54-3G",
@@ -4375,13 +4549,14 @@
     "totImpulseNs": 1092.5,
     "totalWeightG": 1026,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 531.2,
     "burnTimeS": 2.1,
     "caseInfo": "Pro38-6GXL",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "J530",
     "dataFiles": 2,
@@ -4390,6 +4565,7 @@
     "designation": "1115J530-15A",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/product/1115j530-15a/",
     "length": 500,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4402,7 +4578,7 @@
     "totImpulseNs": 1115.5,
     "totalWeightG": 977,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4418,6 +4594,7 @@
     "designation": "1190J355-17A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-3g/1190j355-17a/",
     "length": 329,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4430,7 +4607,7 @@
     "totImpulseNs": 1189.5,
     "totalWeightG": 1175,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4446,6 +4623,7 @@
     "designation": "1195J295-16A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-3g/1195j295-16a/",
     "length": 320,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4458,7 +4636,7 @@
     "totImpulseNs": 1196.3,
     "totalWeightG": 1119,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4474,6 +4652,7 @@
     "designation": "1211J140-P",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-3g/1211j140-p/",
     "length": 329,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4486,7 +4665,7 @@
     "totImpulseNs": 1210.6,
     "totalWeightG": 1279.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4502,6 +4681,7 @@
     "designation": "1261J449-15A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-3g/1261j449-15a/",
     "length": 321,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4514,7 +4694,7 @@
     "totImpulseNs": 1260.5,
     "totalWeightG": 1122,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4530,6 +4710,7 @@
     "designation": "1266J760-19A",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://pro38.com/products/p54-3g/1266j760-19a/",
     "length": 329,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4542,7 +4723,7 @@
     "totImpulseNs": 1265.7,
     "totalWeightG": 1076.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4558,6 +4739,7 @@
     "designation": "1281K360-13A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-3g/1281k360-13a/",
     "length": 329,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4570,13 +4752,14 @@
     "totImpulseNs": 1280.9,
     "totalWeightG": 1232,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 454.1,
     "burnTimeS": 3,
     "caseInfo": "Pro54-4G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "K454",
     "dataFiles": 2,
@@ -4585,6 +4768,7 @@
     "designation": "1364K454-19A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1364k454-19a/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4597,10 +4781,10 @@
     "totImpulseNs": 1363.7,
     "totalWeightG": 1391,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 2045,
     "burnTimeS": 0.69,
     "caseInfo": "Pro54-4G",
@@ -4625,7 +4809,7 @@
     "totImpulseNs": 1407.6,
     "totalWeightG": 1290,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4641,6 +4825,7 @@
     "designation": "1412K530-16A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1412k530-16a/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4653,7 +4838,7 @@
     "totImpulseNs": 1412,
     "totalWeightG": 1639.8,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4669,6 +4854,7 @@
     "designation": "1526K160-6",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1526k160-6/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4681,7 +4867,7 @@
     "totImpulseNs": 1525.5,
     "totalWeightG": 1472,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4697,6 +4883,7 @@
     "designation": "1596K500-18A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1596k500-18a/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4709,7 +4896,7 @@
     "totImpulseNs": 1595.6,
     "totalWeightG": 1476,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4725,6 +4912,7 @@
     "designation": "1597K400-14A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1597k400-14a/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4737,7 +4925,7 @@
     "totImpulseNs": 1596.7,
     "totalWeightG": 1551.3,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4753,6 +4941,7 @@
     "designation": "1633K940-18A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1633k940-18a/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4765,7 +4954,7 @@
     "totImpulseNs": 1632.7,
     "totalWeightG": 1366.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4781,6 +4970,7 @@
     "designation": "1635K445-17A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1635k445-17a/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4793,13 +4983,14 @@
     "totImpulseNs": 1636.3,
     "totalWeightG": 1398,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 513.4,
     "burnTimeS": 3.22,
     "caseInfo": "Pro54-5G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "K515",
     "dataFiles": 2,
@@ -4808,6 +4999,7 @@
     "designation": "1654K515-16A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/1654k515-16a/",
     "length": 500,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4820,7 +5012,7 @@
     "totImpulseNs": 1653.9,
     "totalWeightG": 1654,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4836,6 +5028,7 @@
     "designation": "1679K630-15A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1679k630-15a/",
     "length": 405,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4848,7 +5041,7 @@
     "totImpulseNs": 1679.4,
     "totalWeightG": 1410,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4864,6 +5057,7 @@
     "designation": "1711K520-17A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1711k520-17a/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4876,7 +5070,7 @@
     "totImpulseNs": 1710.5,
     "totalWeightG": 1576,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4892,6 +5086,7 @@
     "designation": "1750K650-16A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/1750k650-16a/",
     "length": 488,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4904,7 +5099,7 @@
     "totImpulseNs": 1749.5,
     "totalWeightG": 1989.9,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4920,6 +5115,7 @@
     "designation": "1874K740-18A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-4g/1874k740-18a/",
     "length": 404,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4932,7 +5128,7 @@
     "totImpulseNs": 1873.9,
     "totalWeightG": 1469,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4948,6 +5144,7 @@
     "designation": "1955K735-P",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p75-2g/1955k735-p/",
     "length": 350,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4960,13 +5157,14 @@
     "totImpulseNs": 1955.2,
     "totalWeightG": 2508.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 485.5,
     "burnTimeS": 4.08,
     "caseInfo": "Pro54-5G",
+    "certDate": "2010-01-07",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "K490",
     "dataFiles": 2,
@@ -4975,6 +5173,7 @@
     "designation": "1990K490-16A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/1990k490-16a/",
     "length": 488,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -4987,7 +5186,7 @@
     "totImpulseNs": 1978.4,
     "totalWeightG": 1854,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5003,6 +5202,7 @@
     "designation": "1994K635-17A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/1994k635-17a/",
     "length": 488,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5015,7 +5215,7 @@
     "totImpulseNs": 1994.4,
     "totalWeightG": 1768,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5031,6 +5231,7 @@
     "designation": "1997K650-21A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/1997k650-21a/",
     "length": 488,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5043,7 +5244,7 @@
     "totImpulseNs": 1997.1,
     "totalWeightG": 1710,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5059,6 +5260,7 @@
     "designation": "2010K675-18A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6g/2010k675-18a/",
     "length": 572,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5071,7 +5273,7 @@
     "totImpulseNs": 2009.6,
     "totalWeightG": 1940,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5087,6 +5289,7 @@
     "designation": "2014K1200-16A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/2014k1200-16a/",
     "length": 488,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5099,7 +5302,7 @@
     "totImpulseNs": 2014,
     "totalWeightG": 1631.8999999999999,
     "type": "reload",
-    "updatedOn": "2026-08-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5115,6 +5318,7 @@
     "designation": "2021K261-P",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/2021k261-p/",
     "length": 488,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5127,7 +5331,7 @@
     "totImpulseNs": 2020.9,
     "totalWeightG": 1931.7,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5143,6 +5347,7 @@
     "designation": "2060K570-17A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/2060k570-17a/",
     "length": 488,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5155,7 +5360,7 @@
     "totImpulseNs": 2062.9,
     "totalWeightG": 1685,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5171,6 +5376,7 @@
     "designation": "2108K780-15A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/2108k780-15a/",
     "length": 489,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5183,7 +5389,7 @@
     "totImpulseNs": 2107.8002,
     "totalWeightG": 1700,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5199,6 +5405,7 @@
     "designation": "2130K600-17A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-5g/2130k600-17a/",
     "length": 488,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5211,7 +5418,7 @@
     "totImpulseNs": 2129.8,
     "totalWeightG": 1892,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5227,6 +5434,7 @@
     "designation": "2285K260-P",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6g/2285k260-p/",
     "length": 572,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5239,7 +5447,7 @@
     "totImpulseNs": 2285.1,
     "totalWeightG": 2047.4999999999998,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5255,6 +5463,7 @@
     "designation": "2304K815-P",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/2304k815-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5267,10 +5476,10 @@
     "totImpulseNs": 2303.7,
     "totalWeightG": 2197,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 2036.1,
     "burnTimeS": 1.14,
     "caseInfo": "Pro75-2G",
@@ -5295,7 +5504,7 @@
     "totImpulseNs": 2329.9,
     "totalWeightG": 2464.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5311,6 +5520,7 @@
     "designation": "2352K750-18A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6g/2352k750-18a/",
     "length": 572,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5323,7 +5533,7 @@
     "totImpulseNs": 2352.5,
     "totalWeightG": 2057,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5339,6 +5549,7 @@
     "designation": "2372K1440-17A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6g/2372k1440-17a/",
     "length": 572,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5351,7 +5562,7 @@
     "totImpulseNs": 2372,
     "totalWeightG": 1892.6,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5367,6 +5578,7 @@
     "designation": "2377K711-18A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6g/2377k711-18a/",
     "length": 572,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5379,13 +5591,14 @@
     "totImpulseNs": 2377.3,
     "totalWeightG": 2198,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 821.6,
     "burnTimeS": 2.9,
     "caseInfo": "Pro54-6G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "K820",
     "dataFiles": 2,
@@ -5394,6 +5607,7 @@
     "designation": "2383K820-17A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6g/2383k820-17a/",
     "length": 572,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5406,7 +5620,7 @@
     "totImpulseNs": 2383,
     "totalWeightG": 1982,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5422,6 +5636,7 @@
     "designation": "2398K590-15A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6g/2398k590-15a/",
     "length": 572,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5434,7 +5649,7 @@
     "totImpulseNs": 2397.6,
     "totalWeightG": 1994,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5450,6 +5665,7 @@
     "designation": "2406K555-P",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p75-2g/2406k555-p/",
     "length": 350,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5462,7 +5678,7 @@
     "totImpulseNs": 2406.2,
     "totalWeightG": 2759,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5478,6 +5694,7 @@
     "designation": "2412K1085-P",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p75-2g/2412k1085-p/",
     "length": 350,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5490,7 +5707,7 @@
     "totImpulseNs": 2412,
     "totalWeightG": 2430,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5506,6 +5723,7 @@
     "designation": "2430K661-P",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p75-2g/2430k661-p/",
     "length": 350,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5518,7 +5736,7 @@
     "totImpulseNs": 2430.4,
     "totalWeightG": 2527.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5534,6 +5752,7 @@
     "designation": "2437K660-17A",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6g/2437k660-17a/",
     "length": 572,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5546,10 +5765,10 @@
     "totImpulseNs": 2437,
     "totalWeightG": 1949,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1619.5,
     "burnTimeS": 1.51,
     "caseInfo": "Pro98-1G",
@@ -5574,7 +5793,7 @@
     "totImpulseNs": 2439.6,
     "totalWeightG": 3077,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5590,6 +5809,7 @@
     "designation": "2486K510-P",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p75-2g/2486k510-p/",
     "length": 350,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5602,7 +5822,7 @@
     "totImpulseNs": 2486,
     "totalWeightG": 2590,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -5628,7 +5848,7 @@
     "totImpulseNs": 2493,
     "totalWeightG": 3143,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5644,6 +5864,7 @@
     "designation": "2546K300-P",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/2546k300-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5656,7 +5877,7 @@
     "totImpulseNs": 2546,
     "totalWeightG": 2270,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5672,6 +5893,7 @@
     "designation": "2645L265-P",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/2645l265-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5684,13 +5906,14 @@
     "totImpulseNs": 2644.6,
     "totalWeightG": 2481,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 583.8,
     "burnTimeS": 4.55,
     "caseInfo": "Pro75-2G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "L585",
     "dataFiles": 2,
@@ -5699,6 +5922,7 @@
     "designation": "2653L585-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-2g/2653l585-p/",
     "length": 350,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5711,7 +5935,7 @@
     "totImpulseNs": 2653.4,
     "totalWeightG": 2784,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5727,6 +5951,7 @@
     "designation": "2765L730-P",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/2765l730-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5739,13 +5964,14 @@
     "totImpulseNs": 2765,
     "totalWeightG": 2247,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 991,
     "burnTimeS": 2.8,
     "caseInfo": "Pro54-6GXL",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "L990",
     "dataFiles": 2,
@@ -5754,6 +5980,7 @@
     "designation": "2771L990-P",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/2771l990-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5766,13 +5993,14 @@
     "totImpulseNs": 2771,
     "totalWeightG": 2236,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 638.4,
     "burnTimeS": 4.28,
     "caseInfo": "Pro54-6GXL",
+    "certDate": "2009-06-26",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "L640",
     "dataFiles": 2,
@@ -5781,6 +6009,7 @@
     "designation": "2772L640-P",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/2772l640-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5793,7 +6022,7 @@
     "totImpulseNs": 2772.2,
     "totalWeightG": 2244,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5809,6 +6038,7 @@
     "designation": "2788L1030-P",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/2788l1030-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5821,7 +6051,7 @@
     "totImpulseNs": 2787.9,
     "totalWeightG": 2338,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5837,6 +6067,7 @@
     "designation": "2833L805-P",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/2833l805-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5849,7 +6080,7 @@
     "totImpulseNs": 2833,
     "totalWeightG": 2502.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5865,6 +6096,7 @@
     "designation": "2856L910-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-2g/2856l910-p/",
     "length": 350,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5877,7 +6109,7 @@
     "totImpulseNs": 2856.1,
     "totalWeightG": 2615.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5893,6 +6125,7 @@
     "designation": "2946L820-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-3g/2946l820-p/",
     "length": 486,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5905,7 +6138,7 @@
     "totImpulseNs": 2945.6,
     "totalWeightG": 3420,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5921,6 +6154,7 @@
     "designation": "3147L935-P",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p54-6gxl/3147l935-p/",
     "length": 649,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5933,10 +6167,10 @@
     "totImpulseNs": 3146.8,
     "totalWeightG": 2542,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 3209.4,
     "burnTimeS": 1.03,
     "caseInfo": "Pro75-3G",
@@ -5961,7 +6195,7 @@
     "totImpulseNs": 3300.3,
     "totalWeightG": 3263.7,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5977,6 +6211,7 @@
     "designation": "3419L645-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-3g/3419l645-p/",
     "length": 486,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -5989,13 +6224,14 @@
     "totImpulseNs": 3419.8,
     "totalWeightG": 3751.8,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 996.5,
     "burnTimeS": 3.63,
     "caseInfo": "Pro75-3G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "L995",
     "dataFiles": 2,
@@ -6004,6 +6240,7 @@
     "designation": "3618L995-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-3g/3618l995-p/",
     "length": 486,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6016,7 +6253,7 @@
     "totImpulseNs": 3618,
     "totalWeightG": 3591,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6032,6 +6269,7 @@
     "designation": "3660L1720-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-3g/3660l1720-p/",
     "length": 486,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6044,7 +6282,7 @@
     "totImpulseNs": 3660,
     "totalWeightG": 3341,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6060,6 +6298,7 @@
     "designation": "3683L851-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-3g/3683l851-p/",
     "length": 486,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6072,7 +6311,7 @@
     "totImpulseNs": 3683.2,
     "totalWeightG": 3789,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6088,6 +6327,7 @@
     "designation": "3727L1050-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-3g/3727l1050-p/",
     "length": 486,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6100,7 +6340,7 @@
     "totImpulseNs": 3727,
     "totalWeightG": 3447.7,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6116,6 +6356,7 @@
     "designation": "3757L800-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-3g/3757l800-p/",
     "length": 486,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6128,7 +6369,7 @@
     "totImpulseNs": 3757,
     "totalWeightG": 3511,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -6154,7 +6395,7 @@
     "totImpulseNs": 3762,
     "totalWeightG": 4345.67,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6170,6 +6411,7 @@
     "designation": "4025L1355-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-4g/4025l1355-p/",
     "length": 621,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6182,7 +6424,7 @@
     "totImpulseNs": 4025.5,
     "totalWeightG": 4962,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6198,6 +6440,7 @@
     "designation": "4263L1350-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-3g/4263l1350-p/",
     "length": 486,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6210,10 +6453,10 @@
     "totImpulseNs": 4263.1,
     "totalWeightG": 3570.7,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 3137.4,
     "burnTimeS": 1.53,
     "caseInfo": "Pro98-2G",
@@ -6238,7 +6481,7 @@
     "totImpulseNs": 4807.8,
     "totalWeightG": 4731,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -6265,13 +6508,14 @@
     "totImpulseNs": 4815,
     "totalWeightG": 5460.67,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1409.1,
     "burnTimeS": 3.43,
     "caseInfo": "Pro75-5G",
+    "certDate": "2009-06-26",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "L1410",
     "dataFiles": 2,
@@ -6280,6 +6524,7 @@
     "designation": "4828L1410-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-5g/4828l1410-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6292,7 +6537,7 @@
     "totImpulseNs": 4828.3,
     "totalWeightG": 5115,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6308,6 +6553,7 @@
     "designation": "4842L610-P",
     "diameter": 98,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p98-2g/4842l610-p/",
     "length": 394,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6320,7 +6566,7 @@
     "totImpulseNs": 4842,
     "totalWeightG": 4975,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6336,6 +6582,7 @@
     "designation": "4864L2375-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-4g/4864l2375-p/",
     "length": 621,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6348,13 +6595,14 @@
     "totImpulseNs": 4864,
     "totalWeightG": 4161,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1395.7,
     "burnTimeS": 3.51,
     "caseInfo": "Pro75-4G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "L1395",
     "dataFiles": 2,
@@ -6363,6 +6611,7 @@
     "designation": "4895L1395-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-4g/4895l1395-p/",
     "length": 621,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6375,7 +6624,7 @@
     "totImpulseNs": 4895.4,
     "totalWeightG": 4323,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6391,7 +6640,7 @@
     "designation": "4937L395-P",
     "diameter": 75,
     "impulseClass": "L",
-    "infoUrl": "http://www.pro38.com/products/pro75/motor/MotorData.php?prodid=4937L395-P",
+    "infoUrl": "https://pro38.com/products/p75-5g/4937l395-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6404,7 +6653,7 @@
     "totImpulseNs": 4936.8,
     "totalWeightG": 5706,
     "type": "reload",
-    "updatedOn": "2021-12-10"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6420,6 +6669,7 @@
     "designation": "5015L1115-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-4g/5015l1115-p/",
     "length": 621,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6432,7 +6682,7 @@
     "totImpulseNs": 5015,
     "totalWeightG": 4404,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6448,6 +6698,7 @@
     "designation": "5069L1685-P",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://pro38.com/products/p75-5g/5069l1685-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6460,7 +6711,7 @@
     "totImpulseNs": 5069.3,
     "totalWeightG": 6051,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6476,6 +6727,7 @@
     "designation": "5198M1101-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-4g/5198m1101-p/",
     "length": 621,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6488,7 +6740,7 @@
     "totImpulseNs": 5197.6,
     "totalWeightG": 4938,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6504,6 +6756,7 @@
     "designation": "5342M1560-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-2g/5342m1560-p/",
     "length": 394,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6516,7 +6769,7 @@
     "totImpulseNs": 5342,
     "totalWeightG": 4977,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6532,6 +6785,7 @@
     "designation": "5472M2250-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-4g/5472m2250-p/",
     "length": 621,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6544,7 +6798,7 @@
     "totImpulseNs": 5472.2,
     "totalWeightG": 4415,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6560,6 +6814,7 @@
     "designation": "5506M1230-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-4g/5506m1230-p/",
     "length": 621,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6572,7 +6827,7 @@
     "totImpulseNs": 5506.5,
     "totalWeightG": 4844,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6588,7 +6843,7 @@
     "designation": "5604M1830-P",
     "diameter": 75,
     "impulseClass": "M",
-    "infoUrl": "http://pro38.com/products/pro75/motor/MotorData.php?prodid=5604M1830-P",
+    "infoUrl": "https://pro38.com/products/p75-4g/5604m1830-p/",
     "length": 621,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6601,7 +6856,7 @@
     "totImpulseNs": 5603.7,
     "totalWeightG": 4524,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6617,7 +6872,7 @@
     "designation": "5880M1160-P",
     "diameter": 75,
     "impulseClass": "M",
-    "infoUrl": "http://pro38.com/products/pro75/motor/MotorData.php?prodid=5880M1160-P",
+    "infoUrl": "https://pro38.com/products/p75-5g/5880m1160-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6630,13 +6885,14 @@
     "totImpulseNs": 5880.2,
     "totalWeightG": 5698,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1776.8,
     "burnTimeS": 3.34,
     "caseInfo": "Pro75-6G",
+    "certDate": "2009-07-24",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "M1770",
     "dataFiles": 2,
@@ -6645,6 +6901,7 @@
     "designation": "5933M1770-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6g/5933m1770-p/",
     "length": 893,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6657,13 +6914,14 @@
     "totImpulseNs": 5933.4,
     "totalWeightG": 5993,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1667.8,
     "burnTimeS": 3.63,
     "caseInfo": "Pro75-5G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "M1670",
     "dataFiles": 2,
@@ -6672,6 +6930,7 @@
     "designation": "6026M1670-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-5g/6026m1670-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6700,6 +6959,7 @@
     "designation": "6118M3100-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-5g/6118m3100-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6712,13 +6972,14 @@
     "totImpulseNs": 6117.8,
     "totalWeightG": 5018,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1811.3,
     "burnTimeS": 3.39,
     "caseInfo": "Pro75-5G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "M1810",
     "dataFiles": 2,
@@ -6727,6 +6988,7 @@
     "designation": "6128M1810-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-5g/6128m1810-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6739,7 +7001,7 @@
     "totImpulseNs": 6132,
     "totalWeightG": 5416,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6755,6 +7017,7 @@
     "designation": "6162M1675-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-5g/6162m1675-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6767,7 +7030,7 @@
     "totImpulseNs": 6162,
     "totalWeightG": 5223,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6783,6 +7046,7 @@
     "designation": "6251M1400-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-5g/6251m1400-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6795,7 +7059,7 @@
     "totImpulseNs": 6251,
     "totalWeightG": 5302,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6811,7 +7075,7 @@
     "designation": "6268M1401-P",
     "diameter": 75,
     "impulseClass": "M",
-    "infoUrl": "http://pro38.com/products/pro75/motor/MotorData.php?prodid=6268M1401-P",
+    "infoUrl": "https://pro38.com/products/p75-5g/6268m1401-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6824,13 +7088,14 @@
     "totImpulseNs": 6268.3,
     "totalWeightG": 5774,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 2074.8,
     "burnTimeS": 3.03,
     "caseInfo": "Pro75-6G",
+    "certDate": "2010-01-07",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "M2075",
     "dataFiles": 2,
@@ -6839,6 +7104,7 @@
     "designation": "6287M2075-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6g/6287m2075-p/",
     "length": 893,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6851,13 +7117,14 @@
     "totImpulseNs": 6286.6,
     "totalWeightG": 7191,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1303.9,
     "burnTimeS": 4.94,
     "caseInfo": "Pro75-5G",
+    "certDate": "2009-08-12",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "M1300",
     "dataFiles": 2,
@@ -6866,6 +7133,7 @@
     "designation": "6438M1300-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-5g/6438m1300-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6885,6 +7153,7 @@
     "avgThrustN": 3710,
     "burnTimeS": 1.83,
     "caseInfo": "Pro75-6G",
+    "certDate": "2010-01-07",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "M3700",
     "dataFiles": 2,
@@ -6893,6 +7162,7 @@
     "designation": "6800M3700-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6g/6800m3700-p/",
     "length": 803,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6905,13 +7175,14 @@
     "totImpulseNs": 6800,
     "totalWeightG": 5778.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1537,
     "burnTimeS": 4.44,
     "caseInfo": "Pro75-5G",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "M1540",
     "dataFiles": 2,
@@ -6920,6 +7191,7 @@
     "designation": "6819M1540-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-5g/6819m1540-p/",
     "length": 757,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6932,7 +7204,7 @@
     "totImpulseNs": 6819.4,
     "totalWeightG": 5906,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6948,6 +7220,7 @@
     "designation": "6827M2080-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6gxl/6827m2080-p/",
     "length": 1025,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -6960,10 +7233,10 @@
     "totImpulseNs": 6827.3,
     "totalWeightG": 7039.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 4770.2,
     "burnTimeS": 1.53,
     "caseInfo": "Pro98-3G",
@@ -6988,7 +7261,7 @@
     "totImpulseNs": 7312.4,
     "totalWeightG": 6503,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7004,6 +7277,7 @@
     "designation": "7388M2045-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6g/7388m2045-p/",
     "length": 893,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7016,7 +7290,7 @@
     "totImpulseNs": 7388,
     "totalWeightG": 6071,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7032,6 +7306,7 @@
     "designation": "7400M520-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-3g/7400m520-p/",
     "length": 548,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7044,7 +7319,7 @@
     "totImpulseNs": 7441,
     "totalWeightG": 6693,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7060,6 +7335,7 @@
     "designation": "7441M1060-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-3g/7441m1060-p/",
     "length": 548,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7072,7 +7348,7 @@
     "totImpulseNs": 7441,
     "totalWeightG": 6673,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7088,6 +7364,7 @@
     "designation": "7450M2505-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-3g/7450m2505-p/",
     "length": 579,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7100,7 +7377,7 @@
     "totImpulseNs": 7450,
     "totalWeightG": 6250,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7116,6 +7393,7 @@
     "designation": "7455M2150-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6g/7455m2150-p/",
     "length": 893,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7128,7 +7406,7 @@
     "totImpulseNs": 7455.4,
     "totalWeightG": 6324,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7144,6 +7422,7 @@
     "designation": "7521M840-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6g/7521m840-p/",
     "length": 879.3,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7156,7 +7435,7 @@
     "totImpulseNs": 7521.2,
     "totalWeightG": 6954,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7172,6 +7451,7 @@
     "designation": "7545M1590-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6g/7545m1590-p/",
     "length": 893,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7184,7 +7464,7 @@
     "totImpulseNs": 7544.6,
     "totalWeightG": 6076,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7200,6 +7480,7 @@
     "designation": "7579M1520-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-3g/7579m1520-p/",
     "length": 548,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7228,6 +7509,7 @@
     "designation": "7649M1290-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-3g/7649m1290-p/",
     "length": 548,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7240,7 +7522,7 @@
     "totImpulseNs": 7649.3,
     "totalWeightG": 7411,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7256,6 +7538,7 @@
     "designation": "8088M1790-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-4g/8088m1790-p/",
     "length": 702,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7268,7 +7551,7 @@
     "totImpulseNs": 8088.9,
     "totalWeightG": 8273,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7284,6 +7567,7 @@
     "designation": "8187M1545-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6gxl/8187m1545-p/",
     "length": 1025,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7296,7 +7580,7 @@
     "totImpulseNs": 8186.7,
     "totalWeightG": 7878.3,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7312,6 +7596,7 @@
     "designation": "8429M2020-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6g/8429m2020-p/",
     "length": 893,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7324,10 +7609,10 @@
     "totImpulseNs": 8429.4,
     "totalWeightG": 7031.799999999999,
     "type": "reload",
-    "updatedOn": "2021-03-16"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 6365.2,
     "burnTimeS": 1.36,
     "caseInfo": "Pro98-4G",
@@ -7352,7 +7637,7 @@
     "totImpulseNs": 8634.4,
     "totalWeightG": 7919,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7368,6 +7653,7 @@
     "designation": "9870M1800-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-4g/9870m1800-p/",
     "length": 702,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7380,7 +7666,7 @@
     "totImpulseNs": 9869.7,
     "totalWeightG": 8342,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7396,6 +7682,7 @@
     "designation": "9876M1890-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-4g/9876m1890-p/",
     "length": 702,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7408,7 +7695,7 @@
     "totImpulseNs": 9875.6,
     "totalWeightG": 8823,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7424,6 +7711,7 @@
     "designation": "9955M1450-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-4g/9955m1450-p/",
     "length": 702,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7436,7 +7724,7 @@
     "totImpulseNs": 9955,
     "totalWeightG": 8578,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7452,6 +7740,7 @@
     "designation": "9977M2245-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p75-6gxl/9977m2245-p/",
     "length": 1025,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7464,7 +7753,7 @@
     "totImpulseNs": 9976.7,
     "totalWeightG": 8182,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7480,6 +7769,7 @@
     "designation": "9994M3400-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-4g/9994m3400-p/",
     "length": 702,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7492,7 +7782,7 @@
     "totImpulseNs": 9994.5,
     "totalWeightG": 8108.000000000001,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7508,6 +7798,7 @@
     "designation": "10133M795-P",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://pro38.com/products/p98-4g/10133m795-p/",
     "length": 702,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7520,10 +7811,10 @@
     "totImpulseNs": 10133,
     "totalWeightG": 8492,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 10219.3,
     "burnTimeS": 1.01,
     "caseInfo": "Pro98-6G",
@@ -7548,7 +7839,7 @@
     "totImpulseNs": 10347,
     "totalWeightG": 9918.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7564,6 +7855,7 @@
     "designation": "10367N1800-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-4g/10367n1800-p/",
     "length": 702,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7576,7 +7868,7 @@
     "totImpulseNs": 10366.9,
     "totalWeightG": 9180,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7592,6 +7884,7 @@
     "designation": "11077N2600-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6g/11077n2600-p/",
     "length": 1010,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7604,7 +7897,7 @@
     "totImpulseNs": 11077.3,
     "totalWeightG": 11482,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7648,6 +7941,7 @@
     "designation": "13628N5600-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6g/13628n5600-p/",
     "length": 1010,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7660,7 +7954,7 @@
     "totImpulseNs": 13628,
     "totalWeightG": 11280,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7676,6 +7970,7 @@
     "designation": "13766N2500-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6g/13766n2500-p/",
     "length": 1010,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7688,7 +7983,7 @@
     "totImpulseNs": 13766,
     "totalWeightG": 11668,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7704,6 +7999,7 @@
     "designation": "13767N2850-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6g/13767n2850-p/",
     "length": 1010,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7716,7 +8012,7 @@
     "totImpulseNs": 13766.9,
     "totalWeightG": 11688,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7732,6 +8028,7 @@
     "designation": "14005N1100-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6g/14005n1100-p/",
     "length": 1046,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7744,7 +8041,7 @@
     "totImpulseNs": 14005,
     "totalWeightG": 11589,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7760,6 +8057,7 @@
     "designation": "14200N3180-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6g/14200n3180-p/",
     "length": 1010,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7772,7 +8070,7 @@
     "totImpulseNs": 14200.1,
     "totalWeightG": 12198,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7788,6 +8086,7 @@
     "designation": "14263N3400-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/14263n3400-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7800,7 +8099,7 @@
     "totImpulseNs": 14263.3,
     "totalWeightG": 13972,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7816,6 +8115,7 @@
     "designation": "14272N1975-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6g/14272n1975-p/",
     "length": 1010,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7828,7 +8128,7 @@
     "totImpulseNs": 14271.6,
     "totalWeightG": 13247.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7844,6 +8144,7 @@
     "designation": "15227N2501-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6g/15227n2501-p/",
     "length": 1010,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7856,7 +8157,7 @@
     "totImpulseNs": 15227.2,
     "totalWeightG": 13308,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7872,6 +8173,7 @@
     "designation": "16803N1560-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/16803n1560-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7884,7 +8186,7 @@
     "totImpulseNs": 16803,
     "totalWeightG": 15858,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7900,6 +8202,7 @@
     "designation": "17613N2900-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/17613n2900-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7912,7 +8215,7 @@
     "totImpulseNs": 17613.7,
     "totalWeightG": 14166,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7928,6 +8231,7 @@
     "designation": "17631N3800-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/17631n3800-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7940,13 +8244,14 @@
     "totImpulseNs": 17631.7,
     "totalWeightG": 14261,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 4127,
     "burnTimeS": 4.31,
     "caseInfo": "Pro98-6GXL",
+    "certDate": "2009-08-12",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "N4100",
     "dataFiles": 2,
@@ -7955,6 +8260,7 @@
     "designation": "17790N4100-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/17790n4100-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7967,7 +8273,7 @@
     "totImpulseNs": 17790.3,
     "totalWeightG": 14748,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7983,6 +8289,7 @@
     "designation": "17907N2540-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/17907n2540-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -7995,7 +8302,7 @@
     "totImpulseNs": 17907,
     "totalWeightG": 16280.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8011,6 +8318,7 @@
     "designation": "19318N3301-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/19318n3301-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -8023,7 +8331,7 @@
     "totImpulseNs": 19317.6,
     "totalWeightG": 16525,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8039,6 +8347,7 @@
     "designation": "20146N5800-P",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/20146n5800-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -8051,7 +8360,7 @@
     "totImpulseNs": 20145.7,
     "totalWeightG": 14826,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8067,6 +8376,7 @@
     "designation": "21062O3400-P",
     "diameter": 98,
     "impulseClass": "O",
+    "infoUrl": "https://pro38.com/products/p98-6gxl/21062o3400-p/",
     "length": 1239,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -8079,7 +8389,7 @@
     "totImpulseNs": 21062.2,
     "totalWeightG": 16842,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8095,6 +8405,7 @@
     "designation": "29920O3700-P",
     "diameter": 161,
     "impulseClass": "O",
+    "infoUrl": "https://pro38.com/products/p150-40k/29920o3700-p/",
     "length": 957,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -8107,7 +8418,7 @@
     "totImpulseNs": 29919.9,
     "totalWeightG": 31350.5,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -8133,13 +8444,14 @@
     "totImpulseNs": 29990,
     "totalWeightG": 23577,
     "type": "reload",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 5786.6,
     "burnTimeS": 5.23,
     "caseInfo": "Pro150-30K",
+    "certDate": "2008-04-10",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "O5800",
     "dataFiles": 2,
@@ -8160,10 +8472,10 @@
     "totImpulseNs": 30605.7,
     "totalWeightG": 26368,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 23507,
     "burnTimeS": 1.31,
     "caseInfo": "Pro130-",
@@ -8176,7 +8488,6 @@
     "designation": "30795O25000-P",
     "diameter": 132,
     "impulseClass": "O",
-    "infoUrl": "http://www.pro38.com/products/pro130/motor/MotorData.php?prodid=30795O25000-P",
     "length": 1407,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -8189,13 +8500,14 @@
     "totImpulseNs": 30794,
     "totalWeightG": 23558,
     "type": "SU",
-    "updatedOn": "2021-07-04"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 4891,
     "burnTimeS": 7.6,
     "caseInfo": "Pro150-40k",
+    "certDate": "2009-05-04",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "O4900",
     "dataFiles": 2,
@@ -8204,6 +8516,7 @@
     "designation": "37148O4900-P",
     "diameter": 161,
     "impulseClass": "O",
+    "infoUrl": "https://pro38.com/products/p150-40k/37148o4900-p/",
     "length": 957,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -8216,13 +8529,14 @@
     "totImpulseNs": 37148.5,
     "totalWeightG": 32648.000000000004,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 8034.5,
     "burnTimeS": 5.1,
     "caseInfo": "Pro150-40k",
+    "certDate": "2008-04-10",
     "certOrg": "Canadian Association of Rocketry",
     "commonName": "O8000",
     "dataFiles": 2,
@@ -8231,6 +8545,7 @@
     "designation": "40960O8000-P",
     "diameter": 161,
     "impulseClass": "O",
+    "infoUrl": "https://pro38.com/products/p150-40k/40960o8000-p/",
     "length": 957,
     "manufacturer": "Cesaroni Technology",
     "manufacturerAbbrev": "Cesaroni",
@@ -8243,6 +8558,6 @@
     "totImpulseNs": 40960,
     "totalWeightG": 32671.999999999996,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   }
 ]

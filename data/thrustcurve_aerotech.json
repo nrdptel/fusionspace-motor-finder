@@ -1,6 +1,6 @@
 [
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 3.14,
     "burnTimeS": 2.86,
     "caseInfo": "RMS-18/20",
@@ -13,7 +13,6 @@
     "designation": "C3.4T",
     "diameter": 18,
     "impulseClass": "C",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/AT_C3.4_2015.pdf",
     "length": 72,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -28,10 +27,10 @@
     "totImpulseNs": 8.96,
     "totalWeightG": 23.900000000000002,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 2.12,
     "burnTimeS": 8.14,
     "caseInfo": "RMS-18/20",
@@ -44,7 +43,6 @@
     "designation": "D2.3T",
     "diameter": 18,
     "impulseClass": "D",
-    "infoUrl": "http://www.nar.org/SandT/pdf/Aerotech/D2.3.pdf",
     "length": 72,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -59,7 +57,7 @@
     "totImpulseNs": 17.21,
     "totalWeightG": 29.3,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -74,7 +72,7 @@
     "designation": "D24T",
     "diameter": 18,
     "impulseClass": "D",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/D24.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6e085b0b-913e-adbc-8c13-d6226df917a1",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -89,10 +87,10 @@
     "totImpulseNs": 18.02,
     "totalWeightG": 32,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 6.46,
     "burnTimeS": 2.87,
     "caseInfo": "RMS-R/C-24/20-40",
@@ -105,7 +103,6 @@
     "designation": "D7-RCT",
     "diameter": 24,
     "impulseClass": "D",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/D7TRC.pdf",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -120,10 +117,10 @@
     "totImpulseNs": 18.53,
     "totalWeightG": 42.2,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 13.39,
     "burnTimeS": 1.4,
     "certOrg": "National Association of Rocketry",
@@ -134,7 +131,6 @@
     "designation": "D10W",
     "diameter": 18,
     "impulseClass": "D",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/D10.pdf",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -147,10 +143,10 @@
     "totImpulseNs": 18.75,
     "totalWeightG": 25.9,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 9.98,
     "burnTimeS": 1.88,
     "caseInfo": "RMS-24/40",
@@ -163,7 +159,6 @@
     "designation": "D9W",
     "diameter": 24,
     "impulseClass": "D",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/D9.pdf",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -178,10 +173,10 @@
     "totImpulseNs": 18.76,
     "totalWeightG": 47.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 16.49,
     "burnTimeS": 1.15,
     "caseInfo": "RMS-24/40",
@@ -194,7 +189,7 @@
     "designation": "D15T",
     "diameter": 24,
     "impulseClass": "D",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/D15.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_2fae525a-c7be-a834-d077-34d94864c82a",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -209,7 +204,7 @@
     "totImpulseNs": 18.96,
     "totalWeightG": 46.9,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -225,7 +220,7 @@
     "designation": "D13W",
     "diameter": 18,
     "impulseClass": "D",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/D13.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_360e3f07-cf4c-3264-1d45-72eeea105635",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -240,10 +235,10 @@
     "totImpulseNs": 19.26,
     "totalWeightG": 31.9,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 20.84,
     "burnTimeS": 0.94,
     "certDate": "1988-11-06",
@@ -255,7 +250,6 @@
     "designation": "D21T",
     "diameter": 18,
     "impulseClass": "D",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/D21.pdf",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -268,10 +262,10 @@
     "totImpulseNs": 19.59,
     "totalWeightG": 25,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 5.41,
     "burnTimeS": 5.43,
     "caseInfo": "RMS-R/C-24/20-40",
@@ -284,7 +278,6 @@
     "designation": "E7-RCT",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/E7TRC.pdf",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -299,10 +292,10 @@
     "totImpulseNs": 29.35,
     "totalWeightG": 48.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 11.57,
     "burnTimeS": 2.83,
     "caseInfo": "RMS-24/40",
@@ -315,7 +308,6 @@
     "designation": "E11J",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/E11.pdf",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -330,7 +322,7 @@
     "totImpulseNs": 32.74,
     "totalWeightG": 62.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -345,7 +337,7 @@
     "designation": "E30T",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/E30.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_e44135e0-1cfb-9b51-82eb-3b3304e911fa",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -358,10 +350,10 @@
     "totImpulseNs": 33.56,
     "totalWeightG": 47,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 11.22,
     "burnTimeS": 3.05,
     "caseInfo": "RMS-R/C-24/20-40",
@@ -374,7 +366,6 @@
     "designation": "E12-RCJ",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/E12JRC.pdf",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -389,7 +380,7 @@
     "totImpulseNs": 34.22,
     "totalWeightG": 59.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -404,7 +395,6 @@
     "designation": "E15W",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "https://www.nar.org/SandT/pdf/Aerotech/E15.pdf",
     "length": 65,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -417,7 +407,7 @@
     "totImpulseNs": 35,
     "totalWeightG": 49,
     "type": "SU",
-    "updatedOn": "2021-09-08"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -432,7 +422,7 @@
     "designation": "E20W",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/E20.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6f227ac1-a56f-ef81-8397-6d0ad418b7be",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -445,7 +435,7 @@
     "totImpulseNs": 35,
     "totalWeightG": 49,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -461,7 +451,7 @@
     "designation": "E23T",
     "diameter": 29,
     "impulseClass": "E",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/E23.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_992898e1-e9df-a286-96c9-98b537ade148",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -476,7 +466,7 @@
     "totImpulseNs": 35.32,
     "totalWeightG": 104,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -491,6 +481,7 @@
     "designation": "E24C",
     "diameter": 29,
     "impulseClass": "E",
+    "infoUrl": "https://aerotech-rocketry.com/products/enerjet-by-aerotech-e24-4c-2-motor-pack-52404",
     "length": 110,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -503,7 +494,7 @@
     "totImpulseNs": 36.32,
     "totalWeightG": 70.7,
     "type": "SU",
-    "updatedOn": "2022-11-02"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -519,7 +510,7 @@
     "designation": "E18W",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/E18.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_a82a8199-8dad-2913-46e1-548b329fc68e",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -534,10 +525,10 @@
     "totImpulseNs": 36.54,
     "totalWeightG": 59,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 5.27,
     "burnTimeS": 7.12,
     "caseInfo": "RMS-R/C-24/20-40",
@@ -550,7 +541,6 @@
     "designation": "E6-RCT",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "http://www.nar.org/SandT/pdf/Aerotech/E6TRC.pdf",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -563,9 +553,9 @@
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/E6-RCT/",
     "sparky": false,
     "totImpulseNs": 37.5,
-    "totalWeightG": 50,
+    "totalWeightG": 52.699999999999996,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -581,7 +571,7 @@
     "designation": "E16W",
     "diameter": 29,
     "impulseClass": "E",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/E16.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_b696c695-de7f-53ec-0b18-7506bb705595",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -596,7 +586,34 @@
     "totImpulseNs": 37.67,
     "totalWeightG": 109,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
+  },
+  {
+    "availability": "OOP",
+    "avgThrustN": 6.99,
+    "burnTimeS": 5.55,
+    "certDate": "2023-05-06",
+    "certOrg": "National Association of Rocketry",
+    "commonName": "E6",
+    "dataFiles": 1,
+    "delayAdjustable": false,
+    "delays": "4,6,8,P",
+    "designation": "E6",
+    "diameter": 24,
+    "impulseClass": "E",
+    "length": 70,
+    "manufacturer": "AeroTech",
+    "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 24.07,
+    "motorId": "5f4294d20002310000000025",
+    "propInfo": "Blue Thunder",
+    "propWeightG": 21.5,
+    "source_url": "https://www.thrustcurve.org/motors/AeroTech/E6/",
+    "sparky": false,
+    "totImpulseNs": 38.78,
+    "totalWeightG": 44,
+    "type": "SU",
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -612,7 +629,7 @@
     "designation": "E28T",
     "diameter": 24,
     "impulseClass": "E",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/E28.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_50940c20-cf2e-41c0-2605-54f81ba5b39d",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -627,35 +644,10 @@
     "totImpulseNs": 39.69,
     "totalWeightG": 55.3,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
-    "avgThrustN": 6,
-    "burnTimeS": 6.67,
-    "certOrg": "National Association of Rocketry",
-    "commonName": "E6",
-    "dataFiles": 1,
-    "delayAdjustable": false,
-    "delays": "4,6,8,P",
-    "designation": "E6",
-    "diameter": 24,
-    "impulseClass": "E",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/E6.pdf",
-    "length": 70,
-    "manufacturer": "AeroTech",
-    "manufacturerAbbrev": "AeroTech",
-    "motorId": "5f4294d20002310000000025",
-    "propInfo": "Blue Thunder",
-    "propWeightG": 21.5,
-    "source_url": "https://www.thrustcurve.org/motors/AeroTech/E6/",
-    "sparky": false,
-    "totImpulseNs": 40,
-    "type": "SU",
-    "updatedOn": "2026-12-16"
-  },
-  {
-    "availability": "regular",
     "avgThrustN": 18.58,
     "burnTimeS": 2.21,
     "certDate": "2007-08-24",
@@ -667,7 +659,7 @@
     "designation": "F23FJ",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "https://www.nar.org/SandT/pdf/AeroTech/F23FJ.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_38727e3b-71bc-62fb-3fd3-a9f319f219c7",
     "length": 83,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -680,7 +672,7 @@
     "totImpulseNs": 41.2,
     "totalWeightG": 83,
     "type": "SU",
-    "updatedOn": "2023-11-08"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -695,7 +687,7 @@
     "designation": "F44W",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/F44W.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6088ad20-c924-f209-14b4-12546ccccc08",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -708,7 +700,7 @@
     "totImpulseNs": 41.5,
     "totalWeightG": 48,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -724,7 +716,7 @@
     "designation": "F12J",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F12.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_f4d43776-8e3d-717a-04bb-d0cd56e09560",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -739,7 +731,38 @@
     "totImpulseNs": 43.2,
     "totalWeightG": 68.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
+  },
+  {
+    "availability": "regular",
+    "avgThrustN": 21.87,
+    "burnTimeS": 2.09,
+    "caseInfo": "RMS-24/40",
+    "certDate": "2026-04-18",
+    "certOrg": "National Association of Rocketry",
+    "commonName": "F24",
+    "dataFiles": 2,
+    "delayAdjustable": false,
+    "delays": "4,7",
+    "designation": "F24W",
+    "diameter": 24,
+    "impulseClass": "F",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_5c844747-7652-7f5b-8c40-44efbe91589b",
+    "length": 70,
+    "manufacturer": "AeroTech",
+    "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 35.36,
+    "motorId": "5f4294d2000231000000003f",
+    "nozzleExitDiameter": 6.35,
+    "nozzleThroatDiameter": 3.18,
+    "propInfo": "White Lightning",
+    "propWeightG": 20.7,
+    "source_url": "https://www.thrustcurve.org/motors/AeroTech/F24W/",
+    "sparky": false,
+    "totImpulseNs": 45.46,
+    "totalWeightG": 60.900000000000006,
+    "type": "reload",
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -754,7 +777,7 @@
     "designation": "F30FJ",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/F30FJ.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4377e88f-71eb-eb1b-c355-2bf84beb09c7",
     "length": 95,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -767,41 +790,10 @@
     "totImpulseNs": 47,
     "totalWeightG": 70.6,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
-    "avgThrustN": 22.21,
-    "burnTimeS": 2.13,
-    "caseInfo": "RMS-24/40",
-    "certDate": "1994-02-28",
-    "certOrg": "National Association of Rocketry",
-    "commonName": "F24",
-    "dataFiles": 2,
-    "delayAdjustable": false,
-    "delays": "4,7",
-    "designation": "F24W",
-    "diameter": 24,
-    "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F24.pdf",
-    "length": 70,
-    "manufacturer": "AeroTech",
-    "manufacturerAbbrev": "AeroTech",
-    "maxThrustN": 40.95,
-    "motorId": "5f4294d2000231000000003f",
-    "nozzleExitDiameter": 6.35,
-    "nozzleThroatDiameter": 3.18,
-    "propInfo": "White Lightning",
-    "propWeightG": 19,
-    "source_url": "https://www.thrustcurve.org/motors/AeroTech/F24W/",
-    "sparky": false,
-    "totImpulseNs": 47.31,
-    "totalWeightG": 62.9,
-    "type": "reload",
-    "updatedOn": "2026-12-25"
-  },
-  {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 56.91,
     "burnTimeS": 0.84,
     "caseInfo": "RMS-24/60",
@@ -814,7 +806,6 @@
     "designation": "F62FJ",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "http://www.nar.org/SandT/pdf/Aerotech/AT_F62FJ_2017.pdf",
     "length": 95,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -827,7 +818,7 @@
     "totImpulseNs": 47.57,
     "totalWeightG": 88.1,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -843,7 +834,7 @@
     "designation": "F63R",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "http://www.nar.org/SandT/pdf/Aerotech/AT_F63R_2017.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_d1cd45b5-fbdf-faa6-77c6-24d9f1e19b36",
     "length": 95,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -856,7 +847,7 @@
     "totImpulseNs": 49.5,
     "totalWeightG": 82.2,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -871,7 +862,7 @@
     "designation": "F27R/L",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/F27.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_896f1538-1ae7-4d95-d1f6-5074ac8205f7",
     "length": 83,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -884,7 +875,7 @@
     "totImpulseNs": 49.6,
     "totalWeightG": 80,
     "type": "SU",
-    "updatedOn": "2022-08-09"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -900,7 +891,7 @@
     "designation": "F39T",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F39.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_cd144e8c-71b7-822b-6c59-aef2bcd923ca",
     "length": 70,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -915,10 +906,10 @@
     "totImpulseNs": 49.66,
     "totalWeightG": 60.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 31.67,
     "burnTimeS": 1.6,
     "caseInfo": "RMS-29/60",
@@ -931,7 +922,6 @@
     "designation": "F37W",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F37.pdf",
     "length": 99,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -946,13 +936,14 @@
     "totImpulseNs": 50.67,
     "totalWeightG": 109.3,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 62,
     "burnTimeS": 0.8,
     "caseInfo": "RMS-29/60",
+    "certDate": "2001-07-11",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "F62",
     "dataFiles": 3,
@@ -961,6 +952,7 @@
     "designation": "F62T",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_39193c40-fdbe-6cf4-67d8-3aefd264da8e",
     "length": 89,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -975,7 +967,7 @@
     "totImpulseNs": 51,
     "totalWeightG": 109,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -990,7 +982,7 @@
     "designation": "F20W/L",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "http://www.nar.org/wp-content/uploads/2014/08/F20.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_05d79de9-43ec-98bf-cc4b-cd1bb8ab5ead",
     "length": 83,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1003,7 +995,7 @@
     "totImpulseNs": 51.75,
     "totalWeightG": 80.2,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1018,7 +1010,6 @@
     "designation": "F23FJ/L",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "https://www.nar.org/SandT/pdf/AeroTech/F23.pdf",
     "length": 73,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1031,7 +1022,7 @@
     "totImpulseNs": 52.85,
     "totalWeightG": 79,
     "type": "SU",
-    "updatedOn": "2023-11-08"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1046,7 +1037,7 @@
     "designation": "F42T/L",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/F42.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_78037b31-3869-4e3c-39f3-f8276e93fc77",
     "length": 83,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1059,13 +1050,14 @@
     "totImpulseNs": 52.9,
     "totalWeightG": 75.89999999999999,
     "type": "SU",
-    "updatedOn": "2022-08-09"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
     "avgThrustN": 21,
     "burnTimeS": 2.5,
     "caseInfo": "SU 24x95",
+    "certDate": "2001-08-14",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "F21",
     "dataFiles": 2,
@@ -1086,7 +1078,7 @@
     "totImpulseNs": 55,
     "totalWeightG": 64,
     "type": "SU",
-    "updatedOn": "2021-06-13"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1102,7 +1094,7 @@
     "designation": "F51NT",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "http://www.nar.org/SandT/pdf/Aerotech/AT_F51NT_2017.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_f3699ab7-cca7-8afe-753f-533eb6899d9e",
     "length": 95,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1117,7 +1109,7 @@
     "totImpulseNs": 55.11,
     "totalWeightG": 81,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1132,7 +1124,7 @@
     "designation": "F32T",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/F32T.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_41f29438-42f1-a470-cfc6-8e515767cc88",
     "length": 95,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1161,7 +1153,7 @@
     "designation": "F35W",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/F35W.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_f94d0f4d-032a-413d-9023-abb98d64aa4d",
     "length": 95,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1176,7 +1168,7 @@
     "totImpulseNs": 57.1,
     "totalWeightG": 85,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1191,6 +1183,7 @@
     "designation": "F67W",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_465df19e-3aca-7530-4a29-51bcb23f762e",
     "length": 83,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1203,10 +1196,10 @@
     "totImpulseNs": 61.1,
     "totalWeightG": 80.8,
     "type": "SU",
-    "updatedOn": "2025-09-22"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 12.17,
     "burnTimeS": 5.1,
     "caseInfo": "RMS-R/C-32/60-100",
@@ -1219,7 +1212,6 @@
     "designation": "F13-RCT",
     "diameter": 32,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F13RCT.pdf",
     "length": 107,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1234,7 +1226,7 @@
     "totImpulseNs": 62.07,
     "totalWeightG": 110.5,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1249,7 +1241,7 @@
     "designation": "F26FJ",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/F26FJ.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_02c36d5f-2a25-18b1-34e4-2e84a74e3c85",
     "length": 98,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1262,10 +1254,10 @@
     "totImpulseNs": 62.2,
     "totalWeightG": 101,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 19.64,
     "burnTimeS": 3.31,
     "caseInfo": "RMS-29/40-120",
@@ -1278,7 +1270,7 @@
     "designation": "F22J",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F22.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_b3edb817-b2c0-a3c6-8575-8d8eb5427353",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1293,7 +1285,7 @@
     "totImpulseNs": 65,
     "totalWeightG": 135.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1308,6 +1300,7 @@
     "designation": "F52C",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_f5da1f55-0034-c13d-9f5a-3ef5f1d395f1",
     "length": 111.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1320,10 +1313,10 @@
     "totImpulseNs": 66.2,
     "totalWeightG": 81.4,
     "type": "SU",
-    "updatedOn": "2026-12-31"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 23,
     "burnTimeS": 3.47,
     "caseInfo": "RMS-R/C-32/60-100",
@@ -1335,7 +1328,6 @@
     "designation": "F23-RCW-SK",
     "diameter": 32,
     "impulseClass": "F",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/F23RCWSK.pdf",
     "length": 107,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1350,7 +1342,7 @@
     "totImpulseNs": 70,
     "totalWeightG": 128.70000000000002,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1366,7 +1358,7 @@
     "designation": "F52T",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F52.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_340929fa-dfce-e77a-62d4-54e3faf158ba",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1381,7 +1373,7 @@
     "totImpulseNs": 72.95,
     "totalWeightG": 121.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1397,7 +1389,6 @@
     "designation": "F72",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F72.pdf",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1408,10 +1399,10 @@
     "sparky": false,
     "totImpulseNs": 74.92,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 13.27,
     "burnTimeS": 5.69,
     "caseInfo": "RMS-R/C-32/60-100",
@@ -1424,7 +1415,6 @@
     "designation": "F16-RCJ",
     "diameter": 32,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F16RCJ.pdf",
     "length": 107,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1439,7 +1429,7 @@
     "totImpulseNs": 75.48,
     "totalWeightG": 140.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1454,7 +1444,6 @@
     "designation": "F10",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F10.pdf",
     "length": 85,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1465,7 +1454,7 @@
     "sparky": false,
     "totImpulseNs": 76.33,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1480,7 +1469,7 @@
     "designation": "F50T",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F50.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_24cdff8c-59d9-6dcb-a66e-8bc9babb0c2c",
     "length": 98,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1493,7 +1482,7 @@
     "totImpulseNs": 76.83,
     "totalWeightG": 84.9,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1508,6 +1497,7 @@
     "designation": "F67C",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://aerotech-rocketry.com/products/enerjet-by-aerotech-f67-6c-2-motor-pack-66710",
     "length": 112,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1520,7 +1510,7 @@
     "totImpulseNs": 77.46,
     "totalWeightG": 85.7,
     "type": "SU",
-    "updatedOn": "2022-11-03"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1535,7 +1525,7 @@
     "designation": "F25W",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F25W.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8e71dffb-cf57-d98d-0d99-dfd523d49547",
     "length": 98,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1548,7 +1538,7 @@
     "totImpulseNs": 77.92,
     "totalWeightG": 90,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1564,7 +1554,7 @@
     "designation": "F40W",
     "diameter": 29,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F40.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4cae375f-edc6-1798-2e5a-464f090409d3",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1579,7 +1569,7 @@
     "totImpulseNs": 78.09,
     "totalWeightG": 126.2,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1594,6 +1584,7 @@
     "designation": "F115SN-12A",
     "diameter": 29,
     "impulseClass": "F",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-classic-enerjet\u00ae-g73c-enerjet\u00ae-30-29mm-single-use-rocket-motor-77311-copy",
     "length": 123,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1606,7 +1597,7 @@
     "totImpulseNs": 79.15,
     "totalWeightG": 92.5,
     "type": "SU",
-    "updatedOn": "2025-11-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1622,7 +1613,6 @@
     "designation": "F32W",
     "diameter": 24,
     "impulseClass": "F",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/F32.pdf",
     "length": 95,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1634,7 +1624,7 @@
     "sparky": false,
     "totImpulseNs": 79.2,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1650,7 +1640,7 @@
     "designation": "G54W",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G54.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_89145897-2bbe-f4f5-28f6-3af379ecf951",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1665,7 +1655,7 @@
     "totImpulseNs": 81.05,
     "totalWeightG": 136.5,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1680,6 +1670,7 @@
     "designation": "G104T",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_b9af2c40-b982-7ea8-af21-fe3819d1d455",
     "length": 125,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1694,7 +1685,7 @@
     "totImpulseNs": 81.5,
     "totalWeightG": 136,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1709,7 +1700,7 @@
     "designation": "G74W",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G74W.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7f215ab8-772f-ab6b-f094-da1c2c890398",
     "length": 93,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1722,7 +1713,7 @@
     "totImpulseNs": 82.75,
     "totalWeightG": 87,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "G142T",
@@ -1738,7 +1729,6 @@
     "designation": "G142",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G142.pdf",
     "length": 113,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1758,6 +1748,7 @@
     "avgThrustN": 101,
     "burnTimeS": 1,
     "caseInfo": "RMS-29/100",
+    "certDate": "2001-07-11",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "G101",
     "dataFiles": 1,
@@ -1777,7 +1768,7 @@
     "sparky": false,
     "totImpulseNs": 85,
     "type": "reload",
-    "updatedOn": "2026-12-16"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1793,7 +1784,6 @@
     "designation": "G12-RCT",
     "diameter": 32,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G12RC.pdf",
     "length": 107,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1808,7 +1798,7 @@
     "totImpulseNs": 87.22,
     "totalWeightG": 131,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1823,7 +1813,6 @@
     "designation": "G38FJ",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G38.pdf",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1836,7 +1825,7 @@
     "totImpulseNs": 87.68,
     "totalWeightG": 126,
     "type": "SU",
-    "updatedOn": "2026-09-03"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1878,7 +1867,7 @@
     "designation": "G53FJ",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G53FJ.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8a36216c-d086-614d-f1cb-47ca44b8cd21",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1893,7 +1882,7 @@
     "totImpulseNs": 90.9,
     "totalWeightG": 146,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1908,7 +1897,7 @@
     "designation": "G40W",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G40.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_e6612b63-6892-9918-2d3b-0f5a35f93a93",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1921,7 +1910,7 @@
     "totImpulseNs": 97.14,
     "totalWeightG": 123,
     "type": "SU",
-    "updatedOn": "2022-01-22"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1937,7 +1926,6 @@
     "designation": "G33",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G33.pdf",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1950,7 +1938,7 @@
     "sparky": false,
     "totImpulseNs": 98.39,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -1966,7 +1954,6 @@
     "designation": "G35",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G35.pdf",
     "length": 98,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -1977,7 +1964,7 @@
     "sparky": false,
     "totImpulseNs": 100.82,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -1992,7 +1979,7 @@
     "designation": "G77R/L",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G77.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_58bbbd3e-dd29-9605-e10e-23fe592d217a",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2012,6 +1999,7 @@
     "avgThrustN": 77,
     "burnTimeS": 1.36363636363636,
     "caseInfo": "RMS-29/120",
+    "certDate": "2004-12-19",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "G77",
     "dataFiles": 2,
@@ -2020,6 +2008,7 @@
     "designation": "G77R",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_758869c8-a46d-40de-9ef7-457dff960f22",
     "length": 150,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2033,7 +2022,7 @@
     "totImpulseNs": 105,
     "totalWeightG": 165,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2048,6 +2037,7 @@
     "designation": "G72DM-14A",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_594e86fa-a9ad-ddf7-720f-d85e63000921",
     "length": 156.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2062,7 +2052,7 @@
     "totImpulseNs": 105.02,
     "totalWeightG": 131.6,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -2078,7 +2068,6 @@
     "designation": "G71R",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G71R.pdf",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2096,7 +2085,7 @@
     "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 72.6,
     "burnTimeS": 1.5,
     "certDate": "2007-01-31",
@@ -2108,7 +2097,7 @@
     "designation": "G79W/L",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G79.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_699cb2cf-cf15-88bb-de37-63792c523ec9",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2128,6 +2117,7 @@
     "avgThrustN": 79,
     "burnTimeS": 1.42,
     "caseInfo": "RMS-29/120",
+    "certDate": "2004-06-12",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "G79",
     "dataFiles": 2,
@@ -2136,6 +2126,7 @@
     "designation": "G79W",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_68ec8c32-c7c1-b48f-bee3-dfd3d69ac87c",
     "length": 150,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2150,10 +2141,10 @@
     "totImpulseNs": 108.56,
     "totalWeightG": 157,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 307.53,
     "burnTimeS": 0.35,
     "caseInfo": "RMS-38/120",
@@ -2174,13 +2165,44 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 5.23,
     "propInfo": "Warp 9",
-    "propWeightG": 49,
+    "propWeightG": 48,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/G339N/",
     "sparky": false,
     "totImpulseNs": 108.9,
     "totalWeightG": 181,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
+  },
+  {
+    "availability": "regular",
+    "avgThrustN": 26.079,
+    "burnTimeS": 4.2,
+    "caseInfo": "RMS-29/120",
+    "certDate": "2013-11-03",
+    "certOrg": "Tripoli Rocketry Association, Inc.",
+    "commonName": "G25",
+    "dataFiles": 1,
+    "delayAdjustable": true,
+    "delays": "4,6,8,10",
+    "designation": "G25W",
+    "diameter": 29,
+    "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_c968e0dc-44a1-0a42-42dc-d69b16336291",
+    "length": 149,
+    "manufacturer": "AeroTech",
+    "manufacturerAbbrev": "AeroTech",
+    "maxThrustN": 45.62,
+    "motorId": "5f4294d20002310000000052",
+    "nozzleExitDiameter": 7.95,
+    "nozzleThroatDiameter": 3.58,
+    "propInfo": "White Lightning",
+    "propWeightG": 62,
+    "source_url": "https://www.thrustcurve.org/motors/AeroTech/G25W/",
+    "sparky": false,
+    "totImpulseNs": 109.49,
+    "totalWeightG": 170,
+    "type": "reload",
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2195,7 +2217,7 @@
     "designation": "G78G/L",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G78G.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7d65fb5f-6907-59a2-baf8-772f06402164",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2208,13 +2230,14 @@
     "totImpulseNs": 109.94,
     "totalWeightG": 125,
     "type": "SU",
-    "updatedOn": "2022-07-20"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 67,
     "burnTimeS": 1.64179104477612,
     "caseInfo": "RMS-38/120",
+    "certDate": "2004-12-19",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "G67",
     "dataFiles": 2,
@@ -2223,6 +2246,7 @@
     "designation": "G67R",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_17083965-dbb8-439f-2987-75253560c158",
     "length": 106,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2236,13 +2260,14 @@
     "totImpulseNs": 110,
     "totalWeightG": 201,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 61,
     "burnTimeS": 2.04,
     "caseInfo": "RMS-38/120",
+    "certDate": "2004-06-12",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "G61",
     "dataFiles": 2,
@@ -2251,6 +2276,7 @@
     "designation": "G61W",
     "diameter": 38,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_674ddb04-5247-2b46-52ed-667abf8123e4",
     "length": 106,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2265,11 +2291,11 @@
     "totImpulseNs": 110.5,
     "totalWeightG": 194,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "HPG75M",
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 87.54,
     "burnTimeS": 1.31,
     "certDate": "2020-04-22",
@@ -2295,37 +2321,34 @@
     "totImpulseNs": 115.15,
     "totalWeightG": 133,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 22.17,
     "burnTimeS": 5.3,
-    "caseInfo": "RMS-29/120",
+    "certDate": "1995-09-02",
     "certOrg": "National Association of Rocketry",
     "commonName": "G25",
-    "dataFiles": 3,
-    "delayAdjustable": true,
-    "delays": "4,6,8,10",
-    "designation": "G25W",
+    "dataFiles": 2,
+    "delayAdjustable": false,
+    "delays": "5,10,15",
+    "designation": "G25W-OLD",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G25.pdf",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
     "maxThrustN": 41.18,
-    "motorId": "5f4294d20002310000000052",
-    "nozzleExitDiameter": 7.95,
-    "nozzleThroatDiameter": 3.58,
+    "motorId": "6b3829a9bb183bda99139123",
     "propInfo": "White Lightning",
     "propWeightG": 62.5,
-    "source_url": "https://www.thrustcurve.org/motors/AeroTech/G25W/",
+    "source_url": "https://www.thrustcurve.org/motors/AeroTech/G25W-OLD/",
     "sparky": false,
     "totImpulseNs": 117.5,
     "totalWeightG": 121,
-    "type": "reload",
-    "updatedOn": "2026-12-25"
+    "type": "SU",
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2341,7 +2364,7 @@
     "designation": "G76G",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G76G.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_357f40de-f60a-2860-9bdd-e11117a7e75e",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2356,7 +2379,7 @@
     "totImpulseNs": 118,
     "totalWeightG": 147,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2372,7 +2395,7 @@
     "designation": "G64W",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G64.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_9799b01e-b359-8c99-54f9-9572acea732a",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2387,7 +2410,7 @@
     "totImpulseNs": 118.8,
     "totalWeightG": 151,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -2403,7 +2426,6 @@
     "designation": "G55",
     "diameter": 24,
     "impulseClass": "G",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/G55.pdf",
     "length": 177,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2414,7 +2436,7 @@
     "sparky": false,
     "totImpulseNs": 119.57,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -2447,6 +2469,7 @@
     "availability": "regular",
     "avgThrustN": 125,
     "burnTimeS": 0.95,
+    "certDate": "2013-11-03",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "G125",
     "dataFiles": 2,
@@ -2455,6 +2478,7 @@
     "designation": "G125T",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4f7e5c7f-c298-addb-fe47-9a5551e68daa",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2469,7 +2493,7 @@
     "totImpulseNs": 128,
     "totalWeightG": 125,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2483,6 +2507,7 @@
     "designation": "G73C",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-classic-enerjet\u00ae-g73c-enerjet\u00ae-30-29mm-single-use-rocket-motor-77311-copy-1",
     "length": 153,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2495,10 +2520,10 @@
     "totImpulseNs": 128.64,
     "totalWeightG": 127,
     "type": "SU",
-    "updatedOn": "2025-11-16"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 6.56,
     "burnTimeS": 19.81,
     "certDate": "2018-07-04",
@@ -2524,10 +2549,10 @@
     "totImpulseNs": 129.99,
     "totalWeightG": 157.1,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 75,
     "burnTimeS": 2.43,
     "caseInfo": "RMS-29/180",
@@ -2553,7 +2578,7 @@
     "totImpulseNs": 135.6,
     "totalWeightG": 232.96,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "G80T-14A",
@@ -2569,7 +2594,7 @@
     "designation": "G80T",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://www.nar.org/SandT/pdf/Aerotech/G80-20071207.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_a2f8f3c1-890b-7f60-a01e-349a811ac4d4",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2584,10 +2609,10 @@
     "totImpulseNs": 136.6,
     "totalWeightG": 127.90000000000002,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 72.3,
     "burnTimeS": 1.88,
     "caseInfo": "RMS-38/120",
@@ -2600,7 +2625,6 @@
     "designation": "G69N",
     "diameter": 38,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G69.pdf",
     "length": 106,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2615,11 +2639,11 @@
     "totImpulseNs": 136.7,
     "totalWeightG": 201,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "G11",
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 10.2,
     "burnTimeS": 13.6,
     "certDate": "2018-08-26",
@@ -2643,7 +2667,7 @@
     "totImpulseNs": 139,
     "totalWeightG": 153.7,
     "type": "SU",
-    "updatedOn": "2026-12-16"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2658,6 +2682,7 @@
     "designation": "G12ST",
     "diameter": 29,
     "impulseClass": "G",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_726f702c-881b-dc52-9e27-a61fea955741",
     "length": 156,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2672,7 +2697,7 @@
     "totImpulseNs": 143.97,
     "totalWeightG": 150.29999999999998,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2688,7 +2713,7 @@
     "designation": "HP-G138T",
     "diameter": 29,
     "impulseClass": "G",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/G138T.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_41a81dd2-a4ae-f52e-b04d-d024ed13f1d3",
     "length": 124,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2703,13 +2728,14 @@
     "totImpulseNs": 157.1,
     "totalWeightG": 148,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
     "avgThrustN": 55,
     "burnTimeS": 2.45,
     "caseInfo": "SU 29x191",
+    "certDate": "1998-10-10",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H55",
     "dataFiles": 3,
@@ -2730,13 +2756,14 @@
     "totImpulseNs": 162.3,
     "totalWeightG": 188.16,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 165,
     "burnTimeS": 1,
     "caseInfo": "RMS-29/180",
+    "certDate": "2001-06-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H165",
     "dataFiles": 2,
@@ -2745,6 +2772,7 @@
     "designation": "H165R",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_c2830885-1242-a016-314e-b609386ca0f7",
     "length": 194,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2758,13 +2786,14 @@
     "totImpulseNs": 165,
     "totalWeightG": 201.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 238,
     "burnTimeS": 0.71,
     "caseInfo": "RMS-29/180",
+    "certDate": "1997-06-29",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H238",
     "dataFiles": 2,
@@ -2773,6 +2802,7 @@
     "designation": "H238T",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_51a0c565-b118-6438-8013-dca793bcd251",
     "length": 194,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2787,12 +2817,13 @@
     "totImpulseNs": 165.5,
     "totalWeightG": 196,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 115,
     "burnTimeS": 1.5,
+    "certDate": "2013-11-29",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H115",
     "dataFiles": 2,
@@ -2801,6 +2832,7 @@
     "designation": "HP-H115DM",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4609d47e-17fe-3bbf-2bec-d8738fd9dc7f",
     "length": 203,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2815,13 +2847,14 @@
     "totImpulseNs": 172,
     "totalWeightG": 205,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 128,
     "burnTimeS": 1.27,
     "caseInfo": "RMS-29/180",
+    "certDate": "1997-06-29",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H128",
     "dataFiles": 2,
@@ -2830,6 +2863,7 @@
     "designation": "H128W",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_2df7f4ec-4f83-4bb0-01ce-b9a1932c0541",
     "length": 194,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2844,13 +2878,14 @@
     "totImpulseNs": 172.9,
     "totalWeightG": 206,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 97,
     "burnTimeS": 2.23,
     "caseInfo": "RMS-29/240",
+    "certDate": "1997-06-29",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H97",
     "dataFiles": 2,
@@ -2873,13 +2908,14 @@
     "totImpulseNs": 177.3,
     "totalWeightG": 277.76,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 73,
     "burnTimeS": 2.55,
     "caseInfo": "RMS-38/240",
+    "certDate": "1997-06-29",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H73",
     "dataFiles": 2,
@@ -2896,13 +2932,13 @@
     "nozzleExitDiameter": 7.95,
     "nozzleThroatDiameter": 3.58,
     "propInfo": "Blackjack",
-    "propWeightG": 142.7,
+    "propWeightG": 125,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/H73J/",
     "sparky": false,
     "totImpulseNs": 185.6,
-    "totalWeightG": 309.12,
+    "totalWeightG": 293,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "H283ST",
@@ -2941,6 +2977,7 @@
     "avgThrustN": 148,
     "burnTimeS": 1.39189189189189,
     "caseInfo": "RMS-38/240",
+    "certDate": "2001-08-02",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H148",
     "dataFiles": 2,
@@ -2949,6 +2986,7 @@
     "designation": "H148R",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_5234c3bb-3833-ae4e-3b1a-e7c2ce572d9a",
     "length": 152,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2956,13 +2994,13 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 4.57,
     "propInfo": "Redline",
-    "propWeightG": 122,
+    "propWeightG": 115,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/H148R/",
     "sparky": false,
     "totImpulseNs": 206,
-    "totalWeightG": 309.12,
+    "totalWeightG": 274,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -2978,7 +3016,7 @@
     "designation": "H210R",
     "diameter": 29,
     "impulseClass": "H",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/H210.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_e4389c44-b231-0287-246b-0e234cf11e4a",
     "length": 238,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -2993,10 +3031,10 @@
     "totImpulseNs": 209.67,
     "totalWeightG": 246.4,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 130,
     "burnTimeS": 1.65,
     "caseInfo": "RMS-38/240",
@@ -3015,16 +3053,16 @@
     "maxThrustN": 260,
     "motorId": "5f4294d20002310000000442",
     "propInfo": "White Lightning",
-    "propWeightG": 120,
+    "propWeightG": 124,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/H130W/",
     "sparky": false,
     "totImpulseNs": 210,
-    "totalWeightG": 237,
+    "totalWeightG": 266,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 13.89,
     "burnTimeS": 15.22,
     "certDate": "2020-09-10",
@@ -3036,6 +3074,7 @@
     "designation": "H13ST",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_b7697119-7d82-3db0-694e-7de6ea74dd90",
     "length": 213.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3050,7 +3089,7 @@
     "totImpulseNs": 211.19,
     "totalWeightG": 203.4,
     "type": "SU",
-    "updatedOn": "2026-12-31"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -3084,6 +3123,7 @@
     "avgThrustN": 180,
     "burnTimeS": 1.3,
     "caseInfo": "RMS-29/240",
+    "certDate": "1997-06-29",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H180",
     "dataFiles": 1,
@@ -3092,6 +3132,7 @@
     "designation": "H180W",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_ce8bb1ff-d7df-14e6-9234-f9aa15ff31e8",
     "length": 238,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3106,12 +3147,13 @@
     "totImpulseNs": 217.7,
     "totalWeightG": 252,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 182,
     "burnTimeS": 1.2,
+    "certDate": "2014-03-29",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H182",
     "dataFiles": 2,
@@ -3120,6 +3162,7 @@
     "designation": "HP-H182R",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_907feaa5-d1fd-0d12-e28f-37e0cfa3bb8f",
     "length": 203,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3134,7 +3177,7 @@
     "totImpulseNs": 218,
     "totalWeightG": 207,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3150,7 +3193,7 @@
     "designation": "H220T",
     "diameter": 29,
     "impulseClass": "H",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/H220.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_0a6dd6d5-13c4-5d92-d40c-fdf1a9022dbc",
     "length": 238,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3165,10 +3208,10 @@
     "totImpulseNs": 220,
     "totalWeightG": 250,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 651.4,
     "burnTimeS": 0.339,
     "caseInfo": "RMS-38/240",
@@ -3189,13 +3232,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 7.39,
     "propInfo": "Warp 9",
-    "propWeightG": 98,
+    "propWeightG": 96,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/H669N/",
     "sparky": false,
     "totImpulseNs": 221,
     "totalWeightG": 252,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3210,6 +3253,7 @@
     "designation": "H123W",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_29620f9e-ec2b-dcc4-cace-91de0d8fd404",
     "length": 152,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3218,13 +3262,13 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 4.57,
     "propInfo": "White Lightning",
-    "propWeightG": 128.7,
+    "propWeightG": 122,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/H123W/",
     "sparky": false,
     "totImpulseNs": 223.6,
     "totalWeightG": 275,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3239,6 +3283,7 @@
     "designation": "HP-H135W",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4849de95-78fa-23c5-8ae3-26a723a04d23",
     "length": 216,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3269,6 +3314,7 @@
     "designation": "H100W_DMS",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_f89c2d4d-4c3c-9a99-bfd8-b2d0b1dcef8a",
     "length": 153.10000000000002,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3283,13 +3329,14 @@
     "totImpulseNs": 226.8,
     "totalWeightG": 261,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 250,
     "burnTimeS": 0.9,
     "caseInfo": "RMS-29/240",
+    "certDate": "2007-07-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H250",
     "dataFiles": 2,
@@ -3298,6 +3345,7 @@
     "designation": "H250G",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_bf610b44-12b8-8643-7398-f146a428a70f",
     "length": 238,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3311,7 +3359,7 @@
     "totImpulseNs": 231,
     "totalWeightG": 256,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3326,6 +3374,7 @@
     "designation": "H242T",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_d01ab8e2-600c-4f1f-872e-5333513253d1",
     "length": 152,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3334,13 +3383,13 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 5.79,
     "propInfo": "Blue Thunder",
-    "propWeightG": 114.7,
+    "propWeightG": 111,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/H242T/",
     "sparky": false,
     "totImpulseNs": 231.7,
-    "totalWeightG": 264,
+    "totalWeightG": 258,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3355,6 +3404,7 @@
     "designation": "H169WS-13",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_27d6398b-47eb-7352-1b85-3e4d2009edbd",
     "length": 220.70000000000002,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3369,7 +3419,7 @@
     "totImpulseNs": 232.95,
     "totalWeightG": 202.2,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3384,6 +3434,7 @@
     "designation": "H219T",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_65027d77-1953-93c6-071d-2f8f74c22ae2",
     "length": 155,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3398,7 +3449,7 @@
     "totImpulseNs": 233,
     "totalWeightG": 261,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3413,6 +3464,7 @@
     "designation": "HP-H195NT",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7ccf274e-3df6-f295-e716-9eb00ff73f02",
     "length": 203,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3421,13 +3473,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 7.39,
     "propInfo": "New Blue Thunder",
-    "propWeightG": 115,
+    "propWeightG": 107,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/HP-H195NT/",
     "sparky": false,
     "totImpulseNs": 236.09,
     "totalWeightG": 197,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3442,6 +3494,7 @@
     "designation": "H14ST",
     "diameter": 29,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-h14st-p-29mm-x-230mm-single-use-dms-1-motor-kit-081400",
     "length": 240,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3456,10 +3509,10 @@
     "totImpulseNs": 240.12,
     "totalWeightG": 230,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 112,
     "burnTimeS": 2.92,
     "caseInfo": "RMS-38/360",
@@ -3479,13 +3532,13 @@
     "nozzleExitDiameter": 7.95,
     "nozzleThroatDiameter": 4.09,
     "propInfo": "Blackjack",
-    "propWeightG": 191.2,
+    "propWeightG": 187,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/H112J/",
     "sparky": false,
     "totImpulseNs": 261.1,
-    "totalWeightG": 379.456,
+    "totalWeightG": 385,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3501,6 +3554,7 @@
     "designation": "H178DM",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_994cb2b2-2ef7-d152-f012-719888477df3",
     "length": 191,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3509,13 +3563,13 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 4.57,
     "propInfo": "Dark Matter",
-    "propWeightG": 177,
+    "propWeightG": 170,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/H178DM/",
     "sparky": true,
     "totImpulseNs": 283,
-    "totalWeightG": 324,
+    "totalWeightG": 318,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -3585,6 +3639,7 @@
     "designation": "HP-H550ST",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_a076ec4b-9994-a841-e9f9-889bac3bddc3",
     "length": 206,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3593,13 +3648,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 9.12,
     "propInfo": "Super Thunder",
-    "propWeightG": 176,
+    "propWeightG": 145,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/HP-H550ST/",
     "sparky": false,
     "totImpulseNs": 312,
     "totalWeightG": 316,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3615,7 +3670,7 @@
     "designation": "I218R",
     "diameter": 38,
     "impulseClass": "I",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/I218.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_d807a883-34da-d432-d7d1-a878154b6519",
     "length": 203,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3627,9 +3682,9 @@
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I218R/",
     "sparky": false,
     "totImpulseNs": 319.63,
-    "totalWeightG": 371.8,
+    "totalWeightG": 360.5,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3645,6 +3700,7 @@
     "designation": "H170M",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_34099db2-5595-5cb7-8d65-12d8e4531b51",
     "length": 191,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3659,13 +3715,14 @@
     "totImpulseNs": 319.9,
     "totalWeightG": 330,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 999,
     "burnTimeS": 0.32022022022022,
     "caseInfo": "RMS-38/360",
+    "certDate": "2006-04-02",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H999",
     "dataFiles": 3,
@@ -3688,7 +3745,7 @@
     "totImpulseNs": 319.9,
     "totalWeightG": 331,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3704,7 +3761,7 @@
     "designation": "H268R",
     "diameter": 29,
     "impulseClass": "H",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/H268.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_5b99aa97-f3d4-91c7-e3ca-a4fb45641aef",
     "length": 333,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3718,10 +3775,10 @@
     "totImpulseNs": 320,
     "totalWeightG": 358.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 550,
     "burnTimeS": 0.57,
     "caseInfo": "RMS-38/360",
@@ -3746,12 +3803,13 @@
     "totImpulseNs": 320,
     "totalWeightG": 323,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 45,
     "burnTimeS": 6,
+    "certDate": "2014-03-29",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "H45",
     "dataFiles": 2,
@@ -3760,6 +3818,7 @@
     "designation": "HP-H45W",
     "diameter": 38,
     "impulseClass": "H",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_22853493-fc91-1c7c-5978-2d2f918ba888",
     "length": 203,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3774,13 +3833,14 @@
     "totImpulseNs": 320,
     "totalWeightG": 365,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 200,
     "burnTimeS": 1.65,
     "caseInfo": "RMS-29/360",
+    "certDate": "1998-12-13",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I200",
     "dataFiles": 3,
@@ -3789,6 +3849,7 @@
     "designation": "I200W",
     "diameter": 29,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_fbba1ae8-8876-1189-1104-6ad825c934ed",
     "length": 333,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3803,10 +3864,10 @@
     "totImpulseNs": 324.5,
     "totalWeightG": 357.504,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 180,
     "burnTimeS": 1.8,
     "caseInfo": "RMS-38/360",
@@ -3831,13 +3892,14 @@
     "totImpulseNs": 326,
     "totalWeightG": 385,
     "type": "reload",
-    "updatedOn": "2020-11-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 161,
     "burnTimeS": 1.82,
     "caseInfo": "RMS-38/360",
+    "certDate": "1998-07-19",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I161",
     "dataFiles": 2,
@@ -3846,6 +3908,7 @@
     "designation": "I161W",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_2b3c0e6b-e113-00c7-aca4-0c30058c8058",
     "length": 191,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3854,13 +3917,13 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 5.79,
     "propInfo": "White Lightning",
-    "propWeightG": 193.2,
+    "propWeightG": 180,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I161W/",
     "sparky": false,
     "totImpulseNs": 328.7,
-    "totalWeightG": 366,
+    "totalWeightG": 385,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3875,6 +3938,7 @@
     "designation": "I175WS",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_34d773c7-e169-6696-041b-b3bdeef1245a",
     "length": 214,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3889,7 +3953,7 @@
     "totImpulseNs": 333.04,
     "totalWeightG": 348,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3904,6 +3968,7 @@
     "designation": "HP-I140W",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_d287c829-9804-d60d-6ee3-a7f93e851b40",
     "length": 202.7,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3918,13 +3983,14 @@
     "totImpulseNs": 336,
     "totalWeightG": 356,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 357,
     "burnTimeS": 1,
     "caseInfo": "RMS-38/360",
+    "certDate": "1997-07-27",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I357",
     "dataFiles": 2,
@@ -3933,6 +3999,7 @@
     "designation": "I357T",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_008efbff-bca4-771e-62a0-3abb4f5bcb9e",
     "length": 203,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3941,13 +4008,13 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 6.76,
     "propInfo": "Blue Thunder",
-    "propWeightG": 174.4,
+    "propWeightG": 163,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I357T/",
     "sparky": false,
     "totImpulseNs": 342,
-    "totalWeightG": 343,
+    "totalWeightG": 337,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -3961,6 +4028,7 @@
     "designation": "HP-I205W",
     "diameter": 29,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6195f3f3-6684-3bea-d54d-0b09b58c0427",
     "length": 305,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -3975,13 +4043,14 @@
     "totImpulseNs": 345,
     "totalWeightG": 315,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 245,
     "burnTimeS": 1.4,
     "caseInfo": "RMS-38/360",
+    "certDate": "2007-09-07",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I245",
     "dataFiles": 2,
@@ -3990,6 +4059,7 @@
     "designation": "I245G",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_be386fcf-484b-21e8-2241-f53a31c12036",
     "length": 202,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4003,13 +4073,14 @@
     "totImpulseNs": 351,
     "totalWeightG": 365,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 117,
     "burnTimeS": 3.1,
     "caseInfo": "RMS-54/426",
+    "certDate": "2007-07-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I117",
     "dataFiles": 2,
@@ -4032,10 +4103,10 @@
     "totImpulseNs": 361,
     "totalWeightG": 566,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 230.5,
     "burnTimeS": 1.59,
     "caseInfo": "RMS-38/480",
@@ -4056,16 +4127,16 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 6.76,
     "propInfo": "Black Max",
-    "propWeightG": 264,
+    "propWeightG": 242,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I225FJ/",
     "sparky": false,
     "totImpulseNs": 367.89,
     "totalWeightG": 486,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 37.73,
     "burnTimeS": 9.95,
     "certDate": "2021-10-18",
@@ -4091,10 +4162,10 @@
     "totImpulseNs": 374.9,
     "totalWeightG": 359.9,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 154,
     "burnTimeS": 2.99,
     "caseInfo": "RMS-38/480",
@@ -4114,16 +4185,16 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 4.57,
     "propInfo": "Blackjack",
-    "propWeightG": 252.8,
+    "propWeightG": 250,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I154J/",
     "sparky": false,
     "totImpulseNs": 378,
-    "totalWeightG": 491.904,
+    "totalWeightG": 476,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 49.4,
     "burnTimeS": 7.68,
     "caseInfo": "RMS-38/360",
@@ -4136,7 +4207,6 @@
     "designation": "I49N",
     "diameter": 38,
     "impulseClass": "I",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/I49N.pdf",
     "length": 184,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4158,6 +4228,7 @@
     "avgThrustN": 215,
     "burnTimeS": 1.85581395348837,
     "caseInfo": "RMS-54/426",
+    "certDate": "2007-07-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I215",
     "dataFiles": 2,
@@ -4166,6 +4237,7 @@
     "designation": "I215R",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7fcfc399-8c73-09f3-9bf6-f74b0691eb12",
     "length": 156,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4179,7 +4251,7 @@
     "totImpulseNs": 399,
     "totalWeightG": 527,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4195,6 +4267,7 @@
     "designation": "I599N",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_b1fdff40-9dc1-fea6-44fa-887706c88349",
     "length": 156,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4209,13 +4282,14 @@
     "totImpulseNs": 404.87,
     "totalWeightG": 512,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 229,
     "burnTimeS": 1.77729257641921,
     "caseInfo": "RMS-54/426",
+    "certDate": "2007-07-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I229",
     "dataFiles": 2,
@@ -4224,6 +4298,7 @@
     "designation": "I229T",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_412c6651-b637-17d2-4313-744b28f86a47",
     "length": 156,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4237,13 +4312,14 @@
     "totImpulseNs": 407,
     "totalWeightG": 514,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 115,
     "burnTimeS": 3.58260869565217,
     "caseInfo": "RMS-54/426",
+    "certDate": "2007-07-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I115",
     "dataFiles": 1,
@@ -4260,16 +4336,16 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 5.79,
     "propInfo": "White Lightning",
-    "propWeightG": 219,
+    "propWeightG": 229,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I115W/",
     "sparky": false,
     "totImpulseNs": 412,
-    "totalWeightG": 545,
+    "totalWeightG": 580,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 171.78,
     "burnTimeS": 2.4,
     "caseInfo": "RMS-54/426",
@@ -4296,7 +4372,7 @@
     "totImpulseNs": 418.54,
     "totalWeightG": 528,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4312,7 +4388,7 @@
     "designation": "I285R",
     "diameter": 38,
     "impulseClass": "I",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/I285R.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_91ebb239-d4a4-a66f-a56f-4f9d85c4baad",
     "length": 250,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4324,9 +4400,9 @@
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I285R/",
     "sparky": false,
     "totImpulseNs": 420,
-    "totalWeightG": 492.8,
+    "totalWeightG": 458.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4342,6 +4418,7 @@
     "designation": "I1299N",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_e8fe28fb-9d2a-a3ef-09a2-54705022a87b",
     "length": 249,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4356,10 +4433,10 @@
     "totImpulseNs": 422.95,
     "totalWeightG": 422,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 195,
     "burnTimeS": 2.1,
     "caseInfo": "RMS-38/600",
@@ -4385,7 +4462,7 @@
     "totImpulseNs": 426.1,
     "totalWeightG": 572,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4401,7 +4478,7 @@
     "designation": "I300T",
     "diameter": 38,
     "impulseClass": "I",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/I300.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_522f4d45-d44f-1c29-9acc-c56c0398beb0",
     "length": 250,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4416,7 +4493,7 @@
     "totImpulseNs": 426.51,
     "totalWeightG": 441,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4431,6 +4508,7 @@
     "designation": "I211W",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4965e800-f066-d926-55fc-54c6afecf19c",
     "length": 248,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4439,16 +4517,16 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 6.76,
     "propInfo": "White Lightning",
-    "propWeightG": 251.3,
+    "propWeightG": 240,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I211W/",
     "sparky": false,
     "totImpulseNs": 441.6,
-    "totalWeightG": 455,
+    "totalWeightG": 431,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 313.5,
     "burnTimeS": 1.44,
     "caseInfo": "RMS-38/600",
@@ -4475,7 +4553,7 @@
     "totImpulseNs": 452.1,
     "totalWeightG": 581,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4491,7 +4569,7 @@
     "designation": "I59WN",
     "diameter": 38,
     "impulseClass": "I",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/I59WN.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_becb265f-24b3-01c3-2842-12b256e68b1d",
     "length": 232,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4522,6 +4600,7 @@
     "designation": "I327DM",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6956e409-837b-4e0f-a217-e8e6b2f44cb2",
     "length": 337,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4530,13 +4609,13 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 6.63,
     "propInfo": "Dark Matter",
-    "propWeightG": 354,
+    "propWeightG": 341,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I327DM/",
     "sparky": true,
     "totImpulseNs": 539,
-    "totalWeightG": 628,
+    "totalWeightG": 553,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4552,6 +4631,7 @@
     "designation": "I366R",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6d9ae5ba-304f-915a-a570-1e03210c4000",
     "length": 299,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4560,13 +4640,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 7.39,
     "propInfo": "Redline",
-    "propWeightG": 300,
+    "propWeightG": 288,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I366R/",
     "sparky": false,
     "totImpulseNs": 539,
-    "totalWeightG": 555.5,
+    "totalWeightG": 550,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4581,6 +4661,7 @@
     "designation": "HP-I280DM",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_3d01b6d4-c3fd-61f2-e65e-5572d45eab57",
     "length": 356.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4595,7 +4676,7 @@
     "totImpulseNs": 561,
     "totalWeightG": 616,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4610,6 +4691,7 @@
     "designation": "I435T",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_aca01942-6e02-d75c-25c2-6cf53a6065e5",
     "length": 299,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4618,16 +4700,16 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 7.95,
     "propInfo": "Blue Thunder",
-    "propWeightG": 269.9,
+    "propWeightG": 277,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I435T/",
     "sparky": false,
     "totImpulseNs": 568.9,
-    "totalWeightG": 518,
+    "totalWeightG": 514,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 373.8,
     "burnTimeS": 1.52,
     "caseInfo": "RMS-38/720",
@@ -4640,6 +4722,7 @@
     "designation": "I364FJ",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_c077eda9-3997-bbff-7b23-23b8da95d89e",
     "length": 335,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4654,7 +4737,7 @@
     "totImpulseNs": 570.13,
     "totalWeightG": 678,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4670,6 +4753,7 @@
     "designation": "I600R",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_dfda8862-1968-4758-3983-c3ab8220cb33",
     "length": 345.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4682,9 +4766,9 @@
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I600R/",
     "sparky": false,
     "totImpulseNs": 597.3,
-    "totalWeightG": 602,
+    "totalWeightG": 605,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4699,6 +4783,7 @@
     "designation": "I284W",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6881af1d-e80d-377a-fdb8-80f89dd02b80",
     "length": 299,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4707,19 +4792,20 @@
     "nozzleExitDiameter": 11.13,
     "nozzleThroatDiameter": 6.76,
     "propInfo": "White Lightning",
-    "propWeightG": 315.9,
+    "propWeightG": 305,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/I284W/",
     "sparky": false,
     "totImpulseNs": 607.3,
-    "totalWeightG": 555.52,
+    "totalWeightG": 519,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
     "avgThrustN": 132,
     "burnTimeS": 4.83,
     "caseInfo": "SU 38x335",
+    "certDate": "1998-04-19",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I132",
     "dataFiles": 2,
@@ -4740,12 +4826,13 @@
     "totImpulseNs": 610.7,
     "totalWeightG": 512.064,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 500,
     "burnTimeS": 1.24,
+    "certDate": "2013-11-03",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "I500",
     "dataFiles": 2,
@@ -4754,6 +4841,7 @@
     "designation": "HP-I500T",
     "diameter": 38,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_b8bb226e-67ff-3fc3-2803-c4bade36e0b8",
     "length": 356,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4768,7 +4856,7 @@
     "totImpulseNs": 620,
     "totalWeightG": 576,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -4784,7 +4872,6 @@
     "designation": "I65W",
     "diameter": 54,
     "impulseClass": "I",
-    "infoUrl": "http://nar.org/SandT/pdf/Aerotech/I65.pdf",
     "length": 235,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4797,10 +4884,10 @@
     "totImpulseNs": 630.5,
     "totalWeightG": 761.6,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 340,
     "burnTimeS": 1.86,
     "certDate": "2008-08-02",
@@ -4824,10 +4911,10 @@
     "totImpulseNs": 634.6,
     "totalWeightG": 616,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 80.16,
     "burnTimeS": 7.92,
     "certDate": "2014-06-24",
@@ -4839,6 +4926,7 @@
     "designation": "HP-I65W",
     "diameter": 54,
     "impulseClass": "I",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8c44acda-11c4-36c2-9831-8414697e887d",
     "length": 218,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4854,7 +4942,7 @@
     "totImpulseNs": 634.97,
     "totalWeightG": 752,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4870,6 +4958,7 @@
     "designation": "J340M",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_84f663f8-d116-10d1-93fb-38aa5ad66621",
     "length": 337,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4884,13 +4973,14 @@
     "totImpulseNs": 651.68,
     "totalWeightG": 577.3,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 420,
     "burnTimeS": 1.56666666666667,
     "caseInfo": "RMS-38/720",
+    "certDate": "2001-06-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J420",
     "dataFiles": 2,
@@ -4899,6 +4989,7 @@
     "designation": "J420R",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4faef875-f86b-8bf1-620f-a4d022b8da3f",
     "length": 337,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4910,12 +5001,12 @@
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J420R/",
     "sparky": false,
     "totImpulseNs": 658,
-    "totalWeightG": 649.6,
+    "totalWeightG": 632,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 487.4,
     "burnTimeS": 1.38,
     "caseInfo": "RMS-38/1080",
@@ -4942,7 +5033,7 @@
     "totImpulseNs": 671.3,
     "totalWeightG": 757.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -4957,6 +5048,7 @@
     "designation": "HP-J425R",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_97224fda-20dd-220a-a5cf-1c8147e3fd2a",
     "length": 356,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -4971,7 +5063,7 @@
     "totImpulseNs": 680.33,
     "totalWeightG": 631,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -5014,6 +5106,7 @@
     "designation": "J350W",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_b9b02bd6-5b37-67c9-0266-b73badee40f6",
     "length": 337,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5022,13 +5115,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 7.39,
     "propInfo": "White Lightning",
-    "propWeightG": 375.1,
+    "propWeightG": 350,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J350W/",
     "sparky": false,
     "totImpulseNs": 700,
-    "totalWeightG": 665,
+    "totalWeightG": 600,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5043,6 +5136,7 @@
     "designation": "HP-J270W",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_077569ad-77d4-dab5-a567-07f65b43485c",
     "length": 356.4,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5057,7 +5151,7 @@
     "totImpulseNs": 703,
     "totalWeightG": 642,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5073,6 +5167,7 @@
     "designation": "J250W",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_e0b399b9-be55-b589-2582-c0e59cb15d3f",
     "length": 218.20000000000002,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5087,13 +5182,14 @@
     "totImpulseNs": 704,
     "totalWeightG": 708,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 90,
     "burnTimeS": 6.85,
     "caseInfo": "RMS-54/852",
+    "certDate": "1998-07-18",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J90",
     "dataFiles": 2,
@@ -5102,6 +5198,7 @@
     "designation": "J90W",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8391f186-1089-1656-ef21-2e63b5eb7402",
     "length": 243,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5117,13 +5214,14 @@
     "totImpulseNs": 707,
     "totalWeightG": 852.544,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 500,
     "burnTimeS": 1.4,
     "caseInfo": "RMS-38/720",
+    "certDate": "2007-09-07",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J500",
     "dataFiles": 2,
@@ -5132,6 +5230,7 @@
     "designation": "J500G",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_28e072e1-e5a5-97d3-f2eb-64d41a36c1e4",
     "length": 345,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5143,15 +5242,16 @@
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J500G/",
     "sparky": false,
     "totImpulseNs": 723,
-    "totalWeightG": 654,
+    "totalWeightG": 637,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 250,
     "burnTimeS": 2.9,
     "caseInfo": "RMS-54/852",
+    "certDate": "2007-07-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J250",
     "dataFiles": 2,
@@ -5168,13 +5268,13 @@
     "nozzleInfo": "Medusa: center + 2 outer open",
     "nozzleThroatDiameter": 8.18,
     "propInfo": "Black Max",
-    "propWeightG": 487,
+    "propWeightG": 511,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J250FJ/",
     "sparky": false,
     "totImpulseNs": 731,
-    "totalWeightG": 907,
+    "totalWeightG": 920,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5190,6 +5290,7 @@
     "designation": "J550ST-14",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-j550st-14-54mm-rms\u2122rocket-motor-reload-kit",
     "length": 231,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5202,7 +5303,7 @@
     "totImpulseNs": 732,
     "totalWeightG": 828,
     "type": "reload",
-    "updatedOn": "2025-11-16"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -5241,6 +5342,7 @@
     "designation": "J435WS",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8421a95e-ef74-bb1c-b525-50e960651079",
     "length": 365.9,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5255,7 +5357,7 @@
     "totImpulseNs": 742.77,
     "totalWeightG": 616.4,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -5284,7 +5386,7 @@
     "totImpulseNs": 745.45,
     "totalWeightG": 801.6999999999999,
     "type": "reload",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5299,6 +5401,7 @@
     "designation": "J315R",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_bd85764b-0269-d4ad-3285-d4d41180ff0c",
     "length": 230,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5314,13 +5417,14 @@
     "totImpulseNs": 763.3,
     "totalWeightG": 851.2,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 180,
     "burnTimeS": 4.5,
     "caseInfo": "RMS-54/852",
+    "certDate": "1998-07-19",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J180",
     "dataFiles": 2,
@@ -5329,6 +5433,7 @@
     "designation": "J180T",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_f5212d20-da76-a27f-867a-241839fac0fe",
     "length": 230,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5344,13 +5449,14 @@
     "totImpulseNs": 764,
     "totalWeightG": 809.088,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 275,
     "burnTimeS": 3.3,
     "caseInfo": "RMS-54/852",
+    "certDate": "2001-05-27",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J275",
     "dataFiles": 2,
@@ -5359,6 +5465,7 @@
     "designation": "J275W",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_80f4c51d-a6e8-280b-5ec3-2b833f2b9a27",
     "length": 230,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5374,10 +5481,10 @@
     "totImpulseNs": 774,
     "totalWeightG": 864.192,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 593.95,
     "burnTimeS": 1.34,
     "caseInfo": "RMS-38/1080",
@@ -5398,13 +5505,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 9.12,
     "propInfo": "Black Max",
-    "propWeightG": 576,
+    "propWeightG": 519,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J575FJ/",
     "sparky": false,
     "totImpulseNs": 798.116,
-    "totalWeightG": 914,
+    "totalWeightG": 938,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5419,6 +5526,7 @@
     "designation": "J460T",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_28286ee6-5ff3-c73f-35ce-3dd1c484562a",
     "length": 230,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5434,7 +5542,7 @@
     "totImpulseNs": 805.5,
     "totalWeightG": 789,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -5476,6 +5584,7 @@
     "designation": "J1299N",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_829da581-543c-8404-b5ec-30f4119e17c3",
     "length": 231,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5490,7 +5599,7 @@
     "totImpulseNs": 843.4,
     "totalWeightG": 834,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -5519,7 +5628,7 @@
     "updatedOn": "2022-06-15"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 86.94,
     "burnTimeS": 10.773,
     "caseInfo": "RMS-54/852",
@@ -5562,6 +5671,7 @@
     "designation": "J570W",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_d53e7070-ac62-2c9e-7a51-4b60b232b68d",
     "length": 479,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5570,13 +5680,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 9.12,
     "propInfo": "White Lightning",
-    "propWeightG": 535.8,
+    "propWeightG": 524,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J570W/",
     "sparky": false,
     "totImpulseNs": 973.1,
-    "totalWeightG": 902,
+    "totalWeightG": 892,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5592,6 +5702,7 @@
     "designation": "J825R",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_444c59d0-ab1d-ca27-ac40-ba1f874c7d20",
     "length": 478,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5600,13 +5711,13 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 9.12,
     "propInfo": "Redline",
-    "propWeightG": 500,
+    "propWeightG": 497,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J825R/",
     "sparky": false,
     "totImpulseNs": 974.9,
-    "totalWeightG": 875,
+    "totalWeightG": 881,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5621,6 +5732,7 @@
     "designation": "J450DM",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_754bd768-f599-d784-167f-53c3f50c3be4",
     "length": 359,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5629,19 +5741,20 @@
     "nozzleExitDiameter": 17.48,
     "nozzleThroatDiameter": 9.53,
     "propInfo": "Dark Matter",
-    "propWeightG": 510,
+    "propWeightG": 662,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/J450DM/",
     "sparky": true,
     "totImpulseNs": 1055,
     "totalWeightG": 1223,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 157,
     "burnTimeS": 6.83,
     "caseInfo": "RMS-54/1280",
+    "certDate": "1998-07-19",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J135",
     "dataFiles": 2,
@@ -5650,6 +5763,7 @@
     "designation": "J135W",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_1fb3be69-3923-af88-1f08-7f44e7744ded",
     "length": 368,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5665,10 +5779,10 @@
     "totImpulseNs": 1069,
     "totalWeightG": 1141.06,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1261.1,
     "burnTimeS": 0.85,
     "certDate": "2022-12-06",
@@ -5694,10 +5808,10 @@
     "totImpulseNs": 1073.3,
     "totalWeightG": 1095,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 408.88,
     "burnTimeS": 2.8,
     "caseInfo": "RMS-54/1280",
@@ -5725,13 +5839,14 @@
     "totImpulseNs": 1115.38,
     "totalWeightG": 912,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 540,
     "burnTimeS": 2.15,
     "caseInfo": "RMS-54/1280",
+    "certDate": "2001-06-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J540",
     "dataFiles": 2,
@@ -5740,6 +5855,7 @@
     "designation": "J540R",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_81e3e163-705a-e218-8e6d-37da78e5d97b",
     "length": 314,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5755,13 +5871,14 @@
     "totImpulseNs": 1161,
     "totalWeightG": 1084.16,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 509.9,
     "burnTimeS": 2.27,
     "caseInfo": "RMS-38/1320",
+    "certDate": "2009-10-17",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J510",
     "dataFiles": 2,
@@ -5770,6 +5887,7 @@
     "designation": "J510W",
     "diameter": 38,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8f91c9d7-cb96-5c51-dabd-b40461a43792",
     "length": 584.2,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5784,7 +5902,7 @@
     "totImpulseNs": 1162,
     "totalWeightG": 1080,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -5817,6 +5935,7 @@
     "avgThrustN": 125,
     "burnTimeS": 7.75,
     "caseInfo": "SU 54x368",
+    "certDate": "1997-07-27",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J125",
     "dataFiles": 2,
@@ -5837,7 +5956,7 @@
     "totImpulseNs": 1202.4,
     "totalWeightG": 1288,
     "type": "SU",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5883,6 +6002,7 @@
     "designation": "J800T",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_bc715def-b86b-5b7e-86e0-379be32d180b",
     "length": 316,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5898,13 +6018,14 @@
     "totImpulseNs": 1229.11,
     "totalWeightG": 1085.95,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 415,
     "burnTimeS": 2.88,
     "caseInfo": "RMS-54/1280",
+    "certDate": "2003-08-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "J415",
     "dataFiles": 2,
@@ -5913,6 +6034,7 @@
     "designation": "J415W",
     "diameter": 54,
     "impulseClass": "J",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_d1ccdef3-1061-7d94-362f-4500e0d25eb2",
     "length": 314,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5928,7 +6050,7 @@
     "totImpulseNs": 1231.7,
     "totalWeightG": 1168,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -5968,6 +6090,7 @@
     "designation": "K456DM",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_78a65872-b40d-92d0-605a-b7e651749907",
     "length": 401,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -5982,7 +6105,7 @@
     "totImpulseNs": 1281,
     "totalWeightG": 1484,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -5998,6 +6121,7 @@
     "designation": "K750ST",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-k750st-ps-rms-75-1280-reload-kit-1-pack-11750p",
     "length": 267,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6012,7 +6136,7 @@
     "totImpulseNs": 1298.73,
     "totalWeightG": 1947.5,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6027,6 +6151,7 @@
     "designation": "K400C",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_e4f00fc3-edc0-551b-b2fd-e6a61195baed",
     "length": 359,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6044,7 +6169,7 @@
     "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1499.8,
     "burnTimeS": 0.88,
     "caseInfo": "RMS-75/1280",
@@ -6072,10 +6197,10 @@
     "totImpulseNs": 1321.7,
     "totalWeightG": 1741,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 66.76,
     "burnTimeS": 20.22,
     "certDate": "2020-09-12",
@@ -6101,7 +6226,7 @@
     "totImpulseNs": 1349.83,
     "totalWeightG": 1277.9,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6117,6 +6242,7 @@
     "designation": "K2050ST",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7d51b650-21de-1268-13f5-4f9c57b4abc3",
     "length": 383,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6131,13 +6257,14 @@
     "totImpulseNs": 1384,
     "totalWeightG": 1292,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 185,
     "burnTimeS": 6.87,
     "caseInfo": "RMS-54/1706",
+    "certDate": "1998-12-13",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K185",
     "dataFiles": 2,
@@ -6146,6 +6273,7 @@
     "designation": "K185W",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4408c1c5-c499-1bb3-26a1-153de0e98bf6",
     "length": 437,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6161,7 +6289,7 @@
     "totImpulseNs": 1417.2,
     "totalWeightG": 1434.05,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6175,6 +6303,7 @@
     "designation": "HP-K535W",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_79e0eada-ff52-f94c-c6ad-1fdd480dbc43",
     "length": 358,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6189,10 +6318,10 @@
     "totImpulseNs": 1434,
     "totalWeightG": 1264,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 62.54,
     "burnTimeS": 23.1,
     "certDate": "2022-12-06",
@@ -6218,7 +6347,7 @@
     "totImpulseNs": 1438.5,
     "totalWeightG": 1277,
     "type": "SU",
-    "updatedOn": "2026-12-30"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6251,7 +6380,7 @@
     "updatedOn": "2026-12-25"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 556.84,
     "burnTimeS": 2.79,
     "caseInfo": "RMS-54/1706",
@@ -6278,13 +6407,14 @@
     "totImpulseNs": 1496.27,
     "totalWeightG": 1647,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 695,
     "burnTimeS": 2.17841726618705,
     "caseInfo": "RMS-54/1706",
+    "certDate": "2001-06-10",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K695",
     "dataFiles": 2,
@@ -6293,6 +6423,7 @@
     "designation": "K695R",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_a5bd1586-0656-d744-f639-4033cafae8c7",
     "length": 410,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6306,7 +6437,7 @@
     "totImpulseNs": 1514,
     "totalWeightG": 1487.36,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6322,6 +6453,7 @@
     "designation": "K550W",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_dae790cc-0ede-202c-fe24-f3ef12e23a73",
     "length": 410,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6336,7 +6468,7 @@
     "totImpulseNs": 1539.118,
     "totalWeightG": 1487.36,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6352,6 +6484,7 @@
     "designation": "K540M",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_74848d06-30e2-4d31-49a9-83ee1e94582c",
     "length": 401,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6366,7 +6499,7 @@
     "totImpulseNs": 1596.33,
     "totalWeightG": 1275,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -6399,6 +6532,7 @@
     "avgThrustN": 805,
     "burnTimeS": 2.2,
     "caseInfo": "RMS-54/1706",
+    "certDate": "2008-03-08",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K805",
     "dataFiles": 1,
@@ -6407,6 +6541,7 @@
     "designation": "K805G",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8f7d8159-8270-bbae-ebc8-ffbc74db0177",
     "length": 401,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6420,7 +6555,7 @@
     "totImpulseNs": 1762,
     "totalWeightG": 1543,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6436,6 +6571,7 @@
     "designation": "K1103X",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7d85f7f2-60fd-1055-8ed6-40f49d7e8791",
     "length": 401,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6450,7 +6586,7 @@
     "totImpulseNs": 1789,
     "totalWeightG": 1459,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6466,6 +6602,7 @@
     "designation": "K990DM",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8d52cb4c-9d3d-8d2b-1a2b-733633eaa4ba",
     "length": 598,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6480,7 +6617,7 @@
     "totImpulseNs": 1867,
     "totalWeightG": 2109,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6495,6 +6632,7 @@
     "designation": "K850DM",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7aac99cb-1a1c-29a2-59bc-728d5a56ca83",
     "length": 635,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6503,13 +6641,13 @@
     "nozzleExitDiameter": 31.75,
     "nozzleThroatDiameter": 15.88,
     "propInfo": "Dark Matter",
-    "propWeightG": 1224,
+    "propWeightG": 1149,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/K850DM/",
     "sparky": true,
     "totImpulseNs": 1869,
     "totalWeightG": 2041,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6525,6 +6663,7 @@
     "designation": "K270W",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_b6137b6f-6064-eda8-1d83-7b79461ccd0a",
     "length": 579,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6539,13 +6678,14 @@
     "totImpulseNs": 1967.955,
     "totalWeightG": 2100,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 828,
     "burnTimeS": 2.5,
     "caseInfo": "RMS-54/2560",
+    "certDate": "2007-07-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K828",
     "dataFiles": 2,
@@ -6568,7 +6708,7 @@
     "totImpulseNs": 2120,
     "totalWeightG": 2223,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6583,6 +6723,7 @@
     "designation": "K1275R",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_9e90c44b-683d-1dfc-28ca-95a903e20f89",
     "length": 568,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6597,7 +6738,7 @@
     "totImpulseNs": 2224.9,
     "totalWeightG": 1986,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6613,6 +6754,7 @@
     "designation": "K375NW",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_2e0f83cc-60e1-61de-feef-4cefcd0f5f7a",
     "length": 579,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6627,13 +6769,14 @@
     "totImpulseNs": 2228.14,
     "totalWeightG": 2106,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 700,
     "burnTimeS": 3.51,
     "caseInfo": "RMS-54/2560",
+    "certDate": "2001-05-27",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K700",
     "dataFiles": 2,
@@ -6642,6 +6785,7 @@
     "designation": "K700W",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_2233976f-37dc-f9c2-6351-8a5a60142c2f",
     "length": 568,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6656,7 +6800,7 @@
     "totImpulseNs": 2261,
     "totalWeightG": 2035.26,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6672,6 +6816,7 @@
     "designation": "K480W",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_3fec0d41-6ee3-8eb4-ddce-fa1328bc06ef",
     "length": 579,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6686,7 +6831,7 @@
     "totImpulseNs": 2273.26,
     "totalWeightG": 2078,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6701,6 +6846,7 @@
     "designation": "K455NW-17",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7ae9e2d6-0d13-7374-2b95-c59b259e90ec",
     "length": 674.9000000000001,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6721,6 +6867,7 @@
     "availability": "regular",
     "avgThrustN": 250,
     "burnTimeS": 9,
+    "certDate": "2001-05-27",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K250",
     "dataFiles": 2,
@@ -6729,6 +6876,7 @@
     "designation": "K250W",
     "diameter": 54,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_bbbe02e5-4afb-4ac2-822f-44a46130434c",
     "length": 673,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6743,13 +6891,14 @@
     "totImpulseNs": 2353,
     "totalWeightG": 2211.33,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 680,
     "burnTimeS": 3.49,
     "caseInfo": "RMS-98/2560",
+    "certDate": "2001-10-11",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K680",
     "dataFiles": 2,
@@ -6772,13 +6921,14 @@
     "totImpulseNs": 2358,
     "totalWeightG": 3035,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 780,
     "burnTimeS": 2.98,
     "caseInfo": "RMS-75/2560",
+    "certDate": "2001-09-18",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K780",
     "dataFiles": 2,
@@ -6787,6 +6937,7 @@
     "designation": "K780R",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6a075c24-2d52-0900-36b3-3f1730c6416f",
     "length": 395,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6802,13 +6953,14 @@
     "totImpulseNs": 2371,
     "totalWeightG": 2934.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 650,
     "burnTimeS": 3.67,
     "caseInfo": "RMS-98/2560",
+    "certDate": "1998-11-21",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K650",
     "dataFiles": 2,
@@ -6831,13 +6983,14 @@
     "totImpulseNs": 2405.7,
     "totalWeightG": 2935.3,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 560,
     "burnTimeS": 4.09,
     "caseInfo": "RMS-75/2560",
+    "certDate": "1998-07-18",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K560",
     "dataFiles": 2,
@@ -6846,6 +6999,7 @@
     "designation": "K560W",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_81748741-42a6-c709-18a9-7c60a7cd7f04",
     "length": 396,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6861,10 +7015,10 @@
     "totImpulseNs": 2417,
     "totalWeightG": 2744,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1132.92,
     "burnTimeS": 2.14,
     "caseInfo": "RMS-54/2800",
@@ -6891,7 +7045,7 @@
     "totImpulseNs": 2426.35,
     "totalWeightG": 2203,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6907,6 +7061,7 @@
     "designation": "K1800ST-P",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/k1800st-ps-rms-75-5120-reload-kit-1-pack-11180p",
     "length": 402,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6921,13 +7076,14 @@
     "totImpulseNs": 2443.7,
     "totalWeightG": 2771.5,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 458,
     "burnTimeS": 6,
     "caseInfo": "RMS-98/2560",
+    "certDate": "2001-05-27",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "K458",
     "dataFiles": 2,
@@ -6950,7 +7106,7 @@
     "totImpulseNs": 2464.6,
     "totalWeightG": 3163.78,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -6966,6 +7122,7 @@
     "designation": "K1000T",
     "diameter": 75,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_a753ca1f-b7a4-bbaa-82c2-f9c19511616f",
     "length": 382.9,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -6981,7 +7138,7 @@
     "totImpulseNs": 2511.5,
     "totalWeightG": 2602,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -7024,6 +7181,7 @@
     "designation": "K1999N",
     "diameter": 98,
     "impulseClass": "K",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8507018e-7f06-d6be-fa64-7a8d8f84ac51",
     "length": 289,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7038,7 +7196,7 @@
     "totImpulseNs": 2540,
     "totalWeightG": 2989,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7054,6 +7212,7 @@
     "designation": "L1090W",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_bfd62f3d-ba9d-d223-f496-d1403eacad05",
     "length": 625.8000000000001,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7068,7 +7227,7 @@
     "totImpulseNs": 2671,
     "totalWeightG": 2432,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7082,6 +7241,7 @@
     "designation": "HP-L1000W",
     "diameter": 54,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7b583f40-d35a-9074-ee7c-dee43528bcfb",
     "length": 635,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7096,10 +7256,10 @@
     "totImpulseNs": 2714,
     "totalWeightG": 2194,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 316.5,
     "burnTimeS": 8.82,
     "caseInfo": "RMS-98/2560",
@@ -7125,10 +7285,10 @@
     "totImpulseNs": 2792.84,
     "totalWeightG": 3210,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 2773.5,
     "burnTimeS": 1.14,
     "caseInfo": "RMS-75/3840",
@@ -7153,13 +7313,14 @@
     "totImpulseNs": 3149.9,
     "totalWeightG": 3479.1,
     "type": "reload",
-    "updatedOn": "2024-04-20"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1150,
     "burnTimeS": 3.07,
     "caseInfo": "RMS-75/3840",
+    "certDate": "2001-09-18",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "L1150",
     "dataFiles": 2,
@@ -7168,6 +7329,7 @@
     "designation": "L1150R",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_59bddd73-5d6e-dee6-d93a-afd2cb0807e4",
     "length": 530,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7183,13 +7345,14 @@
     "totImpulseNs": 3517,
     "totalWeightG": 3673.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 850,
     "burnTimeS": 4.42,
     "caseInfo": "RMS-75/3840",
+    "certDate": "2003-08-31",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "L850",
     "dataFiles": 2,
@@ -7198,6 +7361,7 @@
     "designation": "L850W",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_6a798e03-2478-83ea-8c2e-118b4b5c41c9",
     "length": 531,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7213,7 +7377,7 @@
     "totImpulseNs": 3646.2,
     "totalWeightG": 3742,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7229,6 +7393,7 @@
     "designation": "L1520T",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_e6f35302-0dae-3222-db77-c5796a4803f3",
     "length": 517.9,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7243,10 +7408,10 @@
     "totImpulseNs": 3715.9,
     "totalWeightG": 3651.4,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 992,
     "burnTimeS": 3.79,
     "caseInfo": "RMS-75/5120",
@@ -7273,7 +7438,7 @@
     "totImpulseNs": 3769,
     "totalWeightG": 4717,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7288,6 +7453,7 @@
     "designation": "L1256WS",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_59f73c93-50a5-47f0-306e-398d2037bab3",
     "length": 560.8,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7318,6 +7484,7 @@
     "designation": "L900DM",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7b6a0c37-d90c-ff7d-643c-edab1c89c289",
     "length": 665,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7332,10 +7499,10 @@
     "totImpulseNs": 3868,
     "totalWeightG": 4724,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 875,
     "burnTimeS": 4.44,
     "caseInfo": "DMS",
@@ -7348,6 +7515,7 @@
     "designation": "L875DM",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_314c1550-3380-fb96-61b7-2fc980b214a7",
     "length": 638,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7362,7 +7530,7 @@
     "totImpulseNs": 3887,
     "totalWeightG": 4577,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7377,6 +7545,7 @@
     "designation": "L1390G",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_cf60ba70-ce22-fdfa-7259-9355642cbab1",
     "length": 530,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7391,13 +7560,14 @@
     "totImpulseNs": 3949,
     "totalWeightG": 3879,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1141,
     "burnTimeS": 3.7,
     "caseInfo": "RMS-75/5120",
+    "certDate": "2008-06-28",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "L1170",
     "dataFiles": 2,
@@ -7420,7 +7590,7 @@
     "totImpulseNs": 4232,
     "totalWeightG": 4990,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7436,6 +7606,7 @@
     "designation": "L1940X",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_624aee29-05a2-70d6-1d0e-62dee305d9a5",
     "length": 560,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7450,10 +7621,10 @@
     "totImpulseNs": 4329.2,
     "totalWeightG": 3855.5,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1254,
     "burnTimeS": 3.7,
     "caseInfo": "RMS-75/6400",
@@ -7474,19 +7645,20 @@
     "nozzleExitDiameter": 47.63,
     "nozzleThroatDiameter": 19.53,
     "propInfo": "Dark Matter",
-    "propWeightG": 2565,
+    "propWeightG": 2955,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L1250DM/",
     "sparky": true,
     "totImpulseNs": 4374,
     "totalWeightG": 5647,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1300,
     "burnTimeS": 3.51307692307692,
     "caseInfo": "RMS-98/5120",
+    "certDate": "2001-10-11",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "L1300",
     "dataFiles": 2,
@@ -7503,19 +7675,20 @@
     "nozzleExitDiameter": 22.86,
     "nozzleThroatDiameter": 15.09,
     "propInfo": "Redline",
-    "propWeightG": 2632,
+    "propWeightG": 2508,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L1300R/",
     "sparky": false,
     "totImpulseNs": 4567,
     "totalWeightG": 4884,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1420,
     "burnTimeS": 3.24,
     "caseInfo": "RMS-75/5120",
+    "certDate": "2001-10-11",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "L1420",
     "dataFiles": 2,
@@ -7524,6 +7697,7 @@
     "designation": "L1420R",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_3872d294-577c-353f-9773-6594597dfda3",
     "length": 665,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7532,16 +7706,16 @@
     "nozzleExitDiameter": 47.63,
     "nozzleThroatDiameter": 17.4,
     "propInfo": "Redline",
-    "propWeightG": 2560,
+    "propWeightG": 2535,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L1420R/",
     "sparky": false,
     "totImpulseNs": 4603,
     "totalWeightG": 4562,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 379.15,
     "burnTimeS": 12.24,
     "caseInfo": "RMS-98/5120",
@@ -7562,19 +7736,20 @@
     "nozzleExitDiameter": 22.86,
     "nozzleThroatDiameter": 12.7,
     "propInfo": "White Lightning",
-    "propWeightG": 2696,
+    "propWeightG": 2650,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L400W/",
     "sparky": false,
     "totImpulseNs": 4641.58,
     "totalWeightG": 5170,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 952,
     "burnTimeS": 6.15,
     "caseInfo": "RMS-98/5120",
+    "certDate": "2001-05-27",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "L952",
     "dataFiles": 2,
@@ -7591,13 +7766,13 @@
     "nozzleExitDiameter": 22.86,
     "nozzleThroatDiameter": 15.09,
     "propInfo": "White Lightning",
-    "propWeightG": 2749.7,
+    "propWeightG": 2650,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L952W/",
     "sparky": false,
     "totImpulseNs": 4656,
     "totalWeightG": 5012.22,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7613,6 +7788,7 @@
     "designation": "L2500ST",
     "diameter": 98,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_47c99fff-89f2-1aa1-bca2-5d27ede0f382",
     "length": 443,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7621,16 +7797,16 @@
     "nozzleExitDiameter": 69.52,
     "nozzleThroatDiameter": 25.4,
     "propInfo": "Super Thunder",
-    "propWeightG": 2313,
+    "propWeightG": 2160,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L2500ST/",
     "sparky": false,
     "totImpulseNs": 4668,
     "totalWeightG": 4989,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1365,
     "burnTimeS": 3.5,
     "caseInfo": "RMS-75/5120",
@@ -7657,7 +7833,7 @@
     "totImpulseNs": 4780,
     "totalWeightG": 4908,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -7687,7 +7863,7 @@
     "updatedOn": "2019-04-17"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1500,
     "burnTimeS": 3.47,
     "caseInfo": "RMS-98/5120",
@@ -7707,13 +7883,13 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 18.64,
     "propInfo": "Blue Thunder",
-    "propWeightG": 2490.9,
+    "propWeightG": 2351,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/L1500T/",
     "sparky": false,
     "totImpulseNs": 5089.3,
     "totalWeightG": 4659.2,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7728,6 +7904,7 @@
     "designation": "L2200G",
     "diameter": 75,
     "impulseClass": "L",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_96c84178-7470-3797-6f21-a32b59d4b4bf",
     "length": 681,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7742,7 +7919,7 @@
     "totImpulseNs": 5104,
     "totalWeightG": 4783,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -7757,6 +7934,7 @@
     "designation": "M1350W",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_a42ad3c8-186f-07ae-7be9-14118783892f",
     "length": 622,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7771,10 +7949,10 @@
     "totImpulseNs": 5178.154,
     "totalWeightG": 4808,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 2239.2,
     "burnTimeS": 2.32,
     "caseInfo": "RMS-75/5120",
@@ -7801,10 +7979,10 @@
     "totImpulseNs": 5205,
     "totalWeightG": 4695,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1508.67052023121,
     "burnTimeS": 3.46,
     "caseInfo": "RMS-75/5120",
@@ -7830,13 +8008,14 @@
     "totImpulseNs": 5220,
     "totalWeightG": 4896,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1297,
     "burnTimeS": 4.17,
     "caseInfo": "RMS-75/5120",
+    "certDate": "2004-02-27",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M1297",
     "dataFiles": 2,
@@ -7845,6 +8024,7 @@
     "designation": "M1297W",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_e1219d79-e0ef-a695-c3d4-04aa156c42f1",
     "length": 665,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7853,13 +8033,13 @@
     "nozzleExitDiameter": 47.63,
     "nozzleThroatDiameter": 17.4,
     "propInfo": "White Lightning",
-    "propWeightG": 2722,
+    "propWeightG": 2681,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1297W/",
     "sparky": false,
     "totImpulseNs": 5416.6,
     "totalWeightG": 4637,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -7901,6 +8081,7 @@
     "designation": "M2050X-P",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_7507ba39-b578-7535-990b-6c3c68bd6d5d",
     "length": 699.7,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7915,10 +8096,10 @@
     "totImpulseNs": 5493.35,
     "totalWeightG": 4558.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1070,
     "burnTimeS": 5.2,
     "caseInfo": "RMS-98/7680",
@@ -7939,19 +8120,20 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 18.64,
     "propInfo": "Dark Matter",
-    "propWeightG": 3846,
+    "propWeightG": 3708,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1075DM/",
     "sparky": true,
     "totImpulseNs": 5571,
     "totalWeightG": 6971,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1550,
     "burnTimeS": 3,
     "caseInfo": "RMS-75/6400",
+    "certDate": "2001-06-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M1550",
     "dataFiles": 2,
@@ -7960,6 +8142,7 @@
     "designation": "M1550R",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_f9b22cdc-39a9-499a-9037-d7c7f1c0a284",
     "length": 801,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -7968,19 +8151,20 @@
     "nozzleExitDiameter": 47.63,
     "nozzleThroatDiameter": 19.53,
     "propInfo": "Redline",
-    "propWeightG": 3170,
+    "propWeightG": 3156,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1550R/",
     "sparky": false,
     "totImpulseNs": 5600,
     "totalWeightG": 5644.8,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1859,
     "burnTimeS": 3.1,
     "caseInfo": "RMS-75/5120",
+    "certDate": "2009-10-17",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M1780",
     "dataFiles": 3,
@@ -7989,6 +8173,7 @@
     "designation": "M1780NT",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_a7721070-b112-f5a9-1fae-f6304bc3ff3b",
     "length": 665,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8003,7 +8188,7 @@
     "totImpulseNs": 5783,
     "totalWeightG": 4715,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8019,7 +8204,7 @@
     "designation": "M650W",
     "diameter": 75,
     "impulseClass": "M",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/M650W.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4ecc7f4f-d9f1-d489-4447-23a75278d051",
     "length": 801,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8034,7 +8219,7 @@
     "totImpulseNs": 5964,
     "totalWeightG": 5125,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -8073,6 +8258,7 @@
     "designation": "M1315W",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_5bc40c49-1937-9139-062c-fad3941814f3",
     "length": 801,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8081,16 +8267,16 @@
     "nozzleExitDiameter": 47.63,
     "nozzleThroatDiameter": 19.53,
     "propInfo": "White Lightning",
-    "propWeightG": 3499.4,
+    "propWeightG": 3351,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1315W/",
     "sparky": false,
     "totImpulseNs": 6713.5,
     "totalWeightG": 5644.8,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1406,
     "burnTimeS": 4.8,
     "caseInfo": "RMS-98/7680",
@@ -8109,16 +8295,16 @@
     "maxThrustN": 2098,
     "motorId": "5f4294d200023100000003cc",
     "propInfo": "Metalstorm",
-    "propWeightG": 4080,
+    "propWeightG": 3975,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1305M/",
     "sparky": true,
     "totImpulseNs": 6891,
     "totalWeightG": 7098,
     "type": "reload",
-    "updatedOn": "2019-04-17"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1600,
     "burnTimeS": 4,
     "caseInfo": "RMS-98/7680",
@@ -8139,13 +8325,13 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 18.64,
     "propInfo": "Redline",
-    "propWeightG": 4026,
+    "propWeightG": 3762,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1600R/",
     "sparky": false,
     "totImpulseNs": 7084,
     "totalWeightG": 6917.12,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8161,6 +8347,7 @@
     "designation": "M4500ST",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_9e24e280-9cbc-2fcd-bbba-73798afc8c99",
     "length": 597,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8169,13 +8356,13 @@
     "nozzleExitDiameter": 69.52,
     "nozzleThroatDiameter": 28.58,
     "propInfo": "Super Thunder",
-    "propWeightG": 3425,
+    "propWeightG": 3240,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M4500ST/",
     "sparky": false,
     "totImpulseNs": 7301,
     "totalWeightG": 6622,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8190,6 +8377,7 @@
     "designation": "M1340W",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_49580281-0d9b-6a44-3288-690db002b4ed",
     "length": 557,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8204,7 +8392,7 @@
     "totImpulseNs": 7369,
     "totalWeightG": 6998,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8220,6 +8408,7 @@
     "designation": "M685W",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_fe1f54bf-9bef-7bef-067f-44f3d7a29d86",
     "length": 935.9,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8229,13 +8418,13 @@
     "nozzleInfo": "Medusa: center + 3 outer open",
     "nozzleThroatDiameter": 15.93,
     "propInfo": "White Lightning",
-    "propWeightG": 4320,
+    "propWeightG": 4176,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M685W/",
     "sparky": false,
     "totImpulseNs": 7561,
     "totalWeightG": 7008,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8251,6 +8440,7 @@
     "designation": "M1850W",
     "diameter": 75,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_d6aabdf1-83ba-02d9-5359-98bfb8a2e171",
     "length": 923,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8259,19 +8449,20 @@
     "nozzleExitDiameter": 47.63,
     "nozzleThroatDiameter": 21.44,
     "propInfo": "White Lightning",
-    "propWeightG": 4122,
+    "propWeightG": 3979,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1850W/",
     "sparky": false,
     "totImpulseNs": 7658.6,
-    "totalWeightG": 6032,
+    "totalWeightG": 6871,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 2400,
     "burnTimeS": 3.2,
     "caseInfo": "RMS-98/7680",
+    "certDate": "1998-11-21",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M2400",
     "dataFiles": 2,
@@ -8280,6 +8471,7 @@
     "designation": "M2400T",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_cc985f7e-564c-ee74-c5ad-eb0cda78002f",
     "length": 597,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8288,19 +8480,20 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 21.44,
     "propInfo": "Blue Thunder",
-    "propWeightG": 3692.6,
+    "propWeightG": 3527,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M2400T/",
     "sparky": false,
     "totImpulseNs": 7716.5,
     "totalWeightG": 6451.2,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1419,
     "burnTimeS": 7.1,
     "caseInfo": "RMS-98/7680",
+    "certDate": "1998-04-18",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M1419",
     "dataFiles": 2,
@@ -8309,6 +8502,7 @@
     "designation": "M1419W",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_d6ea46c4-b3c9-171e-3c61-495f06e9bdff",
     "length": 579,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8317,19 +8511,20 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 20.65,
     "propInfo": "White Lightning",
-    "propWeightG": 4077,
+    "propWeightG": 4035,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1419W/",
     "sparky": false,
     "totImpulseNs": 7755.5,
     "totalWeightG": 6916.22,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 2100,
     "burnTimeS": 3.7,
     "caseInfo": "RMS-98/7680",
+    "certDate": "2008-03-08",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M2100",
     "dataFiles": 2,
@@ -8352,10 +8547,10 @@
     "totImpulseNs": 7802,
     "totalWeightG": 6918,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1833.29,
     "burnTimeS": 4.5,
     "caseInfo": "RMS-98/10240",
@@ -8376,13 +8571,13 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 21.44,
     "propInfo": "Black Max",
-    "propWeightG": 5599,
+    "propWeightG": 5592,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1800FJ/",
     "sparky": false,
     "totImpulseNs": 8207.7,
     "totalWeightG": 9162,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8398,6 +8593,7 @@
     "designation": "M6000ST",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4897584d-57f2-f177-6024-093ddc32ce0c",
     "length": 808,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8412,13 +8608,14 @@
     "totImpulseNs": 8247.1,
     "totalWeightG": 8029.6,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1875,
     "burnTimeS": 4.43,
     "caseInfo": "RMS-98/7680",
+    "certDate": "2009-10-17",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M1845",
     "dataFiles": 2,
@@ -8427,6 +8624,7 @@
     "designation": "M1845NT",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_34346c52-e5c0-887d-3097-5b35bdd30dc0",
     "length": 597,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8435,19 +8633,20 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 21.44,
     "propInfo": "Blue Thunder",
-    "propWeightG": 3772,
+    "propWeightG": 3717,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1845NT/",
     "sparky": false,
     "totImpulseNs": 8307,
     "totalWeightG": 6682,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 2000,
     "burnTimeS": 4,
     "caseInfo": "RMS-98/10240",
+    "certDate": "2001-06-09",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M2000",
     "dataFiles": 2,
@@ -8464,16 +8663,16 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 21.44,
     "propInfo": "Redline",
-    "propWeightG": 5368,
+    "propWeightG": 5016,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M2000R/",
     "sparky": false,
     "totImpulseNs": 9218,
     "totalWeightG": 8986.88,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 744,
     "burnTimeS": 12.65,
     "caseInfo": "RMS-98/10240",
@@ -8486,7 +8685,6 @@
     "designation": "M750W",
     "diameter": 98,
     "impulseClass": "M",
-    "infoUrl": "https://nar.org/SandT/pdf/Aerotech/M750W.pdf",
     "length": 732,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8509,6 +8707,7 @@
     "avgThrustN": 2500,
     "burnTimeS": 3.85,
     "caseInfo": "RMS-98/10240",
+    "certDate": "1998-11-21",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M2500",
     "dataFiles": 3,
@@ -8517,6 +8716,7 @@
     "designation": "M2500T",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_8b286cf9-67c9-cda8-2c15-10c1b91c1026",
     "length": 751,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8525,13 +8725,13 @@
     "nozzleExitDiameter": 69.52,
     "nozzleThroatDiameter": 25.4,
     "propInfo": "Blue Thunder",
-    "propWeightG": 4711.2,
+    "propWeightG": 4531,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M2500T/",
     "sparky": false,
     "totImpulseNs": 9671,
     "totalWeightG": 8064,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "altDesignation": "M2700W-PS",
@@ -8549,6 +8749,7 @@
     "designation": "N2700W-PS",
     "diameter": 75,
     "impulseClass": "N",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-n2700w-ps-75mm-rms\u2122-rocket-motor-reload-kit-13270p-copy",
     "length": 1232.5,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8563,7 +8764,7 @@
     "totImpulseNs": 10322,
     "totalWeightG": 9058.199999999999,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8578,6 +8779,7 @@
     "designation": "N3120X-PS",
     "diameter": 75,
     "impulseClass": "N",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-n3120-ps-75mm-x-1-156mm-single-use-dms-1-motor-kit-14310p",
     "length": 1156,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8590,13 +8792,14 @@
     "totImpulseNs": 10329,
     "totalWeightG": 8200,
     "type": "SU",
-    "updatedOn": "2025-11-16"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 1939,
     "burnTimeS": 6.2,
     "caseInfo": "RMS-98/10240",
+    "certDate": "1998-04-18",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "M1939",
     "dataFiles": 2,
@@ -8605,6 +8808,7 @@
     "designation": "M1939W",
     "diameter": 98,
     "impulseClass": "M",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_db085dc4-524f-0842-2c6f-418dc3e8a671",
     "length": 732,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8613,16 +8817,16 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 21.44,
     "propInfo": "White Lightning",
-    "propWeightG": 5719.1,
+    "propWeightG": 5300,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/M1939W/",
     "sparky": false,
     "totImpulseNs": 10481.5,
     "totalWeightG": 8988.22,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 2199,
     "burnTimeS": 5.4,
     "caseInfo": "RMS-98/15360",
@@ -8649,13 +8853,14 @@
     "totImpulseNs": 10657,
     "totalWeightG": 11997,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
     "avgThrustN": 2000,
     "burnTimeS": 6.9,
     "caseInfo": "RMS-98/15360",
+    "certDate": "1997-02-15",
     "certOrg": "Tripoli Rocketry Association, Inc.",
     "commonName": "N2000",
     "dataFiles": 2,
@@ -8664,6 +8869,7 @@
     "designation": "N2000W",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_99811391-57ed-683e-aed7-0c9b020554fd",
     "length": 1046,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8672,16 +8878,16 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 25.4,
     "propInfo": "White Lightning",
-    "propWeightG": 7752.6,
+    "propWeightG": 7676,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/N2000W/",
     "sparky": false,
     "totImpulseNs": 13347.1,
     "totalWeightG": 12282.8,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
-    "availability": "regular",
+    "availability": "OOP",
     "avgThrustN": 1970.7,
     "burnTimeS": 7.04,
     "certDate": "2021-10-18",
@@ -8707,7 +8913,7 @@
     "totImpulseNs": 13893.1,
     "totalWeightG": 12208.4,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8722,6 +8928,7 @@
     "designation": "N3300R",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4a713877-dd26-42a3-82a2-adf6b4b498f1",
     "length": 1046,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8730,13 +8937,13 @@
     "nozzleExitDiameter": 44.45,
     "nozzleThroatDiameter": 25.4,
     "propInfo": "Redline",
-    "propWeightG": 7512,
+    "propWeightG": 7338,
     "source_url": "https://www.thrustcurve.org/motors/AeroTech/N3300R/",
     "sparky": false,
     "totImpulseNs": 14041,
     "totalWeightG": 12054,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8752,7 +8959,7 @@
     "designation": "N1000W",
     "diameter": 98,
     "impulseClass": "N",
-    "infoUrl": "http://www.nar.org/SandT/pdf/Aerotech/N1000W.pdf",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_83b63096-bb03-e999-143a-548a10f8c58e",
     "length": 1046,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8794,7 +9001,7 @@
     "totImpulseNs": 14418.19,
     "totalWeightG": 12292.3,
     "type": "SU",
-    "updatedOn": "2026-12-07"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8810,6 +9017,7 @@
     "designation": "N4000W-PS",
     "diameter": 98,
     "impulseClass": "N",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-n4000r-ps-rms-98-20480-reload-kit-1-pack-14400p",
     "length": 1433,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8824,7 +9032,7 @@
     "totImpulseNs": 18183.8,
     "totalWeightG": 16375,
     "type": "reload",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "OOP",
@@ -8868,6 +9076,7 @@
     "designation": "O5500X-PS",
     "diameter": 98,
     "impulseClass": "O",
+    "infoUrl": "https://aerotech-rocketry.com/products/product_4c93a519-31ea-f9ec-966f-3aa3f40c0efa",
     "length": 1507,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8882,7 +9091,7 @@
     "totImpulseNs": 21384,
     "totalWeightG": 16783,
     "type": "SU",
-    "updatedOn": "2026-12-25"
+    "updatedOn": "2027-01-01"
   },
   {
     "availability": "regular",
@@ -8897,6 +9106,7 @@
     "designation": "O6000W",
     "diameter": 152,
     "impulseClass": "O",
+    "infoUrl": "https://aerotech-rocketry.com/products/aerotech-o6000w-p-152mm-x-1120mm-single-use-dms-1-motor-kit-15600p",
     "length": 1120,
     "manufacturer": "AeroTech",
     "manufacturerAbbrev": "AeroTech",
@@ -8909,6 +9119,6 @@
     "totImpulseNs": 39620,
     "totalWeightG": 31520,
     "type": "SU",
-    "updatedOn": "2023-12-05"
+    "updatedOn": "2027-01-01"
   }
 ]
